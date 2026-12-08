@@ -1,1 +1,89 @@
-aW1wb3J0ICdkYXJ0OmFzeW5jJzsKCmltcG9ydCAncGFja2FnZTphdWRpb3BsYXllcnMvYXVkaW9wbGF5ZXJzLmRhcnQnOwoKLy8vIFNpbmdsZSBhdWRpbyBwbGF5ZXIgZm9yIHRoZSB3aG9sZSBhcHAgKGF5YWggYXVkaW8gKyBhZGhhbikuCi8vLyBPbmx5IHJlYWwgcWFyaSByZWNvcmRpbmdzIGFyZSBldmVyIHBsYXllZCDigJQgdGhlIGFwcCBoYXMgbm8gQUkgdm9pY2UKLy8vIGFuZCBuZXZlciByZWNpdGVzIFF1cmFuIGJ5IGl0c2VsZi4KLy8vCi8vLyBBZGhhbiBhdWRpbyDigJQgdmVyaWZpZWQgbGl2ZSBvbiAyMDI2LTEyLTA4OgovLy8gLSBQcmltYXJ5OiBodHRwczovL3d3dy5pc2xhbWNhbi5jb20vYXVkaW8vYWRoYW4vYXphbjEubXAzCi8vLyAgIChIVFRQIDIwMCwgYXVkaW8vbXBlZywgcmVhbCBNUDMsIDEzMyBzZWNvbmRzKQovLy8gLSBCYWNrdXA6ICBodHRwczovL3d3dy5pc2xhbWNhbi5jb20vYXVkaW8vYWRoYW4vYXphbjIubXAzCi8vLyAgIChIVFRQIDIwMCwgYXVkaW8vbXBlZywgcmVhbCBNUDMsIDE4NiBzZWNvbmRzKQpjbGFzcyBBdWRpb1NlcnZpY2UgewogIEF1ZGlvU2VydmljZS5fKCkgewogICAgX3BsYXllci5vblBsYXllckNvbXBsZXRlLmxpc3RlbigoXykgYXN5bmMgewogICAgICBpZiAoX2Rpc3Bvc2VkKSByZXR1cm47CiAgICAgIGlmIChfcmVwZWF0TGVmdCA+IDAgJiYgX2N1cnJlbnRVcmwgIT0gbnVsbCkgewogICAgICAgIF9yZXBlYXRMZWZ0LS07CiAgICAgICAgdHJ5IHsKICAgICAgICAgIGF3YWl0IF9wbGF5ZXIucGxheShVcmxTb3VyY2UoX2N1cnJlbnRVcmwhKSk7CiAgICAgICAgfSBjYXRjaCAoXykgewogICAgICAgICAgLy8gUGxheWJhY2sgZXJyb3IgbWlkLXJlcGVhdDogc3RvcCBxdWlldGx5LCBVSSBzaG93cyB0aGUgc3RhdGUuCiAgICAgICAgICBfcmVwZWF0TGVmdCA9IDA7CiAgICAgICAgICBfY3VycmVudFVybCA9IG51bGw7CiAgICAgICAgfQogICAgICB9IGVsc2UgewogICAgICAgIF9jdXJyZW50VXJsID0gbnVsbDsKICAgICAgfQogICAgfSk7CiAgfQoKICBzdGF0aWMgZmluYWwgQXVkaW9TZXJ2aWNlIGluc3RhbmNlID0gQXVkaW9TZXJ2aWNlLl8oKTsKCiAgc3RhdGljIGNvbnN0IFN0cmluZyBhZGhhblVybCA9CiAgICAgICdodHRwczovL3d3dy5pc2xhbWNhbi5jb20vYXVkaW8vYWRoYW4vYXphbjEubXAzJzsKICBzdGF0aWMgY29uc3QgU3RyaW5nIGFkaGFuQmFja3VwVXJsID0KICAgICAgJ2h0dHBzOi8vd3d3LmlzbGFtY2FuLmNvbS9hdWRpby9hZGhhbi9hemFuMi5tcDMnOwoKICBmaW5hbCBBdWRpb1BsYXllciBfcGxheWVyID0gQXVkaW9QbGF5ZXIoKTsKICBTdHJpbmc/IF9jdXJyZW50VXJsOwogIGludCBfcmVwZWF0TGVmdCA9IDA7CiAgYm9vbCBfZGlzcG9zZWQgPSBmYWxzZTsKCiAgLy8vIFN0cmVhbSBvZiBwbGF5ZXIgc3RhdGVzIHNvIHNjcmVlbnMgY2FuIHNob3cgcGxheS9zdG9wIGNvcnJlY3RseS4KICBTdHJlYW08UGxheWVyU3RhdGU+IGdldCBzdGF0ZVN0cmVhbSA9PiBfcGxheWVyLm9uUGxheWVyU3RhdGVDaGFuZ2VkOwoKICAvLy8gUGxheSBvbmUgYXlhaCdzIGF1ZGlvLiBbc3BlZWRdIDAuNSAvIDAuNzUgLyAxLjAuIFtyZXBlYXRdIHJlcGxheXMKICAvLy8gdGhlIHNhbWUgYXlhaCAxLCAzLCA1IG9yIDEwIHRpbWVzIChmb3IgbWVtb3Jpc2F0aW9uKS4KICBGdXR1cmU8dm9pZD4gcGxheUF5YWgoCiAgICBTdHJpbmcgdXJsLCB7CiAgICBkb3VibGUgc3BlZWQgPSAxLjAsCiAgICBpbnQgcmVwZWF0ID0gMSwKICB9KSBhc3luYyB7CiAgICBhd2FpdCBfcGxheWVyLnN0b3AoKTsKICAgIGF3YWl0IF9wbGF5ZXIuc2V0UGxheWJhY2tSYXRlKHNwZWVkKTsKICAgIF9jdXJyZW50VXJsID0gdXJsOwogICAgX3JlcGVhdExlZnQgPSByZXBlYXQgLSAxOwogICAgYXdhaXQgX3BsYXllci5wbGF5KFVybFNvdXJjZSh1cmwpKTsKICB9CgogIC8vLyBQbGF5IHRoZSBhZGhhbi4gRmFsbHMgYmFjayB0byB0aGUgYmFja3VwIE1QMyBpZiB0aGUgcHJpbWFyeSBmYWlscy4KICBGdXR1cmU8dm9pZD4gcGxheUFkaGFuKCkgYXN5bmMgewogICAgYXdhaXQgX3BsYXllci5zdG9wKCk7CiAgICBhd2FpdCBfcGxheWVyLnNldFBsYXliYWNrUmF0ZSgxLjApOwogICAgX2N1cnJlbnRVcmwgPSBudWxsOwogICAgX3JlcGVhdExlZnQgPSAwOwogICAgdHJ5IHsKICAgICAgYXdhaXQgX3BsYXllci5wbGF5KFVybFNvdXJjZShhZGhhblVybCkpOwogICAgfSBjYXRjaCAoXykgewogICAgICBhd2FpdCBfcGxheWVyLnBsYXkoVXJsU291cmNlKGFkaGFuQmFja3VwVXJsKSk7CiAgICB9CiAgfQoKICBGdXR1cmU8dm9pZD4gc3RvcCgpIGFzeW5jIHsKICAgIF9yZXBlYXRMZWZ0ID0gMDsKICAgIF9jdXJyZW50VXJsID0gbnVsbDsKICAgIGF3YWl0IF9wbGF5ZXIuc3RvcCgpOwogIH0KCiAgRnV0dXJlPHZvaWQ+IHNldFNwZWVkKGRvdWJsZSBzcGVlZCkgYXN5bmMgewogICAgYXdhaXQgX3BsYXllci5zZXRQbGF5YmFja1JhdGUoc3BlZWQpOwogIH0KCiAgRnV0dXJlPHZvaWQ+IGRpc3Bvc2UoKSBhc3luYyB7CiAgICBfZGlzcG9zZWQgPSB0cnVlOwogICAgYXdhaXQgX3BsYXllci5kaXNwb3NlKCk7CiAgfQp9Cg==
+import 'dart:async';
+
+import 'package:audioplayers/audioplayers.dart';
+
+/// Single audio player for the whole app (ayah audio + adhan).
+/// Only real qari recordings are ever played — the app has no AI voice
+/// and never recites Quran by itself.
+///
+/// Adhan audio — verified live on 2026-12-08:
+/// - Primary: https://www.islamcan.com/audio/adhan/azan1.mp3
+///   (HTTP 200, audio/mpeg, real MP3, 133 seconds)
+/// - Backup:  https://www.islamcan.com/audio/adhan/azan2.mp3
+///   (HTTP 200, audio/mpeg, real MP3, 186 seconds)
+class AudioService {
+  AudioService._() {
+    _player.onPlayerComplete.listen((_) async {
+      if (_disposed) return;
+      if (_repeatLeft > 0 && _currentUrl != null) {
+        _repeatLeft--;
+        try {
+          await _player.play(UrlSource(_currentUrl!));
+        } catch (_) {
+          // Playback error mid-repeat: stop quietly, UI shows the state.
+          _repeatLeft = 0;
+          _currentUrl = null;
+        }
+      } else {
+        _currentUrl = null;
+      }
+    });
+  }
+
+  static final AudioService instance = AudioService._();
+
+  static const String adhanUrl =
+      'https://www.islamcan.com/audio/adhan/azan1.mp3';
+  static const String adhanBackupUrl =
+      'https://www.islamcan.com/audio/adhan/azan2.mp3';
+
+  final AudioPlayer _player = AudioPlayer();
+  String? _currentUrl;
+  int _repeatLeft = 0;
+  bool _disposed = false;
+
+  /// Stream of player states so screens can show play/stop correctly.
+  Stream<PlayerState> get stateStream => _player.onPlayerStateChanged;
+
+  /// Play one ayah's audio. [speed] 0.5 / 0.75 / 1.0. [repeat] replays
+  /// the same ayah 1, 3, 5 or 10 times (for memorisation).
+  Future<void> playAyah(
+    String url, {
+    double speed = 1.0,
+    int repeat = 1,
+  }) async {
+    await _player.stop();
+    await _player.setPlaybackRate(speed);
+    _currentUrl = url;
+    _repeatLeft = repeat - 1;
+    await _player.play(UrlSource(url));
+  }
+
+  /// Play the adhan. Falls back to the backup MP3 if the primary fails.
+  Future<void> playAdhan() async {
+    await _player.stop();
+    await _player.setPlaybackRate(1.0);
+    _currentUrl = null;
+    _repeatLeft = 0;
+    try {
+      await _player.play(UrlSource(adhanUrl));
+    } catch (_) {
+      await _player.play(UrlSource(adhanBackupUrl));
+    }
+  }
+
+  Future<void> stop() async {
+    _repeatLeft = 0;
+    _currentUrl = null;
+    await _player.stop();
+  }
+
+  Future<void> setSpeed(double speed) async {
+    await _player.setPlaybackRate(speed);
+  }
+
+  Future<void> dispose() async {
+    _disposed = true;
+    await _player.dispose();
+  }
+}
