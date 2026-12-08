@@ -1,1 +1,583 @@
-aW1wb3J0ICdwYWNrYWdlOm1hdGVyaWFsX3VpL21hdGVyaWFsX3VpLmRhcnQnOwoKaW1wb3J0ICdzZXJ2aWNlcy9zdG9yYWdlX3NlcnZpY2UuZGFydCc7CgovLy8gU2luZ2xlIHNvdXJjZSBvZiB0cnV0aCBmb3IgdGhlIGFwcCdzIGxvb2suCi8vLwovLy8gRGVzaWduIHN5c3RlbTogMyBjb2xvdXIgcGFsZXR0ZXMgKGVtZXJhbGQsIHRlYWwsIG5hdnkpLCBlYWNoIHdpdGggYQovLy8gbWF0Y2hpbmcgbGlnaHQgKyBkYXJrIHRoZW1lLiBMYXJnZSB0ZXh0IGFuZCBsYXJnZSB0b3VjaCB0YXJnZXRzCi8vLyAoZWxkZXJseS1mcmllbmRseSkuIFRoZSB1c2VyIHBpY2tzIGEgcGFsZXR0ZSBvbiB0aGUgaG9tZSBzY3JlZW47Ci8vLyB0aGUgY2hvaWNlIGlzIHNhdmVkIGFuZCBhcHBsaWVkIGFwcC13aWRlLgovLy8KLy8vIFtBcHBDb2xvcnNdIGtlZXBzIHRoZSBlbWVyYWxkIGRlZmF1bHRzIHNvIGV2ZXJ5IGV4aXN0aW5nIHNjcmVlbgovLy8ga2VlcHMgd29ya2luZyDigJQgbmV3IGNvZGUgc2hvdWxkIHByZWZlciB0aGUgcGFsZXR0ZS1hd2FyZSB0aGVtZQovLy8gKFRoZW1lLm9mKGNvbnRleHQpLmNvbG9yU2NoZW1lKSBvciBbQXBwU3BhY2luZ10vW0FwcFJhZGl1c10uCmNsYXNzIEFwcENvbG9ycyB7CiAgLy8gUHJpbWFyeSBncmVlbnMg4oCUIGRlZXAsIHJpY2ggZW1lcmFsZCAobm90IGZsYXQgYnJpZ2h0IGdyZWVuKS4KICBzdGF0aWMgY29uc3QgQ29sb3IgZ3JlZW4gPSBDb2xvcigweEZGMEI1RDNCKTsKICBzdGF0aWMgY29uc3QgQ29sb3IgZGFya0dyZWVuID0gQ29sb3IoMHhGRjA2MkUxRSk7CiAgc3RhdGljIGNvbnN0IENvbG9yIGVtZXJhbGQgPSBDb2xvcigweEZGMTI3QTRDKTsKICBzdGF0aWMgY29uc3QgQ29sb3IgbGlnaHRHcmVlbiA9IENvbG9yKDB4RkZFN0YzRUMpOwogIC8vIEdvbGQg4oCUIHNvZnQgY2hhbXBhZ25lIGJyYXNzLCBwcmVtaXVtIHJhdGhlciB0aGFuIHllbGxvdy4KICBzdGF0aWMgY29uc3QgQ29sb3IgZ29sZCA9IENvbG9yKDB4RkZDNkExNUIpOwogIHN0YXRpYyBjb25zdCBDb2xvciBnb2xkRGVlcCA9IENvbG9yKDB4RkY5QTdCMkQpOwogIHN0YXRpYyBjb25zdCBDb2xvciBnb2xkTGlnaHQgPSBDb2xvcigweEZGRjdFQ0QyKTsKICAvLyBOZXV0cmFscyDigJQgd2FybSBpdm9yeSBwYXBlciwgbmV2ZXIgY29sZCBncmV5LgogIHN0YXRpYyBjb25zdCBDb2xvciBjcmVhbSA9IENvbG9yKDB4RkZGQUY2RUMpOwogIHN0YXRpYyBjb25zdCBDb2xvciBzdXJmYWNlV2FybSA9IENvbG9yKDB4RkZGM0VEREQpOwogIHN0YXRpYyBjb25zdCBDb2xvciBpbmsgPSBDb2xvcigweEZGMUIyNDIwKTsKICBzdGF0aWMgY29uc3QgQ29sb3IgbXV0ZWQgPSBDb2xvcigweEZGNUU2QjYzKTsKICBzdGF0aWMgY29uc3QgQ29sb3Igb3V0bGluZVNvZnQgPSBDb2xvcigweEZGRENEMkI0KTsKICBzdGF0aWMgY29uc3QgQ29sb3IgZGFuZ2VyID0gQ29sb3IoMHhGRkI0MjMxOCk7CgogIC8vIERhcmsgdGhlbWUgY29sb3Vycy4KICBzdGF0aWMgY29uc3QgQ29sb3IgZGFya0JhY2tncm91bmQgPSBDb2xvcigweEZGMEIxRjE2KTsKICBzdGF0aWMgY29uc3QgQ29sb3IgZGFya1N1cmZhY2UgPSBDb2xvcigweEZGMTIyOTFFKTsKICBzdGF0aWMgY29uc3QgQ29sb3IgZGFya0NhcmQgPSBDb2xvcigweEZGMTYyRTIzKTsKICBzdGF0aWMgY29uc3QgQ29sb3IgZGFya0VtZXJhbGQgPSBDb2xvcigweEZGMkZBMzZCKTsKICBzdGF0aWMgY29uc3QgQ29sb3IgZGFya0dvbGQgPSBDb2xvcigweEZGRDhCNDVDKTsKICBzdGF0aWMgY29uc3QgQ29sb3IgZGFya0luayA9IENvbG9yKDB4RkZGMkVGRTYpOwogIHN0YXRpYyBjb25zdCBDb2xvciBkYXJrTXV0ZWQgPSBDb2xvcigweEZGQThCNUFDKTsKICBzdGF0aWMgY29uc3QgQ29sb3IgZGFya091dGxpbmUgPSBDb2xvcigweEZGMkU0QTNBKTsKfQoKLy8vIFRoZSB0aHJlZSBjb2xvdXIgcGFsZXR0ZXMgdGhlIHVzZXIgY2FuIGNob29zZSBmcm9tLgplbnVtIEFwcFBhbGV0dGVJZCB7IGVtZXJhbGQsIHRlYWwsIG5hdnkgfQoKLy8vIEFsbCBjb2xvdXJzIG9mIG9uZSBwYWxldHRlLCBsaWdodCArIGRhcmsuCmNsYXNzIEFwcFBhbGV0dGUgewogIGZpbmFsIFN0cmluZyBiYW5nbGFOYW1lOwogIGZpbmFsIENvbG9yIHByaW1hcnk7CiAgZmluYWwgQ29sb3IgZGFya1ByaW1hcnk7CiAgZmluYWwgQ29sb3IgbWlkUHJpbWFyeTsKICBmaW5hbCBDb2xvciBsaWdodFByaW1hcnk7CiAgZmluYWwgQ29sb3IgYWNjZW50OwogIGZpbmFsIENvbG9yIGFjY2VudERlZXA7CiAgZmluYWwgQ29sb3IgYWNjZW50TGlnaHQ7CiAgZmluYWwgQ29sb3IgYmFja2dyb3VuZDsKICBmaW5hbCBDb2xvciBzdXJmYWNlV2FybTsKICBmaW5hbCBDb2xvciBpbms7CiAgZmluYWwgQ29sb3IgbXV0ZWQ7CiAgZmluYWwgQ29sb3Igb3V0bGluZTsKICBmaW5hbCBDb2xvciBkYXJrQmFja2dyb3VuZDsKICBmaW5hbCBDb2xvciBkYXJrU3VyZmFjZTsKICBmaW5hbCBDb2xvciBkYXJrQ2FyZDsKICBmaW5hbCBDb2xvciBkYXJrUHJpbWFyeUJyaWdodDsKICBmaW5hbCBDb2xvciBkYXJrQWNjZW50OwogIGZpbmFsIENvbG9yIGRhcmtJbms7CiAgZmluYWwgQ29sb3IgZGFya011dGVkOwogIGZpbmFsIENvbG9yIGRhcmtPdXRsaW5lOwoKICBjb25zdCBBcHBQYWxldHRlKHsKICAgIHJlcXVpcmVkIHRoaXMuYmFuZ2xhTmFtZSwKICAgIHJlcXVpcmVkIHRoaXMucHJpbWFyeSwKICAgIHJlcXVpcmVkIHRoaXMuZGFya1ByaW1hcnksCiAgICByZXF1aXJlZCB0aGlzLm1pZFByaW1hcnksCiAgICByZXF1aXJlZCB0aGlzLmxpZ2h0UHJpbWFyeSwKICAgIHJlcXVpcmVkIHRoaXMuYWNjZW50LAogICAgcmVxdWlyZWQgdGhpcy5hY2NlbnREZWVwLAogICAgcmVxdWlyZWQgdGhpcy5hY2NlbnRMaWdodCwKICAgIHJlcXVpcmVkIHRoaXMuYmFja2dyb3VuZCwKICAgIHJlcXVpcmVkIHRoaXMuc3VyZmFjZVdhcm0sCiAgICByZXF1aXJlZCB0aGlzLmluaywKICAgIHJlcXVpcmVkIHRoaXMubXV0ZWQsCiAgICByZXF1aXJlZCB0aGlzLm91dGxpbmUsCiAgICByZXF1aXJlZCB0aGlzLmRhcmtCYWNrZ3JvdW5kLAogICAgcmVxdWlyZWQgdGhpcy5kYXJrU3VyZmFjZSwKICAgIHJlcXVpcmVkIHRoaXMuZGFya0NhcmQsCiAgICByZXF1aXJlZCB0aGlzLmRhcmtQcmltYXJ5QnJpZ2h0LAogICAgcmVxdWlyZWQgdGhpcy5kYXJrQWNjZW50LAogICAgcmVxdWlyZWQgdGhpcy5kYXJrSW5rLAogICAgcmVxdWlyZWQgdGhpcy5kYXJrTXV0ZWQsCiAgICByZXF1aXJlZCB0aGlzLmRhcmtPdXRsaW5lLAogIH0pOwp9Cgpjb25zdCBNYXA8QXBwUGFsZXR0ZUlkLCBBcHBQYWxldHRlPiBrQXBwUGFsZXR0ZXMgPSB7CiAgQXBwUGFsZXR0ZUlkLmVtZXJhbGQ6IEFwcFBhbGV0dGUoCiAgICBiYW5nbGFOYW1lOiAn4Kaq4Ka+4Kao4KeN4Kao4Ka+LeCmuOCmrOCngeCmnCArIOCmuOCni+CmqOCmvuCmsuCmvycsCiAgICBwcmltYXJ5OiBDb2xvcigweEZGMEI1RDNCKSwKICAgIGRhcmtQcmltYXJ5OiBDb2xvcigweEZGMDYyRTFFKSwKICAgIG1pZFByaW1hcnk6IENvbG9yKDB4RkYxMjdBNEMpLAogICAgbGlnaHRQcmltYXJ5OiBDb2xvcigweEZGRTdGM0VDKSwKICAgIGFjY2VudDogQ29sb3IoMHhGRkM2QTE1QiksCiAgICBhY2NlbnREZWVwOiBDb2xvcigweEZGOUE3QjJEKSwKICAgIGFjY2VudExpZ2h0OiBDb2xvcigweEZGRjdFQ0QyKSwKICAgIGJhY2tncm91bmQ6IENvbG9yKDB4RkZGQUY2RUMpLAogICAgc3VyZmFjZVdhcm06IENvbG9yKDB4RkZGM0VEREQpLAogICAgaW5rOiBDb2xvcigweEZGMUIyNDIwKSwKICAgIG11dGVkOiBDb2xvcigweEZGNUU2QjYzKSwKICAgIG91dGxpbmU6IENvbG9yKDB4RkZEQ0QyQjQpLAogICAgZGFya0JhY2tncm91bmQ6IENvbG9yKDB4RkYwQjFGMTYpLAogICAgZGFya1N1cmZhY2U6IENvbG9yKDB4RkYxMjI5MUUpLAogICAgZGFya0NhcmQ6IENvbG9yKDB4RkYxNjJFMjMpLAogICAgZGFya1ByaW1hcnlCcmlnaHQ6IENvbG9yKDB4RkYyRkEzNkIpLAogICAgZGFya0FjY2VudDogQ29sb3IoMHhGRkQ4QjQ1QyksCiAgICBkYXJrSW5rOiBDb2xvcigweEZGRjJFRkU2KSwKICAgIGRhcmtNdXRlZDogQ29sb3IoMHhGRkE4QjVBQyksCiAgICBkYXJrT3V0bGluZTogQ29sb3IoMHhGRjJFNEEzQSksCiAgKSwKICBBcHBQYWxldHRlSWQudGVhbDogQXBwUGFsZXR0ZSgKICAgIGJhbmdsYU5hbWU6ICfgpp/gpr/gprIgKyDgpqzgpr7gprLgpr8nLAogICAgcHJpbWFyeTogQ29sb3IoMHhGRjBGNzY2RSksCiAgICBkYXJrUHJpbWFyeTogQ29sb3IoMHhGRjA4M0UzQSksCiAgICBtaWRQcmltYXJ5OiBDb2xvcigweEZGMTRCOEE2KSwKICAgIGxpZ2h0UHJpbWFyeTogQ29sb3IoMHhGRkU2RjVGMyksCiAgICBhY2NlbnQ6IENvbG9yKDB4RkZEOUIzNkEpLAogICAgYWNjZW50RGVlcDogQ29sb3IoMHhGRjhDNkQxRiksCiAgICBhY2NlbnRMaWdodDogQ29sb3IoMHhGRkY4RUREMyksCiAgICBiYWNrZ3JvdW5kOiBDb2xvcigweEZGRjdGNUVFKSwKICAgIHN1cmZhY2VXYXJtOiBDb2xvcigweEZGRUZFQUQ5KSwKICAgIGluazogQ29sb3IoMHhGRjE2MjExRiksCiAgICBtdXRlZDogQ29sb3IoMHhGRjVCNkI2NiksCiAgICBvdXRsaW5lOiBDb2xvcigweEZGRDhDREIyKSwKICAgIGRhcmtCYWNrZ3JvdW5kOiBDb2xvcigweEZGMEExRjFEKSwKICAgIGRhcmtTdXJmYWNlOiBDb2xvcigweEZGMTAyODI1KSwKICAgIGRhcmtDYXJkOiBDb2xvcigweEZGMTQyRjJCKSwKICAgIGRhcmtQcmltYXJ5QnJpZ2h0OiBDb2xvcigweEZGMkRENEJGKSwKICAgIGRhcmtBY2NlbnQ6IENvbG9yKDB4RkZFM0MwNzgpLAogICAgZGFya0luazogQ29sb3IoMHhGRkYwRUZFOCksCiAgICBkYXJrTXV0ZWQ6IENvbG9yKDB4RkZBM0IzQUQpLAogICAgZGFya091dGxpbmU6IENvbG9yKDB4RkYyMzRBNDQpLAogICksCiAgQXBwUGFsZXR0ZUlkLm5hdnk6IEFwcFBhbGV0dGUoCiAgICBiYW5nbGFOYW1lOiAn4KaX4Ka+4Kai4Ka8IOCmqOCngOCmsiArIOCmuOCni+CmqOCmvuCmsuCmvycsCiAgICBwcmltYXJ5OiBDb2xvcigweEZGMUUzQTVGKSwKICAgIGRhcmtQcmltYXJ5OiBDb2xvcigweEZGMEUxRTMzKSwKICAgIG1pZFByaW1hcnk6IENvbG9yKDB4RkYyQzVGOEEpLAogICAgbGlnaHRQcmltYXJ5OiBDb2xvcigweEZGRThFRUY1KSwKICAgIGFjY2VudDogQ29sb3IoMHhGRkM2QTE1QiksCiAgICBhY2NlbnREZWVwOiBDb2xvcigweEZGOUE3QjJEKSwKICAgIGFjY2VudExpZ2h0OiBDb2xvcigweEZGRjdFQ0QyKSwKICAgIGJhY2tncm91bmQ6IENvbG9yKDB4RkZGNkY0RUMpLAogICAgc3VyZmFjZVdhcm06IENvbG9yKDB4RkZFQ0U3RDgpLAogICAgaW5rOiBDb2xvcigweEZGMUEyMjMwKSwKICAgIG11dGVkOiBDb2xvcigweEZGNUE2Njc1KSwKICAgIG91dGxpbmU6IENvbG9yKDB4RkZEM0QwQzIpLAogICAgZGFya0JhY2tncm91bmQ6IENvbG9yKDB4RkYwQjE1MjYpLAogICAgZGFya1N1cmZhY2U6IENvbG9yKDB4RkYxMTFFMzMpLAogICAgZGFya0NhcmQ6IENvbG9yKDB4RkYxNjI2M0YpLAogICAgZGFya1ByaW1hcnlCcmlnaHQ6IENvbG9yKDB4RkY2RUE4RDgpLAogICAgZGFya0FjY2VudDogQ29sb3IoMHhGRkQ4QjQ1QyksCiAgICBkYXJrSW5rOiBDb2xvcigweEZGRjBFRkU4KSwKICAgIGRhcmtNdXRlZDogQ29sb3IoMHhGRkE4QjJDMCksCiAgICBkYXJrT3V0bGluZTogQ29sb3IoMHhGRjI0MzQ0RCksCiAgKSwKfTsKCi8vLyBIb2xkcyB0aGUgY3VycmVudCBwYWxldHRlIGFuZCByZWJ1aWxkcyB0aGUgYXBwIHdoZW4gaXQgY2hhbmdlcy4KLy8vIENhbGwgW2luaXRdIG9uY2UgaW4gbWFpbigpIGFmdGVyIFN0b3JhZ2VTZXJ2aWNlLmluaXQoKS4KY2xhc3MgQXBwVGhlbWVDb250cm9sbGVyIHsKICBzdGF0aWMgZmluYWwgVmFsdWVOb3RpZmllcjxBcHBQYWxldHRlSWQ+IHBhbGV0dGUgPQogICAgICBWYWx1ZU5vdGlmaWVyKEFwcFBhbGV0dGVJZC5lbWVyYWxkKTsKCiAgc3RhdGljIHZvaWQgaW5pdChTdHJpbmcgc2F2ZWRJZCkgewogICAgcGFsZXR0ZS52YWx1ZSA9IEFwcFBhbGV0dGVJZC52YWx1ZXMuZmlyc3RXaGVyZSgKICAgICAgKGUpID0+IGUubmFtZSA9PSBzYXZlZElkLAogICAgICBvckVsc2U6ICgpID0+IEFwcFBhbGV0dGVJZC5lbWVyYWxkLAogICAgKTsKICB9CgogIHN0YXRpYyBGdXR1cmU8dm9pZD4gc2V0UGFsZXR0ZShBcHBQYWxldHRlSWQgaWQpIGFzeW5jIHsKICAgIHBhbGV0dGUudmFsdWUgPSBpZDsKICAgIGF3YWl0IFN0b3JhZ2VTZXJ2aWNlLnNldFBhbGV0dGVJZChpZC5uYW1lKTsKICB9Cn0KCi8vLyBTcGFjaW5nIHNjYWxlIOKAlCBldmVyeSBzY3JlZW4gdXNlcyB0aGVzZSBzdGVwcywgbmV2ZXIgbWFnaWMgbnVtYmVycy4KY2xhc3MgQXBwU3BhY2luZyB7CiAgc3RhdGljIGNvbnN0IGRvdWJsZSB4cyA9IDQ7CiAgc3RhdGljIGNvbnN0IGRvdWJsZSBzbSA9IDg7CiAgc3RhdGljIGNvbnN0IGRvdWJsZSBtZCA9IDEyOwogIHN0YXRpYyBjb25zdCBkb3VibGUgbGcgPSAxNjsKICBzdGF0aWMgY29uc3QgZG91YmxlIHhsID0gMjA7CiAgc3RhdGljIGNvbnN0IGRvdWJsZSB4eGwgPSAyNDsKfQoKLy8vIENvcm5lciByYWRpdXMgc2NhbGUg4oCUIG9uZSBmYW1pbHkgb2Ygcm91bmRlZCBzaGFwZXMuCmNsYXNzIEFwcFJhZGl1cyB7CiAgc3RhdGljIGNvbnN0IGRvdWJsZSBzbSA9IDEyOwogIHN0YXRpYyBjb25zdCBkb3VibGUgbWQgPSAxNjsKICBzdGF0aWMgY29uc3QgZG91YmxlIGxnID0gMTg7CiAgc3RhdGljIGNvbnN0IGRvdWJsZSB4bCA9IDI0Owp9CgpUaGVtZURhdGEgX2J1aWxkTGlnaHRUaGVtZShBcHBQYWxldHRlIHApIHsKICByZXR1cm4gVGhlbWVEYXRhKAogICAgdXNlTWF0ZXJpYWwzOiB0cnVlLAogICAgY29sb3JTY2hlbWU6IENvbG9yU2NoZW1lLmxpZ2h0KAogICAgICBwcmltYXJ5OiBwLnByaW1hcnksCiAgICAgIG9uUHJpbWFyeTogQ29sb3JzLndoaXRlLAogICAgICBwcmltYXJ5Q29udGFpbmVyOiBwLmxpZ2h0UHJpbWFyeSwKICAgICAgb25QcmltYXJ5Q29udGFpbmVyOiBwLmRhcmtQcmltYXJ5LAogICAgICBzZWNvbmRhcnk6IHAuYWNjZW50LAogICAgICBvblNlY29uZGFyeTogcC5pbmssCiAgICAgIHRlcnRpYXJ5OiBwLmFjY2VudERlZXAsCiAgICAgIHN1cmZhY2U6IHAuYmFja2dyb3VuZCwKICAgICAgb25TdXJmYWNlOiBwLmluaywKICAgICAgc3VyZmFjZUNvbnRhaW5lckhpZ2hlc3Q6IHAuc3VyZmFjZVdhcm0sCiAgICAgIG91dGxpbmU6IHAub3V0bGluZSwKICAgICAgZXJyb3I6IEFwcENvbG9ycy5kYW5nZXIsCiAgICApLAogICAgc2NhZmZvbGRCYWNrZ3JvdW5kQ29sb3I6IHAuYmFja2dyb3VuZCwKICAgIGFwcEJhclRoZW1lOiBBcHBCYXJUaGVtZSgKICAgICAgYmFja2dyb3VuZENvbG9yOiBwLmRhcmtQcmltYXJ5LAogICAgICBmb3JlZ3JvdW5kQ29sb3I6IENvbG9ycy53aGl0ZSwKICAgICAgY2VudGVyVGl0bGU6IHRydWUsCiAgICAgIGVsZXZhdGlvbjogMCwKICAgICAgc2Nyb2xsZWRVbmRlckVsZXZhdGlvbjogMCwKICAgICAgdGl0bGVUZXh0U3R5bGU6IGNvbnN0IFRleHRTdHlsZSgKICAgICAgICBmb250U2l6ZTogMjIsCiAgICAgICAgZm9udFdlaWdodDogRm9udFdlaWdodC5ib2xkLAogICAgICAgIGNvbG9yOiBDb2xvcnMud2hpdGUsCiAgICAgICAgbGV0dGVyU3BhY2luZzogMC4yLAogICAgICApLAogICAgKSwKICAgIHRleHRUaGVtZTogVGV4dFRoZW1lKAogICAgICBoZWFkbGluZVNtYWxsOiBUZXh0U3R5bGUoCiAgICAgICAgZm9udFNpemU6IDI0LAogICAgICAgIGZvbnRXZWlnaHQ6IEZvbnRXZWlnaHQuYm9sZCwKICAgICAgICBjb2xvcjogcC5pbmssCiAgICAgICAgaGVpZ2h0OiAxLjM1LAogICAgICApLAogICAgICB0aXRsZUxhcmdlOiBUZXh0U3R5bGUoCiAgICAgICAgZm9udFNpemU6IDIyLAogICAgICAgIGZvbnRXZWlnaHQ6IEZvbnRXZWlnaHQuYm9sZCwKICAgICAgICBjb2xvcjogcC5pbmssCiAgICAgICAgaGVpZ2h0OiAxLjM1LAogICAgICApLAogICAgICB0aXRsZU1lZGl1bTogVGV4dFN0eWxlKAogICAgICAgIGZvbnRTaXplOiAyMCwKICAgICAgICBmb250V2VpZ2h0OiBGb250V2VpZ2h0Lnc2MDAsCiAgICAgICAgY29sb3I6IHAuaW5rLAogICAgICAgIGhlaWdodDogMS40LAogICAgICApLAogICAgICBib2R5TGFyZ2U6IFRleHRTdHlsZShmb250U2l6ZTogMTksIGNvbG9yOiBwLmluaywgaGVpZ2h0OiAxLjUpLAogICAgICBib2R5TWVkaXVtOiBUZXh0U3R5bGUoZm9udFNpemU6IDE4LCBjb2xvcjogcC5pbmssIGhlaWdodDogMS41KSwKICAgICAgYm9keVNtYWxsOiBUZXh0U3R5bGUoZm9udFNpemU6IDE2LCBjb2xvcjogcC5tdXRlZCwgaGVpZ2h0OiAxLjQ1KSwKICAgICksCiAgICBlbGV2YXRlZEJ1dHRvblRoZW1lOiBFbGV2YXRlZEJ1dHRvblRoZW1lRGF0YSgKICAgICAgc3R5bGU6IEVsZXZhdGVkQnV0dG9uLnN0eWxlRnJvbSgKICAgICAgICBiYWNrZ3JvdW5kQ29sb3I6IHAucHJpbWFyeSwKICAgICAgICBmb3JlZ3JvdW5kQ29sb3I6IENvbG9ycy53aGl0ZSwKICAgICAgICBtaW5pbXVtU2l6ZTogY29uc3QgU2l6ZS5mcm9tSGVpZ2h0KDU2KSwKICAgICAgICBlbGV2YXRpb246IDIsCiAgICAgICAgc2lkZTogQm9yZGVyU2lkZShjb2xvcjogcC5hY2NlbnQsIHdpZHRoOiAxKSwKICAgICAgICB0ZXh0U3R5bGU6IGNvbnN0IFRleHRTdHlsZShmb250U2l6ZTogMjAsIGZvbnRXZWlnaHQ6IEZvbnRXZWlnaHQuYm9sZCksCiAgICAgICAgc2hhcGU6IFJvdW5kZWRSZWN0YW5nbGVCb3JkZXIoCiAgICAgICAgICBib3JkZXJSYWRpdXM6IEJvcmRlclJhZGl1cy5jaXJjdWxhcihBcHBSYWRpdXMubWQpLAogICAgICAgICksCiAgICAgICksCiAgICApLAogICAgb3V0bGluZWRCdXR0b25UaGVtZTogT3V0bGluZWRCdXR0b25UaGVtZURhdGEoCiAgICAgIHN0eWxlOiBPdXRsaW5lZEJ1dHRvbi5zdHlsZUZyb20oCiAgICAgICAgZm9yZWdyb3VuZENvbG9yOiBwLnByaW1hcnksCiAgICAgICAgbWluaW11bVNpemU6IGNvbnN0IFNpemUuZnJvbUhlaWdodCg1NiksCiAgICAgICAgc2lkZTogQm9yZGVyU2lkZShjb2xvcjogcC5wcmltYXJ5LCB3aWR0aDogMiksCiAgICAgICAgdGV4dFN0eWxlOiBjb25zdCBUZXh0U3R5bGUoZm9udFNpemU6IDIwLCBmb250V2VpZ2h0OiBGb250V2VpZ2h0LmJvbGQpLAogICAgICAgIHNoYXBlOiBSb3VuZGVkUmVjdGFuZ2xlQm9yZGVyKAogICAgICAgICAgYm9yZGVyUmFkaXVzOiBCb3JkZXJSYWRpdXMuY2lyY3VsYXIoQXBwUmFkaXVzLm1kKSwKICAgICAgICApLAogICAgICApLAogICAgKSwKICAgIGNhcmRUaGVtZTogQ2FyZFRoZW1lRGF0YSgKICAgICAgY29sb3I6IENvbG9ycy53aGl0ZSwKICAgICAgZWxldmF0aW9uOiAxLAogICAgICBzaGFkb3dDb2xvcjogcC5kYXJrUHJpbWFyeS53aXRoVmFsdWVzKGFscGhhOiAwLjEyKSwKICAgICAgc2hhcGU6IFJvdW5kZWRSZWN0YW5nbGVCb3JkZXIoCiAgICAgICAgYm9yZGVyUmFkaXVzOiBCb3JkZXJSYWRpdXMuY2lyY3VsYXIoQXBwUmFkaXVzLmxnKSwKICAgICAgICBzaWRlOiBCb3JkZXJTaWRlKGNvbG9yOiBwLm91dGxpbmUsIHdpZHRoOiAxKSwKICAgICAgKSwKICAgICksCiAgICBkaXZpZGVyVGhlbWU6IERpdmlkZXJUaGVtZURhdGEoCiAgICAgIGNvbG9yOiBwLm91dGxpbmUsCiAgICAgIHRoaWNrbmVzczogMSwKICAgICAgc3BhY2U6IDEsCiAgICApLAogICAgY2hpcFRoZW1lOiBDaGlwVGhlbWVEYXRhKAogICAgICBiYWNrZ3JvdW5kQ29sb3I6IHAuc3VyZmFjZVdhcm0sCiAgICAgIHNlbGVjdGVkQ29sb3I6IHAubGlnaHRQcmltYXJ5LAogICAgICBkaXNhYmxlZENvbG9yOiBwLnN1cmZhY2VXYXJtLAogICAgICBsYWJlbFN0eWxlOiBUZXh0U3R5bGUoZm9udFNpemU6IDE3LCBjb2xvcjogcC5pbmspLAogICAgICBzZWNvbmRhcnlMYWJlbFN0eWxlOiBUZXh0U3R5bGUoZm9udFNpemU6IDE3LCBjb2xvcjogcC5pbmspLAogICAgICBwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLnN5bW1ldHJpYyhob3Jpem9udGFsOiAxMiwgdmVydGljYWw6IDgpLAogICAgICBzaGFwZTogUm91bmRlZFJlY3RhbmdsZUJvcmRlcigKICAgICAgICBib3JkZXJSYWRpdXM6IEJvcmRlclJhZGl1cy5jaXJjdWxhcigyMCksCiAgICAgICAgc2lkZTogQm9yZGVyU2lkZShjb2xvcjogcC5vdXRsaW5lKSwKICAgICAgKSwKICAgICksCiAgICBpbnB1dERlY29yYXRpb25UaGVtZTogSW5wdXREZWNvcmF0aW9uVGhlbWUoCiAgICAgIGZpbGxlZDogdHJ1ZSwKICAgICAgZmlsbENvbG9yOiBDb2xvcnMud2hpdGUsCiAgICAgIGNvbnRlbnRQYWRkaW5nOgogICAgICAgICAgY29uc3QgRWRnZUluc2V0cy5zeW1tZXRyaWMoaG9yaXpvbnRhbDogMTYsIHZlcnRpY2FsOiAxNCksCiAgICAgIGJvcmRlcjogT3V0bGluZUlucHV0Qm9yZGVyKAogICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDE0KSwKICAgICAgICBib3JkZXJTaWRlOiBCb3JkZXJTaWRlKGNvbG9yOiBwLm91dGxpbmUpLAogICAgICApLAogICAgICBlbmFibGVkQm9yZGVyOiBPdXRsaW5lSW5wdXRCb3JkZXIoCiAgICAgICAgYm9yZGVyUmFkaXVzOiBCb3JkZXJSYWRpdXMuY2lyY3VsYXIoMTQpLAogICAgICAgIGJvcmRlclNpZGU6IEJvcmRlclNpZGUoY29sb3I6IHAub3V0bGluZSksCiAgICAgICksCiAgICAgIGZvY3VzZWRCb3JkZXI6IE91dGxpbmVJbnB1dEJvcmRlcigKICAgICAgICBib3JkZXJSYWRpdXM6IEJvcmRlclJhZGl1cy5jaXJjdWxhcigxNCksCiAgICAgICAgYm9yZGVyU2lkZTogQm9yZGVyU2lkZShjb2xvcjogcC5wcmltYXJ5LCB3aWR0aDogMiksCiAgICAgICksCiAgICApLAogICAgcHJvZ3Jlc3NJbmRpY2F0b3JUaGVtZTogUHJvZ3Jlc3NJbmRpY2F0b3JUaGVtZURhdGEoY29sb3I6IHAucHJpbWFyeSksCiAgICBzd2l0Y2hUaGVtZTogU3dpdGNoVGhlbWVEYXRhKAogICAgICB0aHVtYkNvbG9yOiBXaWRnZXRTdGF0ZVByb3BlcnR5LnJlc29sdmVXaXRoKAogICAgICAgIChzdGF0ZXMpID0+IHN0YXRlcy5jb250YWlucyhXaWRnZXRTdGF0ZS5zZWxlY3RlZCkKICAgICAgICAgICAgPyBwLmFjY2VudAogICAgICAgICAgICA6IENvbG9ycy5ncmV5LAogICAgICApLAogICAgICB0cmFja0NvbG9yOiBXaWRnZXRTdGF0ZVByb3BlcnR5LnJlc29sdmVXaXRoKAogICAgICAgIChzdGF0ZXMpID0+IHN0YXRlcy5jb250YWlucyhXaWRnZXRTdGF0ZS5zZWxlY3RlZCkKICAgICAgICAgICAgPyBwLnByaW1hcnkKICAgICAgICAgICAgOiBDb2xvcnMuZ3JleS5zaGFkZTMwMCwKICAgICAgKSwKICAgICksCiAgICBzbmFja0JhclRoZW1lOiBTbmFja0JhclRoZW1lRGF0YSgKICAgICAgYmFja2dyb3VuZENvbG9yOiBwLmRhcmtQcmltYXJ5LAogICAgICBjb250ZW50VGV4dFN0eWxlOiBjb25zdCBUZXh0U3R5bGUoZm9udFNpemU6IDE3LCBjb2xvcjogQ29sb3JzLndoaXRlKSwKICAgICAgYmVoYXZpb3I6IFNuYWNrQmFyQmVoYXZpb3IuZmxvYXRpbmcsCiAgICAgIHNoYXBlOiBSb3VuZGVkUmVjdGFuZ2xlQm9yZGVyKAogICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKEFwcFJhZGl1cy5zbSksCiAgICAgICksCiAgICApLAogICk7Cn0KClRoZW1lRGF0YSBfYnVpbGREYXJrVGhlbWUoQXBwUGFsZXR0ZSBwKSB7CiAgcmV0dXJuIFRoZW1lRGF0YSgKICAgIHVzZU1hdGVyaWFsMzogdHJ1ZSwKICAgIGJyaWdodG5lc3M6IEJyaWdodG5lc3MuZGFyaywKICAgIGNvbG9yU2NoZW1lOiBDb2xvclNjaGVtZS5kYXJrKAogICAgICBwcmltYXJ5OiBwLmRhcmtQcmltYXJ5QnJpZ2h0LAogICAgICBvblByaW1hcnk6IHAuZGFya1ByaW1hcnksCiAgICAgIHByaW1hcnlDb250YWluZXI6IHAuZGFya1N1cmZhY2UsCiAgICAgIG9uUHJpbWFyeUNvbnRhaW5lcjogcC5kYXJrSW5rLAogICAgICBzZWNvbmRhcnk6IHAuZGFya0FjY2VudCwKICAgICAgb25TZWNvbmRhcnk6IHAuZGFya1ByaW1hcnksCiAgICAgIHRlcnRpYXJ5OiBwLmRhcmtBY2NlbnQsCiAgICAgIHN1cmZhY2U6IHAuZGFya0JhY2tncm91bmQsCiAgICAgIG9uU3VyZmFjZTogcC5kYXJrSW5rLAogICAgICBzdXJmYWNlQ29udGFpbmVySGlnaGVzdDogcC5kYXJrQ2FyZCwKICAgICAgb3V0bGluZTogcC5kYXJrT3V0bGluZSwKICAgICAgZXJyb3I6IGNvbnN0IENvbG9yKDB4RkZGRjhBODApLAogICAgKSwKICAgIHNjYWZmb2xkQmFja2dyb3VuZENvbG9yOiBwLmRhcmtCYWNrZ3JvdW5kLAogICAgYXBwQmFyVGhlbWU6IEFwcEJhclRoZW1lKAogICAgICBiYWNrZ3JvdW5kQ29sb3I6IHAuZGFya1ByaW1hcnksCiAgICAgIGZvcmVncm91bmRDb2xvcjogcC5kYXJrSW5rLAogICAgICBjZW50ZXJUaXRsZTogdHJ1ZSwKICAgICAgZWxldmF0aW9uOiAwLAogICAgICBzY3JvbGxlZFVuZGVyRWxldmF0aW9uOiAwLAogICAgICB0aXRsZVRleHRTdHlsZTogVGV4dFN0eWxlKAogICAgICAgIGZvbnRTaXplOiAyMiwKICAgICAgICBmb250V2VpZ2h0OiBGb250V2VpZ2h0LmJvbGQsCiAgICAgICAgY29sb3I6IHAuZGFya0luaywKICAgICAgICBsZXR0ZXJTcGFjaW5nOiAwLjIsCiAgICAgICksCiAgICApLAogICAgdGV4dFRoZW1lOiBUZXh0VGhlbWUoCiAgICAgIGhlYWRsaW5lU21hbGw6IFRleHRTdHlsZSgKICAgICAgICBmb250U2l6ZTogMjQsCiAgICAgICAgZm9udFdlaWdodDogRm9udFdlaWdodC5ib2xkLAogICAgICAgIGNvbG9yOiBwLmRhcmtJbmssCiAgICAgICAgaGVpZ2h0OiAxLjM1LAogICAgICApLAogICAgICB0aXRsZUxhcmdlOiBUZXh0U3R5bGUoCiAgICAgICAgZm9udFNpemU6IDIyLAogICAgICAgIGZvbnRXZWlnaHQ6IEZvbnRXZWlnaHQuYm9sZCwKICAgICAgICBjb2xvcjogcC5kYXJrSW5rLAogICAgICAgIGhlaWdodDogMS4zNSwKICAgICAgKSwKICAgICAgdGl0bGVNZWRpdW06IFRleHRTdHlsZSgKICAgICAgICBmb250U2l6ZTogMjAsCiAgICAgICAgZm9udFdlaWdodDogRm9udFdlaWdodC53NjAwLAogICAgICAgIGNvbG9yOiBwLmRhcmtJbmssCiAgICAgICAgaGVpZ2h0OiAxLjQsCiAgICAgICksCiAgICAgIGJvZHlMYXJnZTogVGV4dFN0eWxlKGZvbnRTaXplOiAxOSwgY29sb3I6IHAuZGFya0luaywgaGVpZ2h0OiAxLjUpLAogICAgICBib2R5TWVkaXVtOiBUZXh0U3R5bGUoZm9udFNpemU6IDE4LCBjb2xvcjogcC5kYXJrSW5rLCBoZWlnaHQ6IDEuNSksCiAgICAgIGJvZHlTbWFsbDogVGV4dFN0eWxlKGZvbnRTaXplOiAxNiwgY29sb3I6IHAuZGFya011dGVkLCBoZWlnaHQ6IDEuNDUpLAogICAgKSwKICAgIGVsZXZhdGVkQnV0dG9uVGhlbWU6IEVsZXZhdGVkQnV0dG9uVGhlbWVEYXRhKAogICAgICBzdHlsZTogRWxldmF0ZWRCdXR0b24uc3R5bGVGcm9tKAogICAgICAgIGJhY2tncm91bmRDb2xvcjogcC5kYXJrUHJpbWFyeUJyaWdodCwKICAgICAgICBmb3JlZ3JvdW5kQ29sb3I6IHAuZGFya1ByaW1hcnksCiAgICAgICAgbWluaW11bVNpemU6IGNvbnN0IFNpemUuZnJvbUhlaWdodCg1NiksCiAgICAgICAgZWxldmF0aW9uOiAyLAogICAgICAgIHNpZGU6IEJvcmRlclNpZGUoY29sb3I6IHAuZGFya0FjY2VudCwgd2lkdGg6IDEpLAogICAgICAgIHRleHRTdHlsZTogY29uc3QgVGV4dFN0eWxlKGZvbnRTaXplOiAyMCwgZm9udFdlaWdodDogRm9udFdlaWdodC5ib2xkKSwKICAgICAgICBzaGFwZTogUm91bmRlZFJlY3RhbmdsZUJvcmRlcigKICAgICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKEFwcFJhZGl1cy5tZCksCiAgICAgICAgKSwKICAgICAgKSwKICAgICksCiAgICBvdXRsaW5lZEJ1dHRvblRoZW1lOiBPdXRsaW5lZEJ1dHRvblRoZW1lRGF0YSgKICAgICAgc3R5bGU6IE91dGxpbmVkQnV0dG9uLnN0eWxlRnJvbSgKICAgICAgICBmb3JlZ3JvdW5kQ29sb3I6IHAuZGFya1ByaW1hcnlCcmlnaHQsCiAgICAgICAgbWluaW11bVNpemU6IGNvbnN0IFNpemUuZnJvbUhlaWdodCg1NiksCiAgICAgICAgc2lkZTogQm9yZGVyU2lkZShjb2xvcjogcC5kYXJrUHJpbWFyeUJyaWdodCwgd2lkdGg6IDIpLAogICAgICAgIHRleHRTdHlsZTogY29uc3QgVGV4dFN0eWxlKGZvbnRTaXplOiAyMCwgZm9udFdlaWdodDogRm9udFdlaWdodC5ib2xkKSwKICAgICAgICBzaGFwZTogUm91bmRlZFJlY3RhbmdsZUJvcmRlcigKICAgICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKEFwcFJhZGl1cy5tZCksCiAgICAgICAgKSwKICAgICAgKSwKICAgICksCiAgICBjYXJkVGhlbWU6IENhcmRUaGVtZURhdGEoCiAgICAgIGNvbG9yOiBwLmRhcmtDYXJkLAogICAgICBlbGV2YXRpb246IDEsCiAgICAgIHNoYXBlOiBSb3VuZGVkUmVjdGFuZ2xlQm9yZGVyKAogICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKEFwcFJhZGl1cy5sZyksCiAgICAgICAgc2lkZTogQm9yZGVyU2lkZShjb2xvcjogcC5kYXJrT3V0bGluZSwgd2lkdGg6IDEpLAogICAgICApLAogICAgKSwKICAgIGRpdmlkZXJUaGVtZTogRGl2aWRlclRoZW1lRGF0YSgKICAgICAgY29sb3I6IHAuZGFya091dGxpbmUsCiAgICAgIHRoaWNrbmVzczogMSwKICAgICAgc3BhY2U6IDEsCiAgICApLAogICAgY2hpcFRoZW1lOiBDaGlwVGhlbWVEYXRhKAogICAgICBiYWNrZ3JvdW5kQ29sb3I6IHAuZGFya0NhcmQsCiAgICAgIHNlbGVjdGVkQ29sb3I6IHAuZGFya1N1cmZhY2UsCiAgICAgIGRpc2FibGVkQ29sb3I6IHAuZGFya0NhcmQsCiAgICAgIGxhYmVsU3R5bGU6IFRleHRTdHlsZShmb250U2l6ZTogMTcsIGNvbG9yOiBwLmRhcmtJbmspLAogICAgICBzZWNvbmRhcnlMYWJlbFN0eWxlOiBUZXh0U3R5bGUoZm9udFNpemU6IDE3LCBjb2xvcjogcC5kYXJrSW5rKSwKICAgICAgcGFkZGluZzogY29uc3QgRWRnZUluc2V0cy5zeW1tZXRyaWMoaG9yaXpvbnRhbDogMTIsIHZlcnRpY2FsOiA4KSwKICAgICAgc2hhcGU6IFJvdW5kZWRSZWN0YW5nbGVCb3JkZXIoCiAgICAgICAgYm9yZGVyUmFkaXVzOiBCb3JkZXJSYWRpdXMuY2lyY3VsYXIoMjApLAogICAgICAgIHNpZGU6IEJvcmRlclNpZGUoY29sb3I6IHAuZGFya091dGxpbmUpLAogICAgICApLAogICAgKSwKICAgIGlucHV0RGVjb3JhdGlvblRoZW1lOiBJbnB1dERlY29yYXRpb25UaGVtZSgKICAgICAgZmlsbGVkOiB0cnVlLAogICAgICBmaWxsQ29sb3I6IHAuZGFya0NhcmQsCiAgICAgIGNvbnRlbnRQYWRkaW5nOgogICAgICAgICAgY29uc3QgRWRnZUluc2V0cy5zeW1tZXRyaWMoaG9yaXpvbnRhbDogMTYsIHZlcnRpY2FsOiAxNCksCiAgICAgIGJvcmRlcjogT3V0bGluZUlucHV0Qm9yZGVyKAogICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDE0KSwKICAgICAgICBib3JkZXJTaWRlOiBCb3JkZXJTaWRlKGNvbG9yOiBwLmRhcmtPdXRsaW5lKSwKICAgICAgKSwKICAgICAgZW5hYmxlZEJvcmRlcjogT3V0bGluZUlucHV0Qm9yZGVyKAogICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDE0KSwKICAgICAgICBib3JkZXJTaWRlOiBCb3JkZXJTaWRlKGNvbG9yOiBwLmRhcmtPdXRsaW5lKSwKICAgICAgKSwKICAgICAgZm9jdXNlZEJvcmRlcjogT3V0bGluZUlucHV0Qm9yZGVyKAogICAgICAgIGJvcmRlclJhZGl1czogQm9yZGVyUmFkaXVzLmNpcmN1bGFyKDE0KSwKICAgICAgICBib3JkZXJTaWRlOiBCb3JkZXJTaWRlKGNvbG9yOiBwLmRhcmtQcmltYXJ5QnJpZ2h0LCB3aWR0aDogMiksCiAgICAgICksCiAgICApLAogICAgcHJvZ3Jlc3NJbmRpY2F0b3JUaGVtZToKICAgICAgICBQcm9ncmVzc0luZGljYXRvclRoZW1lRGF0YShjb2xvcjogcC5kYXJrUHJpbWFyeUJyaWdodCksCiAgICBzd2l0Y2hUaGVtZTogU3dpdGNoVGhlbWVEYXRhKAogICAgICB0aHVtYkNvbG9yOiBXaWRnZXRTdGF0ZVByb3BlcnR5LnJlc29sdmVXaXRoKAogICAgICAgIChzdGF0ZXMpID0+IHN0YXRlcy5jb250YWlucyhXaWRnZXRTdGF0ZS5zZWxlY3RlZCkKICAgICAgICAgICAgPyBwLmRhcmtBY2NlbnQKICAgICAgICAgICAgOiBDb2xvcnMuZ3JleSwKICAgICAgKSwKICAgICAgdHJhY2tDb2xvcjogV2lkZ2V0U3RhdGVQcm9wZXJ0eS5yZXNvbHZlV2l0aCgKICAgICAgICAoc3RhdGVzKSA9PiBzdGF0ZXMuY29udGFpbnMoV2lkZ2V0U3RhdGUuc2VsZWN0ZWQpCiAgICAgICAgICAgID8gcC5kYXJrUHJpbWFyeUJyaWdodAogICAgICAgICAgICA6IENvbG9ycy5ncmV5LnNoYWRlNzAwLAogICAgICApLAogICAgKSwKICAgIHNuYWNrQmFyVGhlbWU6IFNuYWNrQmFyVGhlbWVEYXRhKAogICAgICBiYWNrZ3JvdW5kQ29sb3I6IHAuZGFya0NhcmQsCiAgICAgIGNvbnRlbnRUZXh0U3R5bGU6IFRleHRTdHlsZShmb250U2l6ZTogMTcsIGNvbG9yOiBwLmRhcmtJbmspLAogICAgICBiZWhhdmlvcjogU25hY2tCYXJCZWhhdmlvci5mbG9hdGluZywKICAgICAgc2hhcGU6IFJvdW5kZWRSZWN0YW5nbGVCb3JkZXIoCiAgICAgICAgYm9yZGVyUmFkaXVzOiBCb3JkZXJSYWRpdXMuY2lyY3VsYXIoQXBwUmFkaXVzLnNtKSwKICAgICAgKSwKICAgICksCiAgKTsKfQoKLy8vIExpZ2h0IHRoZW1lIGZvciBbaWRdIChlbWVyYWxkIGJ5IGRlZmF1bHQpLgpUaGVtZURhdGEgYXBwVGhlbWVGb3IoQXBwUGFsZXR0ZUlkIGlkKSA9PgogICAgX2J1aWxkTGlnaHRUaGVtZShrQXBwUGFsZXR0ZXNbaWRdISk7CgovLy8gRGFyayB0aGVtZSBmb3IgW2lkXSAoZW1lcmFsZCBieSBkZWZhdWx0KS4KVGhlbWVEYXRhIGFwcERhcmtUaGVtZUZvcihBcHBQYWxldHRlSWQgaWQpID0+CiAgICBfYnVpbGREYXJrVGhlbWUoa0FwcFBhbGV0dGVzW2lkXSEpOwoKLy8vIERlZmF1bHQgbGlnaHQgdGhlbWUgKGVtZXJhbGQgKyBnb2xkKS4gS2VwdCBmb3IgY29tcGF0aWJpbGl0eS4KVGhlbWVEYXRhIGFwcFRoZW1lKCkgPT4gYXBwVGhlbWVGb3IoQXBwUGFsZXR0ZUlkLmVtZXJhbGQpOwoKLy8vIERlZmF1bHQgZGFyayB0aGVtZSAoZW1lcmFsZCArIGdvbGQpLiBLZXB0IGZvciBjb21wYXRpYmlsaXR5LgpUaGVtZURhdGEgYXBwRGFya1RoZW1lKCkgPT4gYXBwRGFya1RoZW1lRm9yKEFwcFBhbGV0dGVJZC5lbWVyYWxkKTsKCi8vLyBSZXVzYWJsZSBzZWN0aW9uIGhlYWRpbmcgdXNlZCBhY3Jvc3Mgc2NyZWVucy4KY2xhc3MgU2VjdGlvblRpdGxlIGV4dGVuZHMgU3RhdGVsZXNzV2lkZ2V0IHsKICBmaW5hbCBTdHJpbmcgdGV4dDsKICBjb25zdCBTZWN0aW9uVGl0bGUodGhpcy50ZXh0LCB7c3VwZXIua2V5fSk7CgogIEBvdmVycmlkZQogIFdpZGdldCBidWlsZChCdWlsZENvbnRleHQgY29udGV4dCkgewogICAgcmV0dXJuIFBhZGRpbmcoCiAgICAgIHBhZGRpbmc6IGNvbnN0IEVkZ2VJbnNldHMub25seSh0b3A6IDIwLCBib3R0b206IDgpLAogICAgICBjaGlsZDogVGV4dCgKICAgICAgICB0ZXh0LAogICAgICAgIHN0eWxlOiBUaGVtZS5vZihjb250ZXh0KS50ZXh0VGhlbWUudGl0bGVMYXJnZSwKICAgICAgKSwKICAgICk7CiAgfQp9CgovLy8gRnVsbC1zY3JlZW4gbG9hZGluZyBzdGF0ZSB3aXRoIGEgQmFuZ2xhIG1lc3NhZ2UuCmNsYXNzIExvYWRpbmdWaWV3IGV4dGVuZHMgU3RhdGVsZXNzV2lkZ2V0IHsKICBmaW5hbCBTdHJpbmcgbWVzc2FnZTsKICBjb25zdCBMb2FkaW5nVmlldyh7c3VwZXIua2V5LCB0aGlzLm1lc3NhZ2UgPSAn4Kay4KeL4KahIOCmueCmmuCnjeCmm+Cnh+KApid9KTsKCiAgQG92ZXJyaWRlCiAgV2lkZ2V0IGJ1aWxkKEJ1aWxkQ29udGV4dCBjb250ZXh0KSB7CiAgICByZXR1cm4gQ2VudGVyKAogICAgICBjaGlsZDogQ29sdW1uKAogICAgICAgIG1haW5BeGlzU2l6ZTogTWFpbkF4aXNTaXplLm1pbiwKICAgICAgICBjaGlsZHJlbjogWwogICAgICAgICAgY29uc3QgQ2lyY3VsYXJQcm9ncmVzc0luZGljYXRvcihjb2xvcjogQXBwQ29sb3JzLmdyZWVuKSwKICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogMTYpLAogICAgICAgICAgVGV4dChtZXNzYWdlLCBzdHlsZTogVGhlbWUub2YoY29udGV4dCkudGV4dFRoZW1lLmJvZHlMYXJnZSksCiAgICAgICAgXSwKICAgICAgKSwKICAgICk7CiAgfQp9CgovLy8gRnVsbC1zY3JlZW4gZXJyb3Igc3RhdGUgd2l0aCBhIHJldHJ5IGJ1dHRvbi4gRXZlcnkgbmV0d29yayBzY3JlZW4gdXNlcyB0aGlzLgpjbGFzcyBFcnJvclZpZXcgZXh0ZW5kcyBTdGF0ZWxlc3NXaWRnZXQgewogIGZpbmFsIFN0cmluZyBtZXNzYWdlOwogIGZpbmFsIFZvaWRDYWxsYmFjayBvblJldHJ5OwogIGNvbnN0IEVycm9yVmlldyh7c3VwZXIua2V5LCByZXF1aXJlZCB0aGlzLm1lc3NhZ2UsIHJlcXVpcmVkIHRoaXMub25SZXRyeX0pOwoKICBAb3ZlcnJpZGUKICBXaWRnZXQgYnVpbGQoQnVpbGRDb250ZXh0IGNvbnRleHQpIHsKICAgIHJldHVybiBDZW50ZXIoCiAgICAgIGNoaWxkOiBQYWRkaW5nKAogICAgICAgIHBhZGRpbmc6IGNvbnN0IEVkZ2VJbnNldHMuYWxsKDI0KSwKICAgICAgICBjaGlsZDogQ29sdW1uKAogICAgICAgICAgbWFpbkF4aXNTaXplOiBNYWluQXhpc1NpemUubWluLAogICAgICAgICAgY2hpbGRyZW46IFsKICAgICAgICAgICAgY29uc3QgSWNvbihJY29ucy5jbG91ZF9vZmYsIHNpemU6IDU2LCBjb2xvcjogQXBwQ29sb3JzLm11dGVkKSwKICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiAxMiksCiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgbWVzc2FnZSwKICAgICAgICAgICAgICB0ZXh0QWxpZ246IFRleHRBbGlnbi5jZW50ZXIsCiAgICAgICAgICAgICAgc3R5bGU6IFRoZW1lLm9mKGNvbnRleHQpLnRleHRUaGVtZS5ib2R5TGFyZ2UsCiAgICAgICAgICAgICksCiAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogMjApLAogICAgICAgICAgICBTaXplZEJveCgKICAgICAgICAgICAgICB3aWR0aDogZG91YmxlLmluZmluaXR5LAogICAgICAgICAgICAgIGNoaWxkOiBFbGV2YXRlZEJ1dHRvbigKICAgICAgICAgICAgICAgIG9uUHJlc3NlZDogb25SZXRyeSwKICAgICAgICAgICAgICAgIGNoaWxkOiBjb25zdCBUZXh0KCfgpobgpqzgpr7gprAg4Kaa4KeH4Ka34KeN4Kaf4Ka+IOCmleCmsOCngeCmqCcpLAogICAgICAgICAgICAgICksCiAgICAgICAgICAgICksCiAgICAgICAgICBdLAogICAgICAgICksCiAgICAgICksCiAgICApOwogIH0KfQo=
+import 'package:material_ui/material_ui.dart';
+
+import 'services/storage_service.dart';
+
+/// Single source of truth for the app's look.
+///
+/// Design system: 3 colour palettes (emerald, teal, navy), each with a
+/// matching light + dark theme. Large text and large touch targets
+/// (elderly-friendly). The user picks a palette on the home screen;
+/// the choice is saved and applied app-wide.
+///
+/// [AppColors] keeps the emerald defaults so every existing screen
+/// keeps working — new code should prefer the palette-aware theme
+/// (Theme.of(context).colorScheme) or [AppSpacing]/[AppRadius].
+class AppColors {
+  // Primary greens — deep, rich emerald (not flat bright green).
+  static const Color green = Color(0xFF0B5D3B);
+  static const Color darkGreen = Color(0xFF062E1E);
+  static const Color emerald = Color(0xFF127A4C);
+  static const Color lightGreen = Color(0xFFE7F3EC);
+  // Gold — soft champagne brass, premium rather than yellow.
+  static const Color gold = Color(0xFFC6A15B);
+  static const Color goldDeep = Color(0xFF9A7B2D);
+  static const Color goldLight = Color(0xFFF7ECD2);
+  // Neutrals — warm ivory paper, never cold grey.
+  static const Color cream = Color(0xFFFAF6EC);
+  static const Color surfaceWarm = Color(0xFFF3EDDD);
+  static const Color ink = Color(0xFF1B2420);
+  static const Color muted = Color(0xFF5E6B63);
+  static const Color outlineSoft = Color(0xFFDCD2B4);
+  static const Color danger = Color(0xFFB42318);
+
+  // Dark theme colours.
+  static const Color darkBackground = Color(0xFF0B1F16);
+  static const Color darkSurface = Color(0xFF12291E);
+  static const Color darkCard = Color(0xFF162E23);
+  static const Color darkEmerald = Color(0xFF2FA36B);
+  static const Color darkGold = Color(0xFFD8B45C);
+  static const Color darkInk = Color(0xFFF2EFE6);
+  static const Color darkMuted = Color(0xFFA8B5AC);
+  static const Color darkOutline = Color(0xFF2E4A3A);
+}
+
+/// The three colour palettes the user can choose from.
+enum AppPaletteId { emerald, teal, navy }
+
+/// All colours of one palette, light + dark.
+class AppPalette {
+  final String banglaName;
+  final Color primary;
+  final Color darkPrimary;
+  final Color midPrimary;
+  final Color lightPrimary;
+  final Color accent;
+  final Color accentDeep;
+  final Color accentLight;
+  final Color background;
+  final Color surfaceWarm;
+  final Color ink;
+  final Color muted;
+  final Color outline;
+  final Color darkBackground;
+  final Color darkSurface;
+  final Color darkCard;
+  final Color darkPrimaryBright;
+  final Color darkAccent;
+  final Color darkInk;
+  final Color darkMuted;
+  final Color darkOutline;
+
+  const AppPalette({
+    required this.banglaName,
+    required this.primary,
+    required this.darkPrimary,
+    required this.midPrimary,
+    required this.lightPrimary,
+    required this.accent,
+    required this.accentDeep,
+    required this.accentLight,
+    required this.background,
+    required this.surfaceWarm,
+    required this.ink,
+    required this.muted,
+    required this.outline,
+    required this.darkBackground,
+    required this.darkSurface,
+    required this.darkCard,
+    required this.darkPrimaryBright,
+    required this.darkAccent,
+    required this.darkInk,
+    required this.darkMuted,
+    required this.darkOutline,
+  });
+}
+
+const Map<AppPaletteId, AppPalette> kAppPalettes = {
+  AppPaletteId.emerald: AppPalette(
+    banglaName: 'পান্না-সবুজ + সোনালি',
+    primary: Color(0xFF0B5D3B),
+    darkPrimary: Color(0xFF062E1E),
+    midPrimary: Color(0xFF127A4C),
+    lightPrimary: Color(0xFFE7F3EC),
+    accent: Color(0xFFC6A15B),
+    accentDeep: Color(0xFF9A7B2D),
+    accentLight: Color(0xFFF7ECD2),
+    background: Color(0xFFFAF6EC),
+    surfaceWarm: Color(0xFFF3EDDD),
+    ink: Color(0xFF1B2420),
+    muted: Color(0xFF5E6B63),
+    outline: Color(0xFFDCD2B4),
+    darkBackground: Color(0xFF0B1F16),
+    darkSurface: Color(0xFF12291E),
+    darkCard: Color(0xFF162E23),
+    darkPrimaryBright: Color(0xFF2FA36B),
+    darkAccent: Color(0xFFD8B45C),
+    darkInk: Color(0xFFF2EFE6),
+    darkMuted: Color(0xFFA8B5AC),
+    darkOutline: Color(0xFF2E4A3A),
+  ),
+  AppPaletteId.teal: AppPalette(
+    banglaName: 'টিল + বালি',
+    primary: Color(0xFF0F766E),
+    darkPrimary: Color(0xFF083E3A),
+    midPrimary: Color(0xFF14B8A6),
+    lightPrimary: Color(0xFFE6F5F3),
+    accent: Color(0xFFD9B36A),
+    accentDeep: Color(0xFF8C6D1F),
+    accentLight: Color(0xFFF8EDD3),
+    background: Color(0xFFF7F5EE),
+    surfaceWarm: Color(0xFFEFEAD9),
+    ink: Color(0xFF16211F),
+    muted: Color(0xFF5B6B66),
+    outline: Color(0xFFD8CDB2),
+    darkBackground: Color(0xFF0A1F1D),
+    darkSurface: Color(0xFF102825),
+    darkCard: Color(0xFF142F2B),
+    darkPrimaryBright: Color(0xFF2DD4BF),
+    darkAccent: Color(0xFFE3C078),
+    darkInk: Color(0xFFF0EFE8),
+    darkMuted: Color(0xFFA3B3AD),
+    darkOutline: Color(0xFF234A44),
+  ),
+  AppPaletteId.navy: AppPalette(
+    banglaName: 'গাঢ় নীল + সোনালি',
+    primary: Color(0xFF1E3A5F),
+    darkPrimary: Color(0xFF0E1E33),
+    midPrimary: Color(0xFF2C5F8A),
+    lightPrimary: Color(0xFFE8EEF5),
+    accent: Color(0xFFC6A15B),
+    accentDeep: Color(0xFF9A7B2D),
+    accentLight: Color(0xFFF7ECD2),
+    background: Color(0xFFF6F4EC),
+    surfaceWarm: Color(0xFFECE7D8),
+    ink: Color(0xFF1A2230),
+    muted: Color(0xFF5A6675),
+    outline: Color(0xFFD3D0C2),
+    darkBackground: Color(0xFF0B1526),
+    darkSurface: Color(0xFF111E33),
+    darkCard: Color(0xFF16263F),
+    darkPrimaryBright: Color(0xFF6EA8D8),
+    darkAccent: Color(0xFFD8B45C),
+    darkInk: Color(0xFFF0EFE8),
+    darkMuted: Color(0xFFA8B2C0),
+    darkOutline: Color(0xFF24344D),
+  ),
+};
+
+/// Holds the current palette and rebuilds the app when it changes.
+/// Call [init] once in main() after StorageService.init().
+class AppThemeController {
+  static final ValueNotifier<AppPaletteId> palette =
+      ValueNotifier(AppPaletteId.emerald);
+
+  static void init(String savedId) {
+    palette.value = AppPaletteId.values.firstWhere(
+      (e) => e.name == savedId,
+      orElse: () => AppPaletteId.emerald,
+    );
+  }
+
+  static Future<void> setPalette(AppPaletteId id) async {
+    palette.value = id;
+    await StorageService.setPaletteId(id.name);
+  }
+}
+
+/// Spacing scale — every screen uses these steps, never magic numbers.
+class AppSpacing {
+  static const double xs = 4;
+  static const double sm = 8;
+  static const double md = 12;
+  static const double lg = 16;
+  static const double xl = 20;
+  static const double xxl = 24;
+}
+
+/// Corner radius scale — one family of rounded shapes.
+class AppRadius {
+  static const double sm = 12;
+  static const double md = 16;
+  static const double lg = 18;
+  static const double xl = 24;
+}
+
+ThemeData _buildLightTheme(AppPalette p) {
+  return ThemeData(
+    useMaterial3: true,
+    colorScheme: ColorScheme.light(
+      primary: p.primary,
+      onPrimary: Colors.white,
+      primaryContainer: p.lightPrimary,
+      onPrimaryContainer: p.darkPrimary,
+      secondary: p.accent,
+      onSecondary: p.ink,
+      tertiary: p.accentDeep,
+      surface: p.background,
+      onSurface: p.ink,
+      surfaceContainerHighest: p.surfaceWarm,
+      outline: p.outline,
+      error: AppColors.danger,
+    ),
+    scaffoldBackgroundColor: p.background,
+    appBarTheme: AppBarTheme(
+      backgroundColor: p.darkPrimary,
+      foregroundColor: Colors.white,
+      centerTitle: true,
+      elevation: 0,
+      scrolledUnderElevation: 0,
+      titleTextStyle: const TextStyle(
+        fontSize: 22,
+        fontWeight: FontWeight.bold,
+        color: Colors.white,
+        letterSpacing: 0.2,
+      ),
+    ),
+    textTheme: TextTheme(
+      headlineSmall: TextStyle(
+        fontSize: 24,
+        fontWeight: FontWeight.bold,
+        color: p.ink,
+        height: 1.35,
+      ),
+      titleLarge: TextStyle(
+        fontSize: 22,
+        fontWeight: FontWeight.bold,
+        color: p.ink,
+        height: 1.35,
+      ),
+      titleMedium: TextStyle(
+        fontSize: 20,
+        fontWeight: FontWeight.w600,
+        color: p.ink,
+        height: 1.4,
+      ),
+      bodyLarge: TextStyle(fontSize: 19, color: p.ink, height: 1.5),
+      bodyMedium: TextStyle(fontSize: 18, color: p.ink, height: 1.5),
+      bodySmall: TextStyle(fontSize: 16, color: p.muted, height: 1.45),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        backgroundColor: p.primary,
+        foregroundColor: Colors.white,
+        minimumSize: const Size.fromHeight(56),
+        elevation: 2,
+        side: BorderSide(color: p.accent, width: 1),
+        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadius.md),
+        ),
+      ),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style: OutlinedButton.styleFrom(
+        foregroundColor: p.primary,
+        minimumSize: const Size.fromHeight(56),
+        side: BorderSide(color: p.primary, width: 2),
+        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadius.md),
+        ),
+      ),
+    ),
+    cardTheme: CardThemeData(
+      color: Colors.white,
+      elevation: 1,
+      shadowColor: p.darkPrimary.withValues(alpha: 0.12),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppRadius.lg),
+        side: BorderSide(color: p.outline, width: 1),
+      ),
+    ),
+    dividerTheme: DividerThemeData(
+      color: p.outline,
+      thickness: 1,
+      space: 1,
+    ),
+    chipTheme: ChipThemeData(
+      backgroundColor: p.surfaceWarm,
+      selectedColor: p.lightPrimary,
+      disabledColor: p.surfaceWarm,
+      labelStyle: TextStyle(fontSize: 17, color: p.ink),
+      secondaryLabelStyle: TextStyle(fontSize: 17, color: p.ink),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(20),
+        side: BorderSide(color: p.outline),
+      ),
+    ),
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: Colors.white,
+      contentPadding:
+          const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+      border: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: p.outline),
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: p.outline),
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: p.primary, width: 2),
+      ),
+    ),
+    progressIndicatorTheme: ProgressIndicatorThemeData(color: p.primary),
+    switchTheme: SwitchThemeData(
+      thumbColor: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.selected)
+            ? p.accent
+            : Colors.grey,
+      ),
+      trackColor: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.selected)
+            ? p.primary
+            : Colors.grey.shade300,
+      ),
+    ),
+    snackBarTheme: SnackBarThemeData(
+      backgroundColor: p.darkPrimary,
+      contentTextStyle: const TextStyle(fontSize: 17, color: Colors.white),
+      behavior: SnackBarBehavior.floating,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppRadius.sm),
+      ),
+    ),
+  );
+}
+
+ThemeData _buildDarkTheme(AppPalette p) {
+  return ThemeData(
+    useMaterial3: true,
+    brightness: Brightness.dark,
+    colorScheme: ColorScheme.dark(
+      primary: p.darkPrimaryBright,
+      onPrimary: p.darkPrimary,
+      primaryContainer: p.darkSurface,
+      onPrimaryContainer: p.darkInk,
+      secondary: p.darkAccent,
+      onSecondary: p.darkPrimary,
+      tertiary: p.darkAccent,
+      surface: p.darkBackground,
+      onSurface: p.darkInk,
+      surfaceContainerHighest: p.darkCard,
+      outline: p.darkOutline,
+      error: const Color(0xFFFF8A80),
+    ),
+    scaffoldBackgroundColor: p.darkBackground,
+    appBarTheme: AppBarTheme(
+      backgroundColor: p.darkPrimary,
+      foregroundColor: p.darkInk,
+      centerTitle: true,
+      elevation: 0,
+      scrolledUnderElevation: 0,
+      titleTextStyle: TextStyle(
+        fontSize: 22,
+        fontWeight: FontWeight.bold,
+        color: p.darkInk,
+        letterSpacing: 0.2,
+      ),
+    ),
+    textTheme: TextTheme(
+      headlineSmall: TextStyle(
+        fontSize: 24,
+        fontWeight: FontWeight.bold,
+        color: p.darkInk,
+        height: 1.35,
+      ),
+      titleLarge: TextStyle(
+        fontSize: 22,
+        fontWeight: FontWeight.bold,
+        color: p.darkInk,
+        height: 1.35,
+      ),
+      titleMedium: TextStyle(
+        fontSize: 20,
+        fontWeight: FontWeight.w600,
+        color: p.darkInk,
+        height: 1.4,
+      ),
+      bodyLarge: TextStyle(fontSize: 19, color: p.darkInk, height: 1.5),
+      bodyMedium: TextStyle(fontSize: 18, color: p.darkInk, height: 1.5),
+      bodySmall: TextStyle(fontSize: 16, color: p.darkMuted, height: 1.45),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        backgroundColor: p.darkPrimaryBright,
+        foregroundColor: p.darkPrimary,
+        minimumSize: const Size.fromHeight(56),
+        elevation: 2,
+        side: BorderSide(color: p.darkAccent, width: 1),
+        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadius.md),
+        ),
+      ),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style: OutlinedButton.styleFrom(
+        foregroundColor: p.darkPrimaryBright,
+        minimumSize: const Size.fromHeight(56),
+        side: BorderSide(color: p.darkPrimaryBright, width: 2),
+        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadius.md),
+        ),
+      ),
+    ),
+    cardTheme: CardThemeData(
+      color: p.darkCard,
+      elevation: 1,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppRadius.lg),
+        side: BorderSide(color: p.darkOutline, width: 1),
+      ),
+    ),
+    dividerTheme: DividerThemeData(
+      color: p.darkOutline,
+      thickness: 1,
+      space: 1,
+    ),
+    chipTheme: ChipThemeData(
+      backgroundColor: p.darkCard,
+      selectedColor: p.darkSurface,
+      disabledColor: p.darkCard,
+      labelStyle: TextStyle(fontSize: 17, color: p.darkInk),
+      secondaryLabelStyle: TextStyle(fontSize: 17, color: p.darkInk),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(20),
+        side: BorderSide(color: p.darkOutline),
+      ),
+    ),
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: p.darkCard,
+      contentPadding:
+          const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+      border: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: p.darkOutline),
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: p.darkOutline),
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: p.darkPrimaryBright, width: 2),
+      ),
+    ),
+    progressIndicatorTheme:
+        ProgressIndicatorThemeData(color: p.darkPrimaryBright),
+    switchTheme: SwitchThemeData(
+      thumbColor: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.selected)
+            ? p.darkAccent
+            : Colors.grey,
+      ),
+      trackColor: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.selected)
+            ? p.darkPrimaryBright
+            : Colors.grey.shade700,
+      ),
+    ),
+    snackBarTheme: SnackBarThemeData(
+      backgroundColor: p.darkCard,
+      contentTextStyle: TextStyle(fontSize: 17, color: p.darkInk),
+      behavior: SnackBarBehavior.floating,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppRadius.sm),
+      ),
+    ),
+  );
+}
+
+/// Light theme for [id] (emerald by default).
+ThemeData appThemeFor(AppPaletteId id) =>
+    _buildLightTheme(kAppPalettes[id]!);
+
+/// Dark theme for [id] (emerald by default).
+ThemeData appDarkThemeFor(AppPaletteId id) =>
+    _buildDarkTheme(kAppPalettes[id]!);
+
+/// Default light theme (emerald + gold). Kept for compatibility.
+ThemeData appTheme() => appThemeFor(AppPaletteId.emerald);
+
+/// Default dark theme (emerald + gold). Kept for compatibility.
+ThemeData appDarkTheme() => appDarkThemeFor(AppPaletteId.emerald);
+
+/// Reusable section heading used across screens.
+class SectionTitle extends StatelessWidget {
+  final String text;
+  const SectionTitle(this.text, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.only(top: 20, bottom: 8),
+      child: Text(
+        text,
+        style: Theme.of(context).textTheme.titleLarge,
+      ),
+    );
+  }
+}
+
+/// Full-screen loading state with a Bangla message.
+class LoadingView extends StatelessWidget {
+  final String message;
+  const LoadingView({super.key, this.message = 'লোড হচ্ছে…'});
+
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const CircularProgressIndicator(color: AppColors.green),
+          const SizedBox(height: 16),
+          Text(message, style: Theme.of(context).textTheme.bodyLarge),
+        ],
+      ),
+    );
+  }
+}
+
+/// Full-screen error state with a retry button. Every network screen uses this.
+class ErrorView extends StatelessWidget {
+  final String message;
+  final VoidCallback onRetry;
+  const ErrorView({super.key, required this.message, required this.onRetry});
+
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(24),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const Icon(Icons.cloud_off, size: 56, color: AppColors.muted),
+            const SizedBox(height: 12),
+            Text(
+              message,
+              textAlign: TextAlign.center,
+              style: Theme.of(context).textTheme.bodyLarge,
+            ),
+            const SizedBox(height: 20),
+            SizedBox(
+              width: double.infinity,
+              child: ElevatedButton(
+                onPressed: onRetry,
+                child: const Text('আবার চেষ্টা করুন'),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
