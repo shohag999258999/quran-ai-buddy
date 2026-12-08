@@ -1,1 +1,60 @@
-Ly8vIFRoZSAzMCBKdXogKOCmquCmvuCmsOCmvikgYW5kIHRoZSBzdXJhaCArIGF5YWggd2hlcmUgZWFjaCBvbmUgc3RhcnRzLgovLy8KLy8vIFZlcmlmaWVkIGxpdmUgYWdhaW5zdCBBbFF1cmFuIENsb3VkIChHRVQgL3YxL2p1ei97bn0pIG9uIDIwMjYtMTItMDgg4oCUCi8vLyBldmVyeSBzdGFydCBiZWxvdyBpcyB0aGUgZmlyc3QgYXlhaCB0aGUgQVBJIHJldHVybnMgZm9yIHRoYXQganV6LgovLy8gVGhlIGFwcCBuZXZlciBpbnZlbnRzIFF1cmFuIHBvc2l0aW9uczogdGhpcyB0YWJsZSBpcyB0aGUgc291cmNlIGZvcgovLy8gdGhlICLgpqrgpr7gprDgpr4iIGp1bXAgaW4gdGhlIHJlYWRlci4KY2xhc3MgSnV6U3RhcnQgewogIGZpbmFsIGludCBqdXo7CiAgZmluYWwgaW50IHN1cmFoOwogIGZpbmFsIGludCBheWFoOwogIGNvbnN0IEp1elN0YXJ0KHRoaXMuanV6LCB0aGlzLnN1cmFoLCB0aGlzLmF5YWgpOwp9Cgpjb25zdCBMaXN0PEp1elN0YXJ0PiBrSnV6U3RhcnRzID0gWwogIEp1elN0YXJ0KDEsIDEsIDEpLAogIEp1elN0YXJ0KDIsIDIsIDE0MiksCiAgSnV6U3RhcnQoMywgMiwgMjUzKSwKICBKdXpTdGFydCg0LCAzLCA5MyksCiAgSnV6U3RhcnQoNSwgNCwgMjQpLAogIEp1elN0YXJ0KDYsIDQsIDE0OCksCiAgSnV6U3RhcnQoNywgNSwgODIpLAogIEp1elN0YXJ0KDgsIDYsIDExMSksCiAgSnV6U3RhcnQoOSwgNywgODgpLAogIEp1elN0YXJ0KDEwLCA4LCA0MSksCiAgSnV6U3RhcnQoMTEsIDksIDkzKSwKICBKdXpTdGFydCgxMiwgMTEsIDYpLAogIEp1elN0YXJ0KDEzLCAxMiwgNTMpLAogIEp1elN0YXJ0KDE0LCAxNSwgMSksCiAgSnV6U3RhcnQoMTUsIDE3LCAxKSwKICBKdXpTdGFydCgxNiwgMTgsIDc1KSwKICBKdXpTdGFydCgxNywgMjEsIDEpLAogIEp1elN0YXJ0KDE4LCAyMywgMSksCiAgSnV6U3RhcnQoMTksIDI1LCAyMSksCiAgSnV6U3RhcnQoMjAsIDI3LCA1NiksCiAgSnV6U3RhcnQoMjEsIDI5LCA0NiksCiAgSnV6U3RhcnQoMjIsIDMzLCAzMSksCiAgSnV6U3RhcnQoMjMsIDM2LCAyOCksCiAgSnV6U3RhcnQoMjQsIDM5LCAzMiksCiAgSnV6U3RhcnQoMjUsIDQxLCA0NyksCiAgSnV6U3RhcnQoMjYsIDQ2LCAxKSwKICBKdXpTdGFydCgyNywgNTEsIDMxKSwKICBKdXpTdGFydCgyOCwgNTgsIDEpLAogIEp1elN0YXJ0KDI5LCA2NywgMSksCiAgSnV6U3RhcnQoMzAsIDc4LCAxKSwKXTsKCi8vLyBUaGUganV6IHRoYXQgY29udGFpbnMgW3N1cmFoTnVtYmVyXTpbYXlhaE51bWJlcl0sIG9yIG51bGwuCkp1elN0YXJ0PyBqdXpGb3JBeWFoKGludCBzdXJhaE51bWJlciwgaW50IGF5YWhOdW1iZXIpIHsKICBKdXpTdGFydD8gZm91bmQ7CiAgZm9yIChmaW5hbCBqIGluIGtKdXpTdGFydHMpIHsKICAgIGZpbmFsIHN0YXJ0c0hlcmUgPSBqLnN1cmFoIDwgc3VyYWhOdW1iZXIgfHwKICAgICAgICAoai5zdXJhaCA9PSBzdXJhaE51bWJlciAmJiBqLmF5YWggPD0gYXlhaE51bWJlcik7CiAgICBpZiAoc3RhcnRzSGVyZSkgewogICAgICBmb3VuZCA9IGo7CiAgICB9IGVsc2UgewogICAgICBicmVhazsKICAgIH0KICB9CiAgcmV0dXJuIGZvdW5kOwp9Cg==
+/// The 30 Juz (পারা) and the surah + ayah where each one starts.
+///
+/// Verified live against AlQuran Cloud (GET /v1/juz/{n}) on 2026-12-08 —
+/// every start below is the first ayah the API returns for that juz.
+/// The app never invents Quran positions: this table is the source for
+/// the "পারা" jump in the reader.
+class JuzStart {
+  final int juz;
+  final int surah;
+  final int ayah;
+  const JuzStart(this.juz, this.surah, this.ayah);
+}
+
+const List<JuzStart> kJuzStarts = [
+  JuzStart(1, 1, 1),
+  JuzStart(2, 2, 142),
+  JuzStart(3, 2, 253),
+  JuzStart(4, 3, 93),
+  JuzStart(5, 4, 24),
+  JuzStart(6, 4, 148),
+  JuzStart(7, 5, 82),
+  JuzStart(8, 6, 111),
+  JuzStart(9, 7, 88),
+  JuzStart(10, 8, 41),
+  JuzStart(11, 9, 93),
+  JuzStart(12, 11, 6),
+  JuzStart(13, 12, 53),
+  JuzStart(14, 15, 1),
+  JuzStart(15, 17, 1),
+  JuzStart(16, 18, 75),
+  JuzStart(17, 21, 1),
+  JuzStart(18, 23, 1),
+  JuzStart(19, 25, 21),
+  JuzStart(20, 27, 56),
+  JuzStart(21, 29, 46),
+  JuzStart(22, 33, 31),
+  JuzStart(23, 36, 28),
+  JuzStart(24, 39, 32),
+  JuzStart(25, 41, 47),
+  JuzStart(26, 46, 1),
+  JuzStart(27, 51, 31),
+  JuzStart(28, 58, 1),
+  JuzStart(29, 67, 1),
+  JuzStart(30, 78, 1),
+];
+
+/// The juz that contains [surahNumber]:[ayahNumber], or null.
+JuzStart? juzForAyah(int surahNumber, int ayahNumber) {
+  JuzStart? found;
+  for (final j in kJuzStarts) {
+    final startsHere = j.surah < surahNumber ||
+        (j.surah == surahNumber && j.ayah <= ayahNumber);
+    if (startsHere) {
+      found = j;
+    } else {
+      break;
+    }
+  }
+  return found;
+}
