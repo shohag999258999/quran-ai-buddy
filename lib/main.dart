@@ -1,1 +1,42 @@
-aW1wb3J0ICdwYWNrYWdlOm1hdGVyaWFsX3VpL21hdGVyaWFsX3VpLmRhcnQnOwoKaW1wb3J0ICdzY3JlZW5zL2hvbWVfc2NyZWVuLmRhcnQnOwppbXBvcnQgJ3NlcnZpY2VzL25vdGlmaWNhdGlvbl9zZXJ2aWNlLmRhcnQnOwppbXBvcnQgJ3NlcnZpY2VzL3N0b3JhZ2Vfc2VydmljZS5kYXJ0JzsKaW1wb3J0ICd0aGVtZS5kYXJ0JzsKCkZ1dHVyZTx2b2lkPiBtYWluKCkgYXN5bmMgewogIFdpZGdldHNGbHV0dGVyQmluZGluZy5lbnN1cmVJbml0aWFsaXplZCgpOwogIGF3YWl0IFN0b3JhZ2VTZXJ2aWNlLmluaXQoKTsKICBBcHBUaGVtZUNvbnRyb2xsZXIuaW5pdChTdG9yYWdlU2VydmljZS5wYWxldHRlSWQoKSk7CiAgdHJ5IHsKICAgIGF3YWl0IE5vdGlmaWNhdGlvblNlcnZpY2UuaW5zdGFuY2UuaW5pdCgpOwogICAgTm90aWZpY2F0aW9uU2VydmljZS5pbnN0YW5jZS5zZXRMb2NhbFRpbWVab25lKCdBc2lhL0RoYWthJyk7CiAgfSBjYXRjaCAoZSkgewogICAgLy8gTm90aWZpY2F0aW9ucyBhcmUgb3B0aW9uYWw7IHRoZSBhcHAgbXVzdCBzdGlsbCBvcGVuIGFuZCB3b3JrCiAgICAvLyBldmVuIGlmIG5vdGlmaWNhdGlvbiBzZXR1cCBmYWlscyBvbiBhIGRldmljZS4KICAgIGRlYnVnUHJpbnQoJ05vdGlmaWNhdGlvbiBpbml0IGZhaWxlZDogJGUnKTsKICB9CiAgcnVuQXBwKGNvbnN0IFF1cmFuQWlCdWRkeUFwcCgpKTsKfQoKY2xhc3MgUXVyYW5BaUJ1ZGR5QXBwIGV4dGVuZHMgU3RhdGVsZXNzV2lkZ2V0IHsKICBjb25zdCBRdXJhbkFpQnVkZHlBcHAoe3N1cGVyLmtleX0pOwoKICBAb3ZlcnJpZGUKICBXaWRnZXQgYnVpbGQoQnVpbGRDb250ZXh0IGNvbnRleHQpIHsKICAgIHJldHVybiBWYWx1ZUxpc3RlbmFibGVCdWlsZGVyPEFwcFBhbGV0dGVJZD4oCiAgICAgIHZhbHVlTGlzdGVuYWJsZTogQXBwVGhlbWVDb250cm9sbGVyLnBhbGV0dGUsCiAgICAgIGJ1aWxkZXI6IChjb250ZXh0LCBwYWxldHRlLCBfKSB7CiAgICAgICAgcmV0dXJuIE1hdGVyaWFsQXBwKAogICAgICAgICAgdGl0bGU6ICfgppXgp4HgprDgpobgpqggQUkgQnVkZHknLAogICAgICAgICAgZGVidWdTaG93Q2hlY2tlZE1vZGVCYW5uZXI6IGZhbHNlLAogICAgICAgICAgdGhlbWU6IGFwcFRoZW1lRm9yKHBhbGV0dGUpLAogICAgICAgICAgZGFya1RoZW1lOiBhcHBEYXJrVGhlbWVGb3IocGFsZXR0ZSksCiAgICAgICAgICB0aGVtZU1vZGU6IFRoZW1lTW9kZS5zeXN0ZW0sCiAgICAgICAgICBob21lOiBjb25zdCBIb21lU2NyZWVuKCksCiAgICAgICAgKTsKICAgICAgfSwKICAgICk7CiAgfQp9Cg==
+import 'package:material_ui/material_ui.dart';
+
+import 'screens/home_screen.dart';
+import 'services/notification_service.dart';
+import 'services/storage_service.dart';
+import 'theme.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await StorageService.init();
+  AppThemeController.init(StorageService.paletteId());
+  try {
+    await NotificationService.instance.init();
+    NotificationService.instance.setLocalTimeZone('Asia/Dhaka');
+  } catch (e) {
+    // Notifications are optional; the app must still open and work
+    // even if notification setup fails on a device.
+    debugPrint('Notification init failed: $e');
+  }
+  runApp(const QuranAiBuddyApp());
+}
+
+class QuranAiBuddyApp extends StatelessWidget {
+  const QuranAiBuddyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return ValueListenableBuilder<AppPaletteId>(
+      valueListenable: AppThemeController.palette,
+      builder: (context, palette, _) {
+        return MaterialApp(
+          title: 'কুরআন AI Buddy',
+          debugShowCheckedModeBanner: false,
+          theme: appThemeFor(palette),
+          darkTheme: appDarkThemeFor(palette),
+          themeMode: ThemeMode.system,
+          home: const HomeScreen(),
+        );
+      },
+    );
+  }
+}
