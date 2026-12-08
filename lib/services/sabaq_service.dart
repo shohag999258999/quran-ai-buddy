@@ -1,1 +1,85 @@
-aW1wb3J0ICcuLi9kYXRhL3N1cmFoX2xpc3QuZGFydCc7CmltcG9ydCAnLi4vbW9kZWxzL3N1cmFoLmRhcnQnOwoKLy8vIERhaWx5IHNhYmFxICh0b2RheSdzIGxlc3NvbikgKyBCYW5nbGEgZGF0ZSBoZWxwZXJzLgovLy8gVGhlIHNhYmFxIGN5Y2xlcyB0aHJvdWdoIEFsLUZhdGloYSBhbmQgdGhlIDM3IHN1cmFocyBvZiBKdXogQW1tYQovLy8gKDc44oCTMTE0KSwgb25lIHBlciBkYXksIHNvIGV2ZXJ5IGRheSBicmluZ3MgYSBzaG9ydCBzdXJhaC4KY2xhc3MgU2FiYXFTZXJ2aWNlIHsKICBzdGF0aWMgZmluYWwgTGlzdDxpbnQ+IF9zYWJhcVN1cmFocyA9IFsKICAgIDEsCiAgICAuLi5MaXN0PGludD4uZ2VuZXJhdGUoMzcsIChpKSA9PiA3OCArIGkpLAogIF07CgogIHN0YXRpYyBTdXJhaEluZm8gdG9kYXlTYWJhcSh7RGF0ZVRpbWU/IGRhdGV9KSB7CiAgICBmaW5hbCBkID0gZGF0ZSA/PyBEYXRlVGltZS5ub3coKTsKICAgIGZpbmFsIGRheU9mWWVhciA9IGQuZGlmZmVyZW5jZShEYXRlVGltZShkLnllYXIsIDEsIDEpKS5pbkRheXM7CiAgICBmaW5hbCBudW1iZXIgPSBfc2FiYXFTdXJhaHNbZGF5T2ZZZWFyICUgX3NhYmFxU3VyYWhzLmxlbmd0aF07CiAgICByZXR1cm4ga1N1cmFocy5maXJzdFdoZXJlKChzKSA9PiBzLm51bWJlciA9PSBudW1iZXIpOwogIH0KCiAgc3RhdGljIGNvbnN0IExpc3Q8U3RyaW5nPiBfd2Vla2RheXMgPSBbCiAgICAn4Ka44KeL4Kau4Kas4Ka+4KawJywKICAgICfgpq7gppngp43gppfgprLgpqzgpr7gprAnLAogICAgJ+CmrOCngeCmp+CmrOCmvuCmsCcsCiAgICAn4Kas4KeD4Ka54Ka44KeN4Kaq4Kak4Ka/4Kas4Ka+4KawJywKICAgICfgprbgp4HgppXgp43gprDgpqzgpr7gprAnLAogICAgJ+CmtuCmqOCmv+CmrOCmvuCmsCcsCiAgICAn4Kaw4Kas4Ka/4Kas4Ka+4KawJywKICBdOwoKICBzdGF0aWMgY29uc3QgTGlzdDxTdHJpbmc+IF9tb250aHMgPSBbCiAgICAn4Kac4Ka+4Kao4KeB4Kav4Ka84Ka+4Kaw4Ka/JywKICAgICfgpqvgp4fgpqzgp43gprDgp4Hgpq/gprzgpr7gprDgpr8nLAogICAgJ+CmruCmvuCmsOCnjeCmmicsCiAgICAn4KaP4Kaq4KeN4Kaw4Ka/4KayJywKICAgICfgpq7gp4cnLAogICAgJ+CmnOCngeCmqCcsCiAgICAn4Kac4KeB4Kay4Ka+4KaHJywKICAgICfgpobgppfgprjgp43gpp8nLAogICAgJ+CmuOCnh+CmquCnjeCmn+Cnh+CmruCnjeCmrOCmsCcsCiAgICAn4KaF4KaV4KeN4Kaf4KeL4Kas4KawJywKICAgICfgpqjgpq3gp4fgpq7gp43gpqzgprAnLAogICAgJ+CmoeCmv+CmuOCnh+CmruCnjeCmrOCmsCcsCiAgXTsKCiAgc3RhdGljIFN0cmluZyB3ZWVrZGF5Qm4oRGF0ZVRpbWUgZCkgPT4gX3dlZWtkYXlzW2Qud2Vla2RheSAtIDFdOwoKICBzdGF0aWMgU3RyaW5nIGRhdGVCbihEYXRlVGltZSBkKSA9PgogICAgICAnJHt3ZWVrZGF5Qm4oZCl9LCAke3RvQm5EaWdpdHMoZC5kYXkpfSAnCiAgICAgICcke19tb250aHNbZC5tb250aCAtIDFdfSAke3RvQm5EaWdpdHMoZC55ZWFyKX0nOwoKICAvLy8gNSAtPiDgp6ssIDIwMjYgLT4g4Keo4Kem4Keo4KesCiAgc3RhdGljIFN0cmluZyB0b0JuRGlnaXRzKGludCBuKSA9PiB0b0JuRGlnaXRzU3RyKG4udG9TdHJpbmcoKSk7CgogIC8vLyAiMDgiIC0+ICLgp6bgp64iIChrZWVwcyBsZWFkaW5nIHplcm8sIHVubGlrZSB0aGUgaW50IHZlcnNpb24pLgogIHN0YXRpYyBTdHJpbmcgdG9CbkRpZ2l0c1N0cihTdHJpbmcgcykgewogICAgY29uc3QgZW4gPSBbJzAnLCAnMScsICcyJywgJzMnLCAnNCcsICc1JywgJzYnLCAnNycsICc4JywgJzknXTsKICAgIGNvbnN0IGJuID0gWyfgp6YnLCAn4KenJywgJ+CnqCcsICfgp6knLCAn4KeqJywgJ+CnqycsICfgp6wnLCAn4KetJywgJ+CnricsICfgp68nXTsKICAgIHZhciBvdXQgPSBzOwogICAgZm9yICh2YXIgaSA9IDA7IGkgPCAxMDsgaSsrKSB7CiAgICAgIG91dCA9IG91dC5yZXBsYWNlQWxsKGVuW2ldLCBibltpXSk7CiAgICB9CiAgICByZXR1cm4gb3V0OwogIH0KCiAgLy8vICIxNzoxMiIgKDI0aCkgLT4gIuCnpuCnqzrgp6fgp6giICgxMmgsIEJhbmdsYSBkaWdpdHMpLgogIHN0YXRpYyBTdHJpbmcgdGltZUJuKERhdGVUaW1lIHQpIHsKICAgIHZhciBoID0gdC5ob3VyICUgMTI7CiAgICBpZiAoaCA9PSAwKSBoID0gMTI7CiAgICBmaW5hbCBoaCA9IGgudG9TdHJpbmcoKS5wYWRMZWZ0KDIsICcwJyk7CiAgICBmaW5hbCBtbSA9IHQubWludXRlLnRvU3RyaW5nKCkucGFkTGVmdCgyLCAnMCcpOwogICAgcmV0dXJuICcke3RvQm5EaWdpdHNTdHIoaGgpfToke3RvQm5EaWdpdHNTdHIobW0pfSc7CiAgfQoKICAvLy8gIjE3OjEyIiAoMjRoKSAtPiAi4Kas4Ka/4KaV4KeH4KayIOCnpuCnqzrgp6fgp6giIHN0eWxlIGxhYmVsLgogIHN0YXRpYyBTdHJpbmcgdGltZUJuV2l0aFBlcmlvZChEYXRlVGltZSB0KSB7CiAgICBmaW5hbCBwZXJpb2QgPSB0LmhvdXIgPCAxMgogICAgICAgID8gJ+CmuOCmleCmvuCmsicKICAgICAgICA6IHQuaG91ciA8IDE2CiAgICAgICAgICAgID8gJ+CmpuCngeCmquCngeCmsCcKICAgICAgICAgICAgOiB0LmhvdXIgPCAxOAogICAgICAgICAgICAgICAgPyAn4Kas4Ka/4KaV4KeH4KayJwogICAgICAgICAgICAgICAgOiAn4Kaw4Ka+4KakJzsKICAgIHJldHVybiAnJHBlcmlvZCAke3RpbWVCbih0KX0nOwogIH0KfQo=
+import '../data/surah_list.dart';
+import '../models/surah.dart';
+
+/// Daily sabaq (today's lesson) + Bangla date helpers.
+/// The sabaq cycles through Al-Fatiha and the 37 surahs of Juz Amma
+/// (78–114), one per day, so every day brings a short surah.
+class SabaqService {
+  static final List<int> _sabaqSurahs = [
+    1,
+    ...List<int>.generate(37, (i) => 78 + i),
+  ];
+
+  static SurahInfo todaySabaq({DateTime? date}) {
+    final d = date ?? DateTime.now();
+    final dayOfYear = d.difference(DateTime(d.year, 1, 1)).inDays;
+    final number = _sabaqSurahs[dayOfYear % _sabaqSurahs.length];
+    return kSurahs.firstWhere((s) => s.number == number);
+  }
+
+  static const List<String> _weekdays = [
+    'সোমবার',
+    'মঙ্গলবার',
+    'বুধবার',
+    'বৃহস্পতিবার',
+    'শুক্রবার',
+    'শনিবার',
+    'রবিবার',
+  ];
+
+  static const List<String> _months = [
+    'জানুয়ারি',
+    'ফেব্রুয়ারি',
+    'মার্চ',
+    'এপ্রিল',
+    'মে',
+    'জুন',
+    'জুলাই',
+    'আগস্ট',
+    'সেপ্টেম্বর',
+    'অক্টোবর',
+    'নভেম্বর',
+    'ডিসেম্বর',
+  ];
+
+  static String weekdayBn(DateTime d) => _weekdays[d.weekday - 1];
+
+  static String dateBn(DateTime d) =>
+      '${weekdayBn(d)}, ${toBnDigits(d.day)} '
+      '${_months[d.month - 1]} ${toBnDigits(d.year)}';
+
+  /// 5 -> ৫, 2026 -> ২০২৬
+  static String toBnDigits(int n) => toBnDigitsStr(n.toString());
+
+  /// "08" -> "০৮" (keeps leading zero, unlike the int version).
+  static String toBnDigitsStr(String s) {
+    const en = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
+    const bn = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+    var out = s;
+    for (var i = 0; i < 10; i++) {
+      out = out.replaceAll(en[i], bn[i]);
+    }
+    return out;
+  }
+
+  /// "17:12" (24h) -> "০৫:১২" (12h, Bangla digits).
+  static String timeBn(DateTime t) {
+    var h = t.hour % 12;
+    if (h == 0) h = 12;
+    final hh = h.toString().padLeft(2, '0');
+    final mm = t.minute.toString().padLeft(2, '0');
+    return '${toBnDigitsStr(hh)}:${toBnDigitsStr(mm)}';
+  }
+
+  /// "17:12" (24h) -> "বিকেল ০৫:১২" style label.
+  static String timeBnWithPeriod(DateTime t) {
+    final period = t.hour < 12
+        ? 'সকাল'
+        : t.hour < 16
+            ? 'দুপুর'
+            : t.hour < 18
+                ? 'বিকেল'
+                : 'রাত';
+    return '$period ${timeBn(t)}';
+  }
+}
