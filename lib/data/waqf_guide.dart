@@ -1,1 +1,65 @@
-Ly8vIFdhcWYgc2lnbnMg4oCUIHRoZSBzdG9wL3BhdXNlIG1hcmtzIHByaW50ZWQgaW4gdGhlIE11c2hhZiAo4KaT4Kav4Ka84Ka+4KaV4Kar4KeH4KawIOCmmuCmv+CmueCnjeCmqCkuCi8vLwovLy8gU3RhbmRhcmQgdGFqd2lkIGtub3dsZWRnZSwgYXMgdGF1Z2h0IGluIE5vb3JhbmkgUWFpZGEgYW5kIE11c2hhZgovLy8gcmVhZGluZzogZWFjaCBzaWduIHRlbGxzIHRoZSByZWFkZXIgd2hldGhlciB0byBzdG9wLCBjb250aW51ZSwgb3IKLy8vIGNob29zZS4gS2VwdCBzaG9ydCBhbmQgc2ltcGxlLCBpbiBCYW5nbGEuIFRoZSB0ZWFjaGVyIHJldmlld3MgdGhpcwovLy8gbGlzdCBiZWZvcmUgc3R1ZGVudHMgcmVseSBvbiBpdC4KY2xhc3MgV2FxZlNpZ24gewogIC8vLyBUaGUgc2lnbiBhcyBwcmludGVkIGluIHRoZSBNdXNoYWYuCiAgZmluYWwgU3RyaW5nIHNpZ247CgogIC8vLyBCYW5nbGEgbmFtZSBvZiB0aGUgc2lnbi4KICBmaW5hbCBTdHJpbmcgbmFtZTsKCiAgLy8vIFdoYXQgdGhlIHN0dWRlbnQgc2hvdWxkIGRvIOKAlCBvbmUgc2ltcGxlIEJhbmdsYSBsaW5lLgogIGZpbmFsIFN0cmluZyBtZWFuaW5nOwoKICBjb25zdCBXYXFmU2lnbih7CiAgICByZXF1aXJlZCB0aGlzLnNpZ24sCiAgICByZXF1aXJlZCB0aGlzLm5hbWUsCiAgICByZXF1aXJlZCB0aGlzLm1lYW5pbmcsCiAgfSk7Cn0KCmNvbnN0IExpc3Q8V2FxZlNpZ24+IGtXYXFmU2lnbnMgPSBbCiAgV2FxZlNpZ24oCiAgICBzaWduOiAn2YUnLAogICAgbmFtZTogJ+Cmk+Cmr+CmvOCmvuCmleCmq+CnhyDgprLgpr7gpq/gpr/gpq4nLAogICAgbWVhbmluZzogJ+Cmj+CmluCmvuCmqOCnhyDgpqXgpr7gpq7gpqTgp4fgpocg4Ka54Kas4KeHIOKAlCDgpqjgpr4g4Kal4Ka+4Kau4Kay4KeHIOCmheCmsOCnjeCmpSDgpqzgpqbgprLgp4cg4Kav4KeH4Kak4KeHIOCmquCmvuCmsOCnh+ClpCcsCiAgKSwKICBXYXFmU2lnbigKICAgIHNpZ246ICfYtycsCiAgICBuYW1lOiAn4KaT4Kav4Ka84Ka+4KaV4Kar4KeHIOCmruCngeCmpOCmsuCmvuCmlScsCiAgICBtZWFuaW5nOiAn4Kal4Ka+4Kau4Ka+IOCmreCmvuCmsuCniyDigJQg4Kal4KeH4Kau4KeHIOCmqOCmpOCngeCmqCDgppXgprDgp4cg4Ka24KeB4Kaw4KeBIOCmleCmsOCngeCmqOClpCcsCiAgKSwKICBXYXFmU2lnbigKICAgIHNpZ246ICfYrCcsCiAgICBuYW1lOiAn4KaT4Kav4Ka84Ka+4KaV4Kar4KeHIOCmnOCmvuCmr+CmvOCnh+CmrycsCiAgICBtZWFuaW5nOiAn4Kal4Ka+4Kau4Kak4KeH4KaTIOCmquCmvuCmsOCnh+CmqCwg4Kaa4Ka+4Kay4Ka/4Kav4Ka84KeH4KaTIOCmr+Cnh+CmpOCnhyDgpqrgpr7gprDgp4fgpqgg4oCUIOCmpuCngeCmn+Cni+CmhyDgpqDgpr/gppXgpaQnLAogICksCiAgV2FxZlNpZ24oCiAgICBzaWduOiAn2LInLAogICAgbmFtZTogJ+Cmk+Cmr+CmvOCmvuCmleCmq+CnhyDgpq7gp4Hgppzgpr7gppPgpq/gprzgpr7gpq8nLAogICAgbWVhbmluZzogJ+CmpeCmvuCmruCmviDgpq/gpr7gpq/gprwsIOCmpOCmrOCnhyDgpqjgpr4g4Kal4KeH4Kau4KeHIOCmmuCmvuCmsuCmv+Cmr+CmvOCnhyDgpq/gpr7gppPgpq/gprzgpr4g4Kat4Ka+4Kay4KeL4KWkJywKICApLAogIFdhcWZTaWduKAogICAgc2lnbjogJ9i1JywKICAgIG5hbWU6ICfgppPgpq/gprzgpr7gppXgpqvgp4cg4Kau4KeB4Kaw4Ka+4KaW4KaW4Ka+4Ka4JywKICAgIG1lYW5pbmc6ICfgprbgp4Hgpqfgp4Eg4Kao4Ka/4Ka24KeN4Kas4Ka+4Ka4IOCmq+CngeCmsOCmv+Cmr+CmvOCnhyDgppfgp4fgprLgp4cg4Kal4Ka+4Kau4Kas4KeH4KaoLCDgpqjgpofgprLgp4cg4Kaa4Ka+4Kay4Ka/4Kav4Ka84KeHIOCmr+CmvuCmqOClpCcsCiAgKSwKICBXYXFmU2lnbigKICAgIHNpZ246ICfZgicsCiAgICBuYW1lOiAn4KaV4KeN4Kas4Ka/4Kay4Ka+IOCmhuCmsuCmvuCmh+CmueCmv+CmsiDgppPgpq/gprzgpr7gppXgpqsnLAogICAgbWVhbmluZzogJ+CmleCnh+CmiSDgppXgp4fgpokg4Kas4Kay4KeH4KaoIOCmj+CmluCmvuCmqOCnhyDgpqXgpr7gpq7gpr4g4Kav4Ka+4Kav4Ka8IOKAlCDgpqXgpr7gpq7gprLgp4cg4Kat4Ka+4Kay4KeL4KWkJywKICApLAogIFdhcWZTaWduKAogICAgc2lnbjogJ9mE2KcnLAogICAgbmFtZTogJ+CmsuCmviDgpqTgpr7gppXgpr/gpqsnLAogICAgbWVhbmluZzogJ+Cmj+CmluCmvuCmqOCnhyDgpqXgpr7gpq7gpqzgp4fgpqgg4Kao4Ka+IOKAlCDgpqXgpr7gpq7gprLgp4cg4KaF4Kaw4KeN4KalIOCmheCmuOCmruCnjeCmquCnguCmsOCnjeCmoyDgpqXgpr7gppXgp4fgpaQnLAogICksCiAgV2FxZlNpZ24oCiAgICBzaWduOiAn4oi0JywKICAgIG5hbWU6ICfgppPgpq/gprzgpr7gppXgpqvgp4cg4Kau4KeB4KaG4Kao4Ka+4KaV4Ka+JywKICAgIG1lYW5pbmc6ICfgpqbgp4Hgpocg4Kac4Ka+4Kav4Ka84KaX4Ka+4KawIOCmj+CmleCmn+CmvuCmr+CmvCDgpqXgpr7gpq7gpqzgp4fgpqgg4oCUIOCmpuCngeCmn+Cni+CmpOCnh+CmhyDgpqXgpr7gpq7gpqzgp4fgpqgg4Kao4Ka+4KWkJywKICApLApdOwo=
+/// Waqf signs — the stop/pause marks printed in the Mushaf (ওয়াকফের চিহ্ন).
+///
+/// Standard tajwid knowledge, as taught in Noorani Qaida and Mushaf
+/// reading: each sign tells the reader whether to stop, continue, or
+/// choose. Kept short and simple, in Bangla. The teacher reviews this
+/// list before students rely on it.
+class WaqfSign {
+  /// The sign as printed in the Mushaf.
+  final String sign;
+
+  /// Bangla name of the sign.
+  final String name;
+
+  /// What the student should do — one simple Bangla line.
+  final String meaning;
+
+  const WaqfSign({
+    required this.sign,
+    required this.name,
+    required this.meaning,
+  });
+}
+
+const List<WaqfSign> kWaqfSigns = [
+  WaqfSign(
+    sign: 'م',
+    name: 'ওয়াকফে লাযিম',
+    meaning: 'এখানে থামতেই হবে — না থামলে অর্থ বদলে যেতে পারে।',
+  ),
+  WaqfSign(
+    sign: 'ط',
+    name: 'ওয়াকফে মুতলাক',
+    meaning: 'থামা ভালো — থেমে নতুন করে শুরু করুন।',
+  ),
+  WaqfSign(
+    sign: 'ج',
+    name: 'ওয়াকফে জায়েয',
+    meaning: 'থামতেও পারেন, চালিয়েও যেতে পারেন — দুটোই ঠিক।',
+  ),
+  WaqfSign(
+    sign: 'ز',
+    name: 'ওয়াকফে মুজাওয়ায',
+    meaning: 'থামা যায়, তবে না থেমে চালিয়ে যাওয়া ভালো।',
+  ),
+  WaqfSign(
+    sign: 'ص',
+    name: 'ওয়াকফে মুরাখখাস',
+    meaning: 'শুধু নিশ্বাস ফুরিয়ে গেলে থামবেন, নইলে চালিয়ে যান।',
+  ),
+  WaqfSign(
+    sign: 'ق',
+    name: 'ক্বিলা আলাইহিল ওয়াকফ',
+    meaning: 'কেউ কেউ বলেন এখানে থামা যায় — থামলে ভালো।',
+  ),
+  WaqfSign(
+    sign: 'لا',
+    name: 'লা তাকিফ',
+    meaning: 'এখানে থামবেন না — থামলে অর্থ অসম্পূর্ণ থাকে।',
+  ),
+  WaqfSign(
+    sign: '∴',
+    name: 'ওয়াকফে মুআনাকা',
+    meaning: 'দুই জায়গার একটায় থামবেন — দুটোতেই থামবেন না।',
+  ),
+];
