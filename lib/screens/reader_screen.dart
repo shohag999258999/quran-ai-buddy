@@ -1,1 +1,597 @@
-aW1wb3J0ICdkYXJ0OmFzeW5jJzsKCmltcG9ydCAncGFja2FnZTphdWRpb3BsYXllcnMvYXVkaW9wbGF5ZXJzLmRhcnQnOwppbXBvcnQgJ3BhY2thZ2U6bWF0ZXJpYWxfdWkvbWF0ZXJpYWxfdWkuZGFydCc7CgppbXBvcnQgJy4uL2RhdGEvanV6X2JvdW5kYXJpZXMuZGFydCc7CmltcG9ydCAnLi4vZGF0YS9tdXRhc2hhYmloYXQuZGFydCc7CmltcG9ydCAnLi4vZGF0YS9xYXJpcy5kYXJ0JzsKaW1wb3J0ICcuLi9tb2RlbHMvc3VyYWguZGFydCc7CmltcG9ydCAnLi4vc2VydmljZXMvYXVkaW9fc2VydmljZS5kYXJ0JzsKaW1wb3J0ICcuLi9zZXJ2aWNlcy9xdXJhbl9hcGkuZGFydCc7CmltcG9ydCAnLi4vc2VydmljZXMvc2FiYXFfc2VydmljZS5kYXJ0JzsKaW1wb3J0ICcuLi9zZXJ2aWNlcy9zdG9yYWdlX3NlcnZpY2UuZGFydCc7CmltcG9ydCAnLi4vdGhlbWUuZGFydCc7CgovLy8gT25lIHN1cmFoOiBBcmFiaWMgdGV4dCArIEJhbmdsYSB0cmFuc2xhdGlvbiArIHJlYWwgcWFyaSBhdWRpby4KLy8vIFRoZSBBSSBuZXZlciByZWNpdGVzIOKAlCBldmVyeSBhdWRpbyBVUkwgaXMgYSByZWFsIHFhcmkgcmVjb3JkaW5nCi8vLyBmcm9tIEFsUXVyYW4gQ2xvdWQuCi8vLwovLy8gRXh0cmFzOiBKdXogKOCmquCmvuCmsOCmvikganVtcCwgdmVydGljYWwtbGlzdCAvIHBhZ2Utc3dpcGUgcmVhZGluZyBtb2RlcywKLy8vIEFyYWJpYyBmb250LXNpemUgc2xpZGVyICsgcGluY2ggem9vbSwgYW5kIG11dGFzaGFiaWhhdCB3YXJuaW5ncwovLy8gb24gYXlhaHMgdGhhdCBzdHVkZW50cyBvZnRlbiBtaXggdXAuCmNsYXNzIFJlYWRlclNjcmVlbiBleHRlbmRzIFN0YXRlZnVsV2lkZ2V0IHsKICBmaW5hbCBpbnQgc3VyYWhOdW1iZXI7CgogIC8vLyBKdW1wIHRvIHRoaXMgYXlhaCBhZnRlciBsb2FkaW5nIChmcm9tIGJvb2ttYXJrcyAvIGNvbnRpbnVlIHJlYWRpbmcpLgogIGZpbmFsIGludD8gaW5pdGlhbEF5YWg7CgogIGNvbnN0IFJlYWRlclNjcmVlbih7c3VwZXIua2V5LCByZXF1aXJlZCB0aGlzLnN1cmFoTnVtYmVyLCB0aGlzLmluaXRpYWxBeWFofSk7CgogIEBvdmVycmlkZQogIFN0YXRlPFJlYWRlclNjcmVlbj4gY3JlYXRlU3RhdGUoKSA9PiBfUmVhZGVyU2NyZWVuU3RhdGUoKTsKfQoKY2xhc3MgX1JlYWRlclNjcmVlblN0YXRlIGV4dGVuZHMgU3RhdGU8UmVhZGVyU2NyZWVuPiB7CiAgU3VyYWhEZXRhaWw/IF9kZXRhaWw7CiAgU3RyaW5nPyBfZXJyb3I7CiAgYm9vbCBfbG9hZGluZyA9IHRydWU7CiAgU3RyaW5nIF9xYXJpSWQgPSAnYXIuYWxhZmFzeSc7CiAgZG91YmxlIF9zcGVlZCA9IDEuMDsKICBpbnQgX3JlcGVhdCA9IDE7CiAgaW50PyBfcGxheWluZ0F5YWg7CiAgU2V0PFN0cmluZz4gX2Jvb2ttYXJrcyA9IHt9OwogIFN0cmVhbVN1YnNjcmlwdGlvbjxQbGF5ZXJTdGF0ZT4/IF9zdGF0ZVN1YjsKICBmaW5hbCBNYXA8aW50LCBHbG9iYWxLZXk+IF9heWFoS2V5cyA9IHt9OwogIGJvb2wgX3BhZ2VNb2RlID0gZmFsc2U7CiAgZG91YmxlIF9mb250U2l6ZSA9IDI3OwogIFBhZ2VDb250cm9sbGVyPyBfcGFnZUNvbnRyb2xsZXI7CiAgaW50IF9jdXJyZW50QXlhaCA9IDE7CgogIEBvdmVycmlkZQogIHZvaWQgaW5pdFN0YXRlKCkgewogICAgc3VwZXIuaW5pdFN0YXRlKCk7CiAgICBfcWFyaUlkID0gU3RvcmFnZVNlcnZpY2UucWFyaUlkKCk7CiAgICBfYm9va21hcmtzID0gU3RvcmFnZVNlcnZpY2UuYm9va21hcmtzKCkudG9TZXQoKTsKICAgIF9wYWdlTW9kZSA9IFN0b3JhZ2VTZXJ2aWNlLnJlYWRlclBhZ2VNb2RlKCk7CiAgICBfZm9udFNpemUgPSBTdG9yYWdlU2VydmljZS5yZWFkZXJGb250U2l6ZSgpOwogICAgX2N1cnJlbnRBeWFoID0gd2lkZ2V0LmluaXRpYWxBeWFoID8/IDE7CiAgICBfc3RhdGVTdWIgPSBBdWRpb1NlcnZpY2UuaW5zdGFuY2Uuc3RhdGVTdHJlYW0ubGlzdGVuKChzdGF0ZSkgewogICAgICBpZiAoIW1vdW50ZWQpIHJldHVybjsKICAgICAgaWYgKHN0YXRlID09IFBsYXllclN0YXRlLmNvbXBsZXRlZCB8fCBzdGF0ZSA9PSBQbGF5ZXJTdGF0ZS5zdG9wcGVkKSB7CiAgICAgICAgc2V0U3RhdGUoKCkgPT4gX3BsYXlpbmdBeWFoID0gbnVsbCk7CiAgICAgIH0KICAgIH0pOwogICAgdW5hd2FpdGVkKF9sb2FkKCkpOwogIH0KCiAgQG92ZXJyaWRlCiAgdm9pZCBkaXNwb3NlKCkgewogICAgX3N0YXRlU3ViPy5jYW5jZWwoKTsKICAgIF9wYWdlQ29udHJvbGxlcj8uZGlzcG9zZSgpOwogICAgdW5hd2FpdGVkKEF1ZGlvU2VydmljZS5pbnN0YW5jZS5zdG9wKCkpOwogICAgc3VwZXIuZGlzcG9zZSgpOwogIH0KCiAgRnV0dXJlPHZvaWQ+IF9sb2FkKCkgYXN5bmMgewogICAgc2V0U3RhdGUoKCkgewogICAgICBfbG9hZGluZyA9IHRydWU7CiAgICAgIF9lcnJvciA9IG51bGw7CiAgICB9KTsKICAgIHRyeSB7CiAgICAgIGZpbmFsIGRldGFpbCA9CiAgICAgICAgICBhd2FpdCBRdXJhbkFwaS5mZXRjaFN1cmFoKHdpZGdldC5zdXJhaE51bWJlciwgcWFyaUlkOiBfcWFyaUlkKTsKICAgICAgaWYgKCFtb3VudGVkKSByZXR1cm47CiAgICAgIHNldFN0YXRlKCgpIHsKICAgICAgICBfZGV0YWlsID0gZGV0YWlsOwogICAgICAgIF9sb2FkaW5nID0gZmFsc2U7CiAgICAgIH0pOwogICAgICBpZiAod2lkZ2V0LmluaXRpYWxBeWFoICE9IG51bGwpIHsKICAgICAgICBXaWRnZXRzQmluZGluZy5pbnN0YW5jZS5hZGRQb3N0RnJhbWVDYWxsYmFjaygKICAgICAgICAgIChfKSA9PiBfc2Nyb2xsVG9BeWFoKHdpZGdldC5pbml0aWFsQXlhaCEpLAogICAgICAgICk7CiAgICAgIH0KICAgIH0gb24gUXVyYW5BcGlFeGNlcHRpb24gY2F0Y2ggKGUpIHsKICAgICAgaWYgKCFtb3VudGVkKSByZXR1cm47CiAgICAgIHNldFN0YXRlKCgpIHsKICAgICAgICBfZXJyb3IgPSBlLm1lc3NhZ2U7CiAgICAgICAgX2xvYWRpbmcgPSBmYWxzZTsKICAgICAgfSk7CiAgICB9CiAgfQoKICB2b2lkIF9zY3JvbGxUb0F5YWgoaW50IGF5YWhOdW1iZXIpIHsKICAgIHNldFN0YXRlKCgpID0+IF9jdXJyZW50QXlhaCA9IGF5YWhOdW1iZXIpOwogICAgaWYgKF9wYWdlTW9kZSkgewogICAgICBmaW5hbCBkZXRhaWwgPSBfZGV0YWlsOwogICAgICBpZiAoZGV0YWlsID09IG51bGwpIHJldHVybjsKICAgICAgZmluYWwgc2hvd0Jpc21pbGxhaCA9CiAgICAgICAgICBkZXRhaWwuaW5mby5udW1iZXIgIT0gMSAmJiBkZXRhaWwuaW5mby5udW1iZXIgIT0gOTsKICAgICAgZmluYWwgcGFnZSA9IGF5YWhOdW1iZXIgLSAxICsgKHNob3dCaXNtaWxsYWggPyAxIDogMCk7CiAgICAgIF9wYWdlQ29udHJvbGxlcj8uanVtcFRvUGFnZShwYWdlKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgZmluYWwgY29udGV4dCA9IF9heWFoS2V5c1theWFoTnVtYmVyXT8uY3VycmVudENvbnRleHQ7CiAgICBpZiAoY29udGV4dCAhPSBudWxsKSB7CiAgICAgIFNjcm9sbGFibGUuZW5zdXJlVmlzaWJsZSgKICAgICAgICBjb250ZXh0LAogICAgICAgIGR1cmF0aW9uOiBjb25zdCBEdXJhdGlvbihtaWxsaXNlY29uZHM6IDUwMCksCiAgICAgICAgYWxpZ25tZW50OiAwLjEsCiAgICAgICk7CiAgICB9CiAgfQoKICBGdXR1cmU8dm9pZD4gX3BsYXlBeWFoKEF5YWggYXlhaCkgYXN5bmMgewogICAgaWYgKF9wbGF5aW5nQXlhaCA9PSBheWFoLm51bWJlckluU3VyYWgpIHsKICAgICAgYXdhaXQgQXVkaW9TZXJ2aWNlLmluc3RhbmNlLnN0b3AoKTsKICAgICAgaWYgKG1vdW50ZWQpIHNldFN0YXRlKCgpID0+IF9wbGF5aW5nQXlhaCA9IG51bGwpOwogICAgICByZXR1cm47CiAgICB9CiAgICBhd2FpdCBTdG9yYWdlU2VydmljZS5zZXRMYXN0UmVhZCgKICAgICAgJyR7d2lkZ2V0LnN1cmFoTnVtYmVyfToke2F5YWgubnVtYmVySW5TdXJhaH0nLAogICAgKTsKICAgIHNldFN0YXRlKCgpID0+IF9jdXJyZW50QXlhaCA9IGF5YWgubnVtYmVySW5TdXJhaCk7CiAgICB0cnkgewogICAgICBhd2FpdCBBdWRpb1NlcnZpY2UuaW5zdGFuY2UucGxheUF5YWgoCiAgICAgICAgYXlhaC5hdWRpb1VybCwKICAgICAgICBzcGVlZDogX3NwZWVkLAogICAgICAgIHJlcGVhdDogX3JlcGVhdCwKICAgICAgKTsKICAgICAgaWYgKG1vdW50ZWQpIHNldFN0YXRlKCgpID0+IF9wbGF5aW5nQXlhaCA9IGF5YWgubnVtYmVySW5TdXJhaCk7CiAgICB9IGNhdGNoIChfKSB7CiAgICAgIGlmICghbW91bnRlZCkgcmV0dXJuOwogICAgICBTY2FmZm9sZE1lc3Nlbmdlci5vZihjb250ZXh0KS5zaG93U25hY2tCYXIoCiAgICAgICAgY29uc3QgU25hY2tCYXIoCiAgICAgICAgICBjb250ZW50OiBUZXh0KCfgpoXgpqHgpr/gppMg4Kaa4Ka+4Kay4Ka+4Kao4KeLIOCmr+CmvuCmr+CmvOCmqOCmv+ClpCDgpofgpqjgp43gpp/gpr7gprDgpqjgp4fgpp8g4Kam4KeH4KaW4KeHIOCmhuCmrOCmvuCmsCDgpprgp4fgprfgp43gpp/gpr4g4KaV4Kaw4KeB4Kao4KWkJyksCiAgICAgICAgKSwKICAgICAgKTsKICAgIH0KICB9CgogIEZ1dHVyZTx2b2lkPiBfdG9nZ2xlQm9va21hcmsoQXlhaCBheWFoKSBhc3luYyB7CiAgICBmaW5hbCBrZXkgPSAnJHt3aWRnZXQuc3VyYWhOdW1iZXJ9OiR7YXlhaC5udW1iZXJJblN1cmFofSc7CiAgICBmaW5hbCBub3dPbiA9IGF3YWl0IFN0b3JhZ2VTZXJ2aWNlLnRvZ2dsZUJvb2ttYXJrKGtleSk7CiAgICBpZiAoIW1vdW50ZWQpIHJldHVybjsKICAgIHNldFN0YXRlKCgpIHsKICAgICAgaWYgKG5vd09uKSB7CiAgICAgICAgX2Jvb2ttYXJrcy5hZGQoa2V5KTsKICAgICAgfSBlbHNlIHsKICAgICAgICBfYm9va21hcmtzLnJlbW92ZShrZXkpOwogICAgICB9CiAgICB9KTsKICAgIFNjYWZmb2xkTWVzc2VuZ2VyLm9mKGNvbnRleHQpLnNob3dTbmFja0JhcigKICAgICAgU25hY2tCYXIoCiAgICAgICAgY29udGVudDogVGV4dChub3dPbiA/ICfgpqzgp4HgppXgpq7gpr7gprDgp43gppUg4KaV4Kaw4Ka+IOCmueCmr+CmvOCnh+Cmm+Cnh+ClpCcgOiAn4Kas4KeB4KaV4Kau4Ka+4Kaw4KeN4KaVIOCmruCni+Cmm+CmviDgprngpq/gprzgp4fgppvgp4fgpaQnKSwKICAgICAgKSwKICAgICk7CiAgfQoKICBGdXR1cmU8dm9pZD4gX3RvZ2dsZVBhZ2VNb2RlKCkgYXN5bmMgewogICAgZmluYWwgbmV4dCA9ICFfcGFnZU1vZGU7CiAgICBhd2FpdCBTdG9yYWdlU2VydmljZS5zZXRSZWFkZXJQYWdlTW9kZShuZXh0KTsKICAgIGZpbmFsIGF5YWggPSBfY3VycmVudEF5YWg7CiAgICBzZXRTdGF0ZSgoKSA9PiBfcGFnZU1vZGUgPSBuZXh0KTsKICAgIFdpZGdldHNCaW5kaW5nLmluc3RhbmNlLmFkZFBvc3RGcmFtZUNhbGxiYWNrKAogICAgICAoXykgPT4gX3Njcm9sbFRvQXlhaChheWFoKSwKICAgICk7CiAgfQoKICBGdXR1cmU8dm9pZD4gX3Nob3dKdXpQaWNrZXIoKSBhc3luYyB7CiAgICBmaW5hbCBwaWNrZWQgPSBhd2FpdCBzaG93RGlhbG9nPEp1elN0YXJ0PigKICAgICAgY29udGV4dDogY29udGV4dCwKICAgICAgYnVpbGRlcjogKGNvbnRleHQpID0+IEFsZXJ0RGlhbG9nKAogICAgICAgIHRpdGxlOiBjb25zdCBUZXh0KCfgpqrgpr7gprDgpr4g4Kas4KeH4Kab4KeHIOCmqOCmv+CmqCcpLAogICAgICAgIGNvbnRlbnQ6IFNpemVkQm94KAogICAgICAgICAgd2lkdGg6IGRvdWJsZS5tYXhGaW5pdGUsCiAgICAgICAgICBjaGlsZDogR3JpZFZpZXcuY291bnQoCiAgICAgICAgICAgIGNyb3NzQXhpc0NvdW50OiA1LAogICAgICAgICAgICBzaHJpbmtXcmFwOiB0cnVlLAogICAgICAgICAgICBtYWluQXhpc1NwYWNpbmc6IDgsCiAgICAgICAgICAgIGNyb3NzQXhpc1NwYWNpbmc6IDgsCiAgICAgICAgICAgIGNoaWxkcmVuOiBbCiAgICAgICAgICAgICAgZm9yIChmaW5hbCBqIGluIGtKdXpTdGFydHMpCiAgICAgICAgICAgICAgICBFbGV2YXRlZEJ1dHRvbigKICAgICAgICAgICAgICAgICAgb25QcmVzc2VkOiAoKSA9PiBOYXZpZ2F0b3IucG9wKGNvbnRleHQsIGopLAogICAgICAgICAgICAgICAgICBzdHlsZTogRWxldmF0ZWRCdXR0b24uc3R5bGVGcm9tKAogICAgICAgICAgICAgICAgICAgIHBhZGRpbmc6IEVkZ2VJbnNldHMuemVybywKICAgICAgICAgICAgICAgICAgICBtaW5pbXVtU2l6ZTogY29uc3QgU2l6ZSg0OCwgNDgpLAogICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICBjaGlsZDogVGV4dCgKICAgICAgICAgICAgICAgICAgICBTYWJhcVNlcnZpY2UudG9CbkRpZ2l0cyhqLmp1eiksCiAgICAgICAgICAgICAgICAgICAgc3R5bGU6IGNvbnN0IFRleHRTdHlsZShmb250U2l6ZTogMTkpLAogICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgXSwKICAgICAgICAgICksCiAgICAgICAgKSwKICAgICAgKSwKICAgICk7CiAgICBpZiAocGlja2VkID09IG51bGwgfHwgIW1vdW50ZWQpIHJldHVybjsKICAgIGlmIChwaWNrZWQuc3VyYWggPT0gd2lkZ2V0LnN1cmFoTnVtYmVyKSB7CiAgICAgIF9zY3JvbGxUb0F5YWgocGlja2VkLmF5YWgpOwogICAgICByZXR1cm47CiAgICB9CiAgICBhd2FpdCBOYXZpZ2F0b3IucHVzaCgKICAgICAgY29udGV4dCwKICAgICAgTWF0ZXJpYWxQYWdlUm91dGUoCiAgICAgICAgYnVpbGRlcjogKF8pID0+IFJlYWRlclNjcmVlbigKICAgICAgICAgIHN1cmFoTnVtYmVyOiBwaWNrZWQuc3VyYWgsCiAgICAgICAgICBpbml0aWFsQXlhaDogcGlja2VkLmF5YWgsCiAgICAgICAgKSwKICAgICAgKSwKICAgICk7CiAgfQoKICBAb3ZlcnJpZGUKICBXaWRnZXQgYnVpbGQoQnVpbGRDb250ZXh0IGNvbnRleHQpIHsKICAgIGZpbmFsIGRldGFpbCA9IF9kZXRhaWw7CiAgICByZXR1cm4gU2NhZmZvbGQoCiAgICAgIGFwcEJhcjogQXBwQmFyKAogICAgICAgIHRpdGxlOiBUZXh0KAogICAgICAgICAgZGV0YWlsID09IG51bGwKICAgICAgICAgICAgICA/ICfgprjgp4LgprDgpr4g4Kaq4Kah4Ka84KeB4KaoJwogICAgICAgICAgICAgIDogJ+CmuOCnguCmsOCmviAke2RldGFpbC5pbmZvLmJhbmdsYU5hbWV9JywKICAgICAgICApLAogICAgICAgIGFjdGlvbnM6IFsKICAgICAgICAgIEljb25CdXR0b24oCiAgICAgICAgICAgIGljb246IGNvbnN0IEljb24oSWNvbnMuYXV0b19zdG9yaWVzLCBzaXplOiAyOCksCiAgICAgICAgICAgIHRvb2x0aXA6ICfgpqrgpr7gprDgpr4g4Kas4KeH4Kab4KeHIOCmqOCmv+CmqCcsCiAgICAgICAgICAgIG9uUHJlc3NlZDogX3Nob3dKdXpQaWNrZXIsCiAgICAgICAgICApLAogICAgICAgICAgSWNvbkJ1dHRvbigKICAgICAgICAgICAgaWNvbjogSWNvbigKICAgICAgICAgICAgICBfcGFnZU1vZGUgPyBJY29ucy52aWV3X2xpc3QgOiBJY29ucy52aWV3X2Nhcm91c2VsLAogICAgICAgICAgICAgIHNpemU6IDI4LAogICAgICAgICAgICApLAogICAgICAgICAgICB0b29sdGlwOiBfcGFnZU1vZGUgPyAn4Kak4Ka+4Kay4Ka/4KaV4Ka+IOCmreCmvuCmrOCnhyDgpqrgpqHgprzgp4HgpqgnIDogJ+CmquCng+Cmt+CnjeCmoOCmviDgpq3gpr7gpqzgp4cg4Kaq4Kah4Ka84KeB4KaoJywKICAgICAgICAgICAgb25QcmVzc2VkOiBfdG9nZ2xlUGFnZU1vZGUsCiAgICAgICAgICApLAogICAgICAgICAgUG9wdXBNZW51QnV0dG9uPFN0cmluZz4oCiAgICAgICAgICAgIGljb246IGNvbnN0IEljb24oSWNvbnMucmVjb3JkX3ZvaWNlX292ZXIsIHNpemU6IDI4KSwKICAgICAgICAgICAgdG9vbHRpcDogJ+CmleCmvuCmsOCmvyDgpqzgpqbgprLgpr7gpqgnLAogICAgICAgICAgICBvblNlbGVjdGVkOiAodmFsdWUpIGFzeW5jIHsKICAgICAgICAgICAgICBpZiAodmFsdWUgPT0gX3FhcmlJZCkgcmV0dXJuOwogICAgICAgICAgICAgIGF3YWl0IFN0b3JhZ2VTZXJ2aWNlLnNldFFhcmlJZCh2YWx1ZSk7CiAgICAgICAgICAgICAgc2V0U3RhdGUoKCkgPT4gX3FhcmlJZCA9IHZhbHVlKTsKICAgICAgICAgICAgICBhd2FpdCBfbG9hZCgpOwogICAgICAgICAgICB9LAogICAgICAgICAgICBpdGVtQnVpbGRlcjogKGNvbnRleHQpID0+IGtRYXJpcwogICAgICAgICAgICAgICAgLm1hcCgKICAgICAgICAgICAgICAgICAgKHEpID0+IFBvcHVwTWVudUl0ZW08U3RyaW5nPigKICAgICAgICAgICAgICAgICAgICB2YWx1ZTogcS5pZCwKICAgICAgICAgICAgICAgICAgICBjaGlsZDogVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICcke3EubmFtZUJufSR7cS5pZCA9PSBfcWFyaUlkID8gJyDinJMnIDogJyd9JywKICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiBjb25zdCBUZXh0U3R5bGUoZm9udFNpemU6IDE4KSwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgLnRvTGlzdCgpLAogICAgICAgICAgKSwKICAgICAgICBdLAogICAgICApLAogICAgICBib2R5OiBfbG9hZGluZwogICAgICAgICAgPyBjb25zdCBMb2FkaW5nVmlldyhtZXNzYWdlOiAn4Ka44KeC4Kaw4Ka+IOCmsuCni+CmoSDgprngpprgp43gppvgp4figKYnKQogICAgICAgICAgOiBfZXJyb3IgIT0gbnVsbAogICAgICAgICAgICAgID8gRXJyb3JWaWV3KG1lc3NhZ2U6IF9lcnJvciEsIG9uUmV0cnk6IF9sb2FkKQogICAgICAgICAgICAgIDogX2J1aWxkUmVhZGVyKGRldGFpbCEpLAogICAgKTsKICB9CgogIFdpZGdldCBfYnVpbGRSZWFkZXIoU3VyYWhEZXRhaWwgZGV0YWlsKSB7CiAgICBmaW5hbCBzaG93QmlzbWlsbGFoID0gZGV0YWlsLmluZm8ubnVtYmVyICE9IDEgJiYgZGV0YWlsLmluZm8ubnVtYmVyICE9IDk7CiAgICBmaW5hbCBpdGVtQ291bnQgPSBkZXRhaWwuYXlhaHMubGVuZ3RoICsgKHNob3dCaXNtaWxsYWggPyAxIDogMCk7CiAgICByZXR1cm4gQ29sdW1uKAogICAgICBjaGlsZHJlbjogWwogICAgICAgIEV4cGFuZGVkKAogICAgICAgICAgY2hpbGQ6IF9wYWdlTW9kZQogICAgICAgICAgICAgID8gX2J1aWxkUGFnZVJlYWRlcihkZXRhaWwsIHNob3dCaXNtaWxsYWgsIGl0ZW1Db3VudCkKICAgICAgICAgICAgICA6IExpc3RWaWV3LmJ1aWxkZXIoCiAgICAgICAgICAgICAgICAgIHBhZGRpbmc6IGNvbnN0IEVkZ2VJbnNldHMuYWxsKDE2KSwKICAgICAgICAgICAgICAgICAgaXRlbUNvdW50OiBpdGVtQ291bnQsCiAgICAgICAgICAgICAgICAgIGl0ZW1CdWlsZGVyOiAoY29udGV4dCwgaW5kZXgpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoc2hvd0Jpc21pbGxhaCAmJiBpbmRleCA9PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gY29uc3QgQ2FyZCgKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3I6IEFwcENvbG9ycy5nb2xkTGlnaHQsCiAgICAgICAgICAgICAgICAgICAgICAgIGNoaWxkOiBQYWRkaW5nKAogICAgICAgICAgICAgICAgICAgICAgICAgIHBhZGRpbmc6IEVkZ2VJbnNldHMuYWxsKDE2KSwKICAgICAgICAgICAgICAgICAgICAgICAgICBjaGlsZDogVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICfYqNmQ2LPZktmF2ZAg2KfZhNmE2Y7ZkdmH2ZAg2KfZhNix2Y7Zkdit2ZLZhdmO2bDZhtmQINin2YTYsdmO2ZHYrdmQ2YrZhdmQJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHRBbGlnbjogVGV4dEFsaWduLmNlbnRlciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiBUZXh0U3R5bGUoZm9udFNpemU6IDI2KSwKICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZmluYWwgYXlhaCA9CiAgICAgICAgICAgICAgICAgICAgICAgIGRldGFpbC5heWFoc1tpbmRleCAtIChzaG93QmlzbWlsbGFoID8gMSA6IDApXTsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gX0F5YWhDYXJkKAogICAgICAgICAgICAgICAgICAgICAga2V5OiBfYXlhaEtleXMucHV0SWZBYnNlbnQoCiAgICAgICAgICAgICAgICAgICAgICAgIGF5YWgubnVtYmVySW5TdXJhaCwKICAgICAgICAgICAgICAgICAgICAgICAgKCkgPT4gR2xvYmFsS2V5KCksCiAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgYXlhaDogYXlhaCwKICAgICAgICAgICAgICAgICAgICAgIHN1cmFoTnVtYmVyOiB3aWRnZXQuc3VyYWhOdW1iZXIsCiAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZTogX2ZvbnRTaXplLAogICAgICAgICAgICAgICAgICAgICAgaXNQbGF5aW5nOiBfcGxheWluZ0F5YWggPT0gYXlhaC5udW1iZXJJblN1cmFoLAogICAgICAgICAgICAgICAgICAgICAgaXNCb29rbWFya2VkOiBfYm9va21hcmtzLmNvbnRhaW5zKAogICAgICAgICAgICAgICAgICAgICAgICAnJHt3aWRnZXQuc3VyYWhOdW1iZXJ9OiR7YXlhaC5udW1iZXJJblN1cmFofScsCiAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgb25QbGF5OiAoKSA9PiBfcGxheUF5YWgoYXlhaCksCiAgICAgICAgICAgICAgICAgICAgICBvbkJvb2ttYXJrOiAoKSA9PiBfdG9nZ2xlQm9va21hcmsoYXlhaCksCiAgICAgICAgICAgICAgICAgICAgKTsKICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICksCiAgICAgICAgKSwKICAgICAgICBfYnVpbGRDb250cm9scygpLAogICAgICBdLAogICAgKTsKICB9CgogIFdpZGdldCBfYnVpbGRQYWdlUmVhZGVyKAogICAgU3VyYWhEZXRhaWwgZGV0YWlsLAogICAgYm9vbCBzaG93QmlzbWlsbGFoLAogICAgaW50IGl0ZW1Db3VudCwKICApIHsKICAgIF9wYWdlQ29udHJvbGxlciA/Pz0gUGFnZUNvbnRyb2xsZXIoCiAgICAgIGluaXRpYWxQYWdlOiBfY3VycmVudEF5YWggLSAxICsgKHNob3dCaXNtaWxsYWggPyAxIDogMCksCiAgICApOwogICAgcmV0dXJuIFBhZ2VWaWV3LmJ1aWxkZXIoCiAgICAgIGNvbnRyb2xsZXI6IF9wYWdlQ29udHJvbGxlciwKICAgICAgaXRlbUNvdW50OiBpdGVtQ291bnQsCiAgICAgIG9uUGFnZUNoYW5nZWQ6IChpbmRleCkgewogICAgICAgIGZpbmFsIGF5YWhJbmRleCA9IGluZGV4IC0gKHNob3dCaXNtaWxsYWggPyAxIDogMCk7CiAgICAgICAgaWYgKGF5YWhJbmRleCA+PSAwICYmIGF5YWhJbmRleCA8IGRldGFpbC5heWFocy5sZW5ndGgpIHsKICAgICAgICAgIGZpbmFsIGF5YWggPSBkZXRhaWwuYXlhaHNbYXlhaEluZGV4XTsKICAgICAgICAgIHNldFN0YXRlKCgpID0+IF9jdXJyZW50QXlhaCA9IGF5YWgubnVtYmVySW5TdXJhaCk7CiAgICAgICAgICB1bmF3YWl0ZWQoCiAgICAgICAgICAgIFN0b3JhZ2VTZXJ2aWNlLnNldExhc3RSZWFkKAogICAgICAgICAgICAgICcke3dpZGdldC5zdXJhaE51bWJlcn06JHtheWFoLm51bWJlckluU3VyYWh9JywKICAgICAgICAgICAgKSwKICAgICAgICAgICk7CiAgICAgICAgfQogICAgICB9LAogICAgICBpdGVtQnVpbGRlcjogKGNvbnRleHQsIGluZGV4KSB7CiAgICAgICAgaWYgKHNob3dCaXNtaWxsYWggJiYgaW5kZXggPT0gMCkgewogICAgICAgICAgcmV0dXJuIGNvbnN0IENlbnRlcigKICAgICAgICAgICAgY2hpbGQ6IENhcmQoCiAgICAgICAgICAgICAgY29sb3I6IEFwcENvbG9ycy5nb2xkTGlnaHQsCiAgICAgICAgICAgICAgY2hpbGQ6IFBhZGRpbmcoCiAgICAgICAgICAgICAgICBwYWRkaW5nOiBFZGdlSW5zZXRzLmFsbCgyNCksCiAgICAgICAgICAgICAgICBjaGlsZDogVGV4dCgKICAgICAgICAgICAgICAgICAgJ9io2ZDYs9mS2YXZkCDYp9mE2YTZjtmR2YfZkCDYp9mE2LHZjtmR2K3ZktmF2Y7ZsNmG2ZAg2KfZhNix2Y7Zkdit2ZDZitmF2ZAnLAogICAgICAgICAgICAgICAgICB0ZXh0QWxpZ246IFRleHRBbGlnbi5jZW50ZXIsCiAgICAgICAgICAgICAgICAgIHN0eWxlOiBUZXh0U3R5bGUoZm9udFNpemU6IDMwKSwKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgKSwKICAgICAgICAgICk7CiAgICAgICAgfQogICAgICAgIGZpbmFsIGF5YWggPSBkZXRhaWwuYXlhaHNbaW5kZXggLSAoc2hvd0Jpc21pbGxhaCA/IDEgOiAwKV07CiAgICAgICAgcmV0dXJuIFNpbmdsZUNoaWxkU2Nyb2xsVmlldygKICAgICAgICAgIHBhZGRpbmc6IGNvbnN0IEVkZ2VJbnNldHMuYWxsKDE2KSwKICAgICAgICAgIGNoaWxkOiBfQXlhaENhcmQoCiAgICAgICAgICAgIGF5YWg6IGF5YWgsCiAgICAgICAgICAgIHN1cmFoTnVtYmVyOiB3aWRnZXQuc3VyYWhOdW1iZXIsCiAgICAgICAgICAgIGZvbnRTaXplOiBfZm9udFNpemUsCiAgICAgICAgICAgIGlzUGxheWluZzogX3BsYXlpbmdBeWFoID09IGF5YWgubnVtYmVySW5TdXJhaCwKICAgICAgICAgICAgaXNCb29rbWFya2VkOiBfYm9va21hcmtzLmNvbnRhaW5zKAogICAgICAgICAgICAgICcke3dpZGdldC5zdXJhaE51bWJlcn06JHtheWFoLm51bWJlckluU3VyYWh9JywKICAgICAgICAgICAgKSwKICAgICAgICAgICAgb25QbGF5OiAoKSA9PiBfcGxheUF5YWgoYXlhaCksCiAgICAgICAgICAgIG9uQm9va21hcms6ICgpID0+IF90b2dnbGVCb29rbWFyayhheWFoKSwKICAgICAgICAgICksCiAgICAgICAgKTsKICAgICAgfSwKICAgICk7CiAgfQoKICBXaWRnZXQgX2J1aWxkQ29udHJvbHMoKSB7CiAgICByZXR1cm4gQ29udGFpbmVyKAogICAgICBwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLmZyb21MVFJCKDE2LCAxMCwgMTYsIDE2KSwKICAgICAgZGVjb3JhdGlvbjogQm94RGVjb3JhdGlvbigKICAgICAgICBjb2xvcjogVGhlbWUub2YoY29udGV4dCkuY2FyZENvbG9yLAogICAgICAgIGJvcmRlcjogY29uc3QgQm9yZGVyKHRvcDogQm9yZGVyU2lkZShjb2xvcjogQXBwQ29sb3JzLmdvbGQsIHdpZHRoOiAyKSksCiAgICAgICksCiAgICAgIGNoaWxkOiBDb2x1bW4oCiAgICAgICAgbWFpbkF4aXNTaXplOiBNYWluQXhpc1NpemUubWluLAogICAgICAgIGNoaWxkcmVuOiBbCiAgICAgICAgICBSb3coCiAgICAgICAgICAgIGNoaWxkcmVuOiBbCiAgICAgICAgICAgICAgY29uc3QgVGV4dCgn4KaX4Kak4Ka/OiAnLCBzdHlsZTogVGV4dFN0eWxlKGZvbnRTaXplOiAxOCkpLAogICAgICAgICAgICAgIEV4cGFuZGVkKAogICAgICAgICAgICAgICAgY2hpbGQ6IFNlZ21lbnRlZEJ1dHRvbjxkb3VibGU+KAogICAgICAgICAgICAgICAgICBzZWdtZW50czogY29uc3QgWwogICAgICAgICAgICAgICAgICAgIEJ1dHRvblNlZ21lbnQodmFsdWU6IDAuNSwgbGFiZWw6IFRleHQoJ+Cnpi7gp6t4JykpLAogICAgICAgICAgICAgICAgICAgIEJ1dHRvblNlZ21lbnQodmFsdWU6IDAuNzUsIGxhYmVsOiBUZXh0KCfgp6Yu4Ket4KereCcpKSwKICAgICAgICAgICAgICAgICAgICBCdXR0b25TZWdtZW50KHZhbHVlOiAxLjAsIGxhYmVsOiBUZXh0KCfgp6d4JykpLAogICAgICAgICAgICAgICAgICBdLAogICAgICAgICAgICAgICAgICBzZWxlY3RlZDoge19zcGVlZH0sCiAgICAgICAgICAgICAgICAgIG9uU2VsZWN0aW9uQ2hhbmdlZDogKHZhbHVlcykgYXN5bmMgewogICAgICAgICAgICAgICAgICAgIGZpbmFsIHYgPSB2YWx1ZXMuZmlyc3Q7CiAgICAgICAgICAgICAgICAgICAgc2V0U3RhdGUoKCkgPT4gX3NwZWVkID0gdik7CiAgICAgICAgICAgICAgICAgICAgYXdhaXQgQXVkaW9TZXJ2aWNlLmluc3RhbmNlLnNldFNwZWVkKHYpOwogICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICApLAogICAgICAgICAgICBdLAogICAgICAgICAgKSwKICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogOCksCiAgICAgICAgICBSb3coCiAgICAgICAgICAgIGNoaWxkcmVuOiBbCiAgICAgICAgICAgICAgY29uc3QgVGV4dCgn4Kaw4Ka/4Kaq4Ka/4KafOiAnLCBzdHlsZTogVGV4dFN0eWxlKGZvbnRTaXplOiAxOCkpLAogICAgICAgICAgICAgIEV4cGFuZGVkKAogICAgICAgICAgICAgICAgY2hpbGQ6IFNlZ21lbnRlZEJ1dHRvbjxpbnQ+KAogICAgICAgICAgICAgICAgICBzZWdtZW50czogY29uc3QgWwogICAgICAgICAgICAgICAgICAgIEJ1dHRvblNlZ21lbnQodmFsdWU6IDEsIGxhYmVsOiBUZXh0KCfgp6cg4Kas4Ka+4KawJykpLAogICAgICAgICAgICAgICAgICAgIEJ1dHRvblNlZ21lbnQodmFsdWU6IDMsIGxhYmVsOiBUZXh0KCfgp6kg4Kas4Ka+4KawJykpLAogICAgICAgICAgICAgICAgICAgIEJ1dHRvblNlZ21lbnQodmFsdWU6IDUsIGxhYmVsOiBUZXh0KCfgp6sg4Kas4Ka+4KawJykpLAogICAgICAgICAgICAgICAgICAgIEJ1dHRvblNlZ21lbnQodmFsdWU6IDEwLCBsYWJlbDogVGV4dCgn4Ken4KemIOCmrOCmvuCmsCcpKSwKICAgICAgICAgICAgICAgICAgXSwKICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQ6IHtfcmVwZWF0fSwKICAgICAgICAgICAgICAgICAgb25TZWxlY3Rpb25DaGFuZ2VkOiAodmFsdWVzKSB7CiAgICAgICAgICAgICAgICAgICAgc2V0U3RhdGUoKCkgPT4gX3JlcGVhdCA9IHZhbHVlcy5maXJzdCk7CiAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICksCiAgICAgICAgICAgIF0sCiAgICAgICAgICApLAogICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiA0KSwKICAgICAgICAgIFJvdygKICAgICAgICAgICAgY2hpbGRyZW46IFsKICAgICAgICAgICAgICBjb25zdCBUZXh0KCfgpoXgppXgp43gprfgprA6ICcsIHN0eWxlOiBUZXh0U3R5bGUoZm9udFNpemU6IDE4KSksCiAgICAgICAgICAgICAgRXhwYW5kZWQoCiAgICAgICAgICAgICAgICBjaGlsZDogU2xpZGVyKAogICAgICAgICAgICAgICAgICB2YWx1ZTogX2ZvbnRTaXplLAogICAgICAgICAgICAgICAgICBtaW46IDE4LAogICAgICAgICAgICAgICAgICBtYXg6IDQyLAogICAgICAgICAgICAgICAgICBkaXZpc2lvbnM6IDEyLAogICAgICAgICAgICAgICAgICBsYWJlbDogJyR7X2ZvbnRTaXplLnJvdW5kKCl9JywKICAgICAgICAgICAgICAgICAgb25DaGFuZ2VkOiAodikgPT4gc2V0U3RhdGUoKCkgPT4gX2ZvbnRTaXplID0gdiksCiAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlRW5kOiAodikgPT4KICAgICAgICAgICAgICAgICAgICAgIHVuYXdhaXRlZChTdG9yYWdlU2VydmljZS5zZXRSZWFkZXJGb250U2l6ZSh2KSksCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgSWNvbkJ1dHRvbigKICAgICAgICAgICAgICAgIGljb246IGNvbnN0IEljb24oSWNvbnMuem9vbV9pbiwgc2l6ZTogMjgpLAogICAgICAgICAgICAgICAgdG9vbHRpcDogJ+CmhuCmsOCmrOCmvyDgprLgp4fgppbgpr7gpq/gprwg4Kam4KeB4KaHIOCmhuCmmeCngeCmsuCnhyDgppzgp4Hgpq4g4KaV4Kaw4Ka+IOCmr+CmvuCmr+CmvCcsCiAgICAgICAgICAgICAgICBvblByZXNzZWQ6ICgpIHsKICAgICAgICAgICAgICAgICAgU2NhZmZvbGRNZXNzZW5nZXIub2YoY29udGV4dCkuc2hvd1NuYWNrQmFyKAogICAgICAgICAgICAgICAgICAgIGNvbnN0IFNuYWNrQmFyKAogICAgICAgICAgICAgICAgICAgICAgY29udGVudDogVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgJ+CmhuCmsOCmrOCmvyDgprLgp4fgppbgpr7gpp/gpr4g4Kam4KeB4KaHIOCmhuCmmeCngeCmsiDgpqbgpr/gpq/gprzgp4cg4Kab4Kah4Ka84Ka/4Kav4Ka84KeHIOCmnOCngeCmriDgppXgprDgp4HgpqgsIOCmrOCmviDgprjgp43gprLgpr7gpofgpqHgpr7gprDgp4cg4Kas4Kah4Ka8IOCmleCmsOCngeCmqOClpCcsCiAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICksCiAgICAgICAgICAgIF0sCiAgICAgICAgICApLAogICAgICAgICAgVGV4dCgKICAgICAgICAgICAgJ+CmleCmvuCmsOCmvzogJHtxYXJpQnlJZChfcWFyaUlkKS5uYW1lQm59IOKAlCDgpobgprjgprIg4Kak4Ka/4Kay4Ka+4KaT4Kav4Ka84Ka+4KakLCBBSSDgpqrgpqHgprzgp4cg4Kao4Ka+JywKICAgICAgICAgICAgc3R5bGU6IFRoZW1lLm9mKGNvbnRleHQpLnRleHRUaGVtZS5ib2R5U21hbGwsCiAgICAgICAgICApLAogICAgICAgIF0sCiAgICAgICksCiAgICApOwogIH0KfQoKY2xhc3MgX0F5YWhDYXJkIGV4dGVuZHMgU3RhdGVsZXNzV2lkZ2V0IHsKICBmaW5hbCBBeWFoIGF5YWg7CiAgZmluYWwgaW50IHN1cmFoTnVtYmVyOwogIGZpbmFsIGRvdWJsZSBmb250U2l6ZTsKICBmaW5hbCBib29sIGlzUGxheWluZzsKICBmaW5hbCBib29sIGlzQm9va21hcmtlZDsKICBmaW5hbCBWb2lkQ2FsbGJhY2sgb25QbGF5OwogIGZpbmFsIFZvaWRDYWxsYmFjayBvbkJvb2ttYXJrOwoKICBjb25zdCBfQXlhaENhcmQoewogICAgc3VwZXIua2V5LAogICAgcmVxdWlyZWQgdGhpcy5heWFoLAogICAgcmVxdWlyZWQgdGhpcy5zdXJhaE51bWJlciwKICAgIHJlcXVpcmVkIHRoaXMuZm9udFNpemUsCiAgICByZXF1aXJlZCB0aGlzLmlzUGxheWluZywKICAgIHJlcXVpcmVkIHRoaXMuaXNCb29rbWFya2VkLAogICAgcmVxdWlyZWQgdGhpcy5vblBsYXksCiAgICByZXF1aXJlZCB0aGlzLm9uQm9va21hcmssCiAgfSk7CgogIEBvdmVycmlkZQogIFdpZGdldCBidWlsZChCdWlsZENvbnRleHQgY29udGV4dCkgewogICAgZmluYWwgbXV0YXNoYWJpaGF0ID0gbXV0YXNoYWJpaGF0Rm9yKHN1cmFoTnVtYmVyLCBheWFoLm51bWJlckluU3VyYWgpOwogICAgcmV0dXJuIENhcmQoCiAgICAgIG1hcmdpbjogY29uc3QgRWRnZUluc2V0cy5vbmx5KGJvdHRvbTogMTIpLAogICAgICBjaGlsZDogUGFkZGluZygKICAgICAgICBwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLmFsbCgxNiksCiAgICAgICAgY2hpbGQ6IENvbHVtbigKICAgICAgICAgIGNyb3NzQXhpc0FsaWdubWVudDogQ3Jvc3NBeGlzQWxpZ25tZW50LnN0cmV0Y2gsCiAgICAgICAgICBjaGlsZHJlbjogWwogICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgbWFpbkF4aXNBbGlnbm1lbnQ6IE1haW5BeGlzQWxpZ25tZW50LnNwYWNlQmV0d2VlbiwKICAgICAgICAgICAgICBjaGlsZHJlbjogWwogICAgICAgICAgICAgICAgQ2lyY2xlQXZhdGFyKAogICAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kQ29sb3I6IEFwcENvbG9ycy5saWdodEdyZWVuLAogICAgICAgICAgICAgICAgICBjaGlsZDogVGV4dCgKICAgICAgICAgICAgICAgICAgICBTYWJhcVNlcnZpY2UudG9CbkRpZ2l0cyhheWFoLm51bWJlckluU3VyYWgpLAogICAgICAgICAgICAgICAgICAgIHN0eWxlOiBjb25zdCBUZXh0U3R5bGUoCiAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZTogMTcsCiAgICAgICAgICAgICAgICAgICAgICBmb250V2VpZ2h0OiBGb250V2VpZ2h0LmJvbGQsCiAgICAgICAgICAgICAgICAgICAgICBjb2xvcjogQXBwQ29sb3JzLmdyZWVuLAogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgSWNvbkJ1dHRvbigKICAgICAgICAgICAgICAgICAgb25QcmVzc2VkOiBvbkJvb2ttYXJrLAogICAgICAgICAgICAgICAgICBpY29uOiBJY29uKAogICAgICAgICAgICAgICAgICAgIGlzQm9va21hcmtlZCA/IEljb25zLmJvb2ttYXJrIDogSWNvbnMuYm9va21hcmtfYm9yZGVyLAogICAgICAgICAgICAgICAgICAgIHNpemU6IDMwLAogICAgICAgICAgICAgICAgICAgIGNvbG9yOiBpc0Jvb2ttYXJrZWQgPyBBcHBDb2xvcnMuZ29sZCA6IEFwcENvbG9ycy5tdXRlZCwKICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgdG9vbHRpcDogaXNCb29rbWFya2VkID8gJ+CmrOCngeCmleCmruCmvuCmsOCnjeCmlSDgpq7gp4vgppvgp4HgpqgnIDogJ+CmrOCngeCmleCmruCmvuCmsOCnjeCmlSDgppXgprDgp4HgpqgnLAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICBdLAogICAgICAgICAgICApLAogICAgICAgICAgICBjb25zdCBTaXplZEJveChoZWlnaHQ6IDgpLAogICAgICAgICAgICBJbnRlcmFjdGl2ZVZpZXdlcigKICAgICAgICAgICAgICBwYW5FbmFibGVkOiBmYWxzZSwKICAgICAgICAgICAgICBzY2FsZUVuYWJsZWQ6IHRydWUsCiAgICAgICAgICAgICAgbWluU2NhbGU6IDEsCiAgICAgICAgICAgICAgbWF4U2NhbGU6IDMsCiAgICAgICAgICAgICAgY2hpbGQ6IERpcmVjdGlvbmFsaXR5KAogICAgICAgICAgICAgICAgdGV4dERpcmVjdGlvbjogVGV4dERpcmVjdGlvbi5ydGwsCiAgICAgICAgICAgICAgICBjaGlsZDogVGV4dCgKICAgICAgICAgICAgICAgICAgYXlhaC5hcmFiaWNUZXh0LAogICAgICAgICAgICAgICAgICB0ZXh0QWxpZ246IFRleHRBbGlnbi5yaWdodCwKICAgICAgICAgICAgICAgICAgc3R5bGU6IFRleHRTdHlsZShmb250U2l6ZTogZm9udFNpemUsIGhlaWdodDogMS45KSwKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgKSwKICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiAxMCksCiAgICAgICAgICAgIFRleHQoYXlhaC5iYW5nbGFUZXh0LCBzdHlsZTogY29uc3QgVGV4dFN0eWxlKGZvbnRTaXplOiAxOCkpLAogICAgICAgICAgICBpZiAobXV0YXNoYWJpaGF0ICE9IG51bGwpIC4uLlsKICAgICAgICAgICAgICBjb25zdCBTaXplZEJveChoZWlnaHQ6IDEwKSwKICAgICAgICAgICAgICBDb250YWluZXIoCiAgICAgICAgICAgICAgICBwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLmFsbCgxMiksCiAgICAgICAgICAgICAgICBkZWNvcmF0aW9uOiBCb3hEZWNvcmF0aW9uKAogICAgICAgICAgICAgICAgICBjb2xvcjogQXBwQ29sb3JzLmdvbGRMaWdodCwKICAgICAgICAgICAgICAgICAgYm9yZGVyUmFkaXVzOiBCb3JkZXJSYWRpdXMuY2lyY3VsYXIoMTIpLAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgIGNoaWxkOiBDb2x1bW4oCiAgICAgICAgICAgICAgICAgIGNyb3NzQXhpc0FsaWdubWVudDogQ3Jvc3NBeGlzQWxpZ25tZW50LnN0YXJ0LAogICAgICAgICAgICAgICAgICBjaGlsZHJlbjogWwogICAgICAgICAgICAgICAgICAgIGNvbnN0IFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAn4pqgIOCmruCngeCmtuCmvuCmrOCnjeCmrOCmvuCmuSDigJQg4Kau4Ka/4Kay4Ka/4Kav4Ka84KeHIOCmq+Cnh+CmsuCmrOCnh+CmqCDgpqjgpr4nLAogICAgICAgICAgICAgICAgICAgICAgc3R5bGU6IFRleHRTdHlsZSgKICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemU6IDE3LAogICAgICAgICAgICAgICAgICAgICAgICBmb250V2VpZ2h0OiBGb250V2VpZ2h0LmJvbGQsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yOiBBcHBDb2xvcnMuZ29sZERlZXAsCiAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiA0KSwKICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgJ+CmruCmv+CmsjogJHttdXRhc2hhYmloYXQuc2hhcmVkV29yZHN9JywKICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiBjb25zdCBUZXh0U3R5bGUoZm9udFNpemU6IDE3KSwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICBtdXRhc2hhYmloYXQud2FybmluZywKICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiBjb25zdCBUZXh0U3R5bGUoZm9udFNpemU6IDE3KSwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICBdLAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICApLAogICAgICAgICAgICBdLAogICAgICAgICAgICBjb25zdCBTaXplZEJveChoZWlnaHQ6IDEyKSwKICAgICAgICAgICAgU2l6ZWRCb3goCiAgICAgICAgICAgICAgd2lkdGg6IGRvdWJsZS5pbmZpbml0eSwKICAgICAgICAgICAgICBjaGlsZDogRWxldmF0ZWRCdXR0b24uaWNvbigKICAgICAgICAgICAgICAgIG9uUHJlc3NlZDogb25QbGF5LAogICAgICAgICAgICAgICAgaWNvbjogSWNvbihpc1BsYXlpbmcgPyBJY29ucy5zdG9wIDogSWNvbnMucGxheV9hcnJvdyksCiAgICAgICAgICAgICAgICBsYWJlbDogVGV4dChpc1BsYXlpbmcgPyAn4Kal4Ka+4Kau4Ka+4KaoJyA6ICfgprbgp4Hgpqjgp4HgpqgnKSwKICAgICAgICAgICAgICApLAogICAgICAgICAgICApLAogICAgICAgICAgXSwKICAgICAgICApLAogICAgICApLAogICAgKTsKICB9Cn0K
+import 'dart:async';
+
+import 'package:audioplayers/audioplayers.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../data/juz_boundaries.dart';
+import '../data/mutashabihat.dart';
+import '../data/qaris.dart';
+import '../models/surah.dart';
+import '../services/audio_service.dart';
+import '../services/quran_api.dart';
+import '../services/sabaq_service.dart';
+import '../services/storage_service.dart';
+import '../theme.dart';
+
+/// One surah: Arabic text + Bangla translation + real qari audio.
+/// The AI never recites — every audio URL is a real qari recording
+/// from AlQuran Cloud.
+///
+/// Extras: Juz (পারা) jump, vertical-list / page-swipe reading modes,
+/// Arabic font-size slider + pinch zoom, and mutashabihat warnings
+/// on ayahs that students often mix up.
+class ReaderScreen extends StatefulWidget {
+  final int surahNumber;
+
+  /// Jump to this ayah after loading (from bookmarks / continue reading).
+  final int? initialAyah;
+
+  const ReaderScreen({super.key, required this.surahNumber, this.initialAyah});
+
+  @override
+  State<ReaderScreen> createState() => _ReaderScreenState();
+}
+
+class _ReaderScreenState extends State<ReaderScreen> {
+  SurahDetail? _detail;
+  String? _error;
+  bool _loading = true;
+  String _qariId = 'ar.alafasy';
+  double _speed = 1.0;
+  int _repeat = 1;
+  int? _playingAyah;
+  Set<String> _bookmarks = {};
+  StreamSubscription<PlayerState>? _stateSub;
+  final Map<int, GlobalKey> _ayahKeys = {};
+  bool _pageMode = false;
+  double _fontSize = 27;
+  PageController? _pageController;
+  int _currentAyah = 1;
+
+  @override
+  void initState() {
+    super.initState();
+    _qariId = StorageService.qariId();
+    _bookmarks = StorageService.bookmarks().toSet();
+    _pageMode = StorageService.readerPageMode();
+    _fontSize = StorageService.readerFontSize();
+    _currentAyah = widget.initialAyah ?? 1;
+    _stateSub = AudioService.instance.stateStream.listen((state) {
+      if (!mounted) return;
+      if (state == PlayerState.completed || state == PlayerState.stopped) {
+        setState(() => _playingAyah = null);
+      }
+    });
+    unawaited(_load());
+  }
+
+  @override
+  void dispose() {
+    _stateSub?.cancel();
+    _pageController?.dispose();
+    unawaited(AudioService.instance.stop());
+    super.dispose();
+  }
+
+  Future<void> _load() async {
+    setState(() {
+      _loading = true;
+      _error = null;
+    });
+    try {
+      final detail =
+          await QuranApi.fetchSurah(widget.surahNumber, qariId: _qariId);
+      if (!mounted) return;
+      setState(() {
+        _detail = detail;
+        _loading = false;
+      });
+      if (widget.initialAyah != null) {
+        WidgetsBinding.instance.addPostFrameCallback(
+          (_) => _scrollToAyah(widget.initialAyah!),
+        );
+      }
+    } on QuranApiException catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _error = e.message;
+        _loading = false;
+      });
+    }
+  }
+
+  void _scrollToAyah(int ayahNumber) {
+    setState(() => _currentAyah = ayahNumber);
+    if (_pageMode) {
+      final detail = _detail;
+      if (detail == null) return;
+      final showBismillah =
+          detail.info.number != 1 && detail.info.number != 9;
+      final page = ayahNumber - 1 + (showBismillah ? 1 : 0);
+      _pageController?.jumpToPage(page);
+      return;
+    }
+    final context = _ayahKeys[ayahNumber]?.currentContext;
+    if (context != null) {
+      Scrollable.ensureVisible(
+        context,
+        duration: const Duration(milliseconds: 500),
+        alignment: 0.1,
+      );
+    }
+  }
+
+  Future<void> _playAyah(Ayah ayah) async {
+    if (_playingAyah == ayah.numberInSurah) {
+      await AudioService.instance.stop();
+      if (mounted) setState(() => _playingAyah = null);
+      return;
+    }
+    await StorageService.setLastRead(
+      '${widget.surahNumber}:${ayah.numberInSurah}',
+    );
+    setState(() => _currentAyah = ayah.numberInSurah);
+    try {
+      await AudioService.instance.playAyah(
+        ayah.audioUrl,
+        speed: _speed,
+        repeat: _repeat,
+      );
+      if (mounted) setState(() => _playingAyah = ayah.numberInSurah);
+    } catch (_) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('অডিও চালানো যায়নি। ইন্টারনেট দেখে আবার চেষ্টা করুন।'),
+        ),
+      );
+    }
+  }
+
+  Future<void> _toggleBookmark(Ayah ayah) async {
+    final key = '${widget.surahNumber}:${ayah.numberInSurah}';
+    final nowOn = await StorageService.toggleBookmark(key);
+    if (!mounted) return;
+    setState(() {
+      if (nowOn) {
+        _bookmarks.add(key);
+      } else {
+        _bookmarks.remove(key);
+      }
+    });
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(nowOn ? 'বুকমার্ক করা হয়েছে।' : 'বুকমার্ক মোছা হয়েছে।'),
+      ),
+    );
+  }
+
+  Future<void> _togglePageMode() async {
+    final next = !_pageMode;
+    await StorageService.setReaderPageMode(next);
+    final ayah = _currentAyah;
+    setState(() => _pageMode = next);
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => _scrollToAyah(ayah),
+    );
+  }
+
+  Future<void> _showJuzPicker() async {
+    final picked = await showDialog<JuzStart>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('পারা বেছে নিন'),
+        content: SizedBox(
+          width: double.maxFinite,
+          child: GridView.count(
+            crossAxisCount: 5,
+            shrinkWrap: true,
+            mainAxisSpacing: 8,
+            crossAxisSpacing: 8,
+            children: [
+              for (final j in kJuzStarts)
+                ElevatedButton(
+                  onPressed: () => Navigator.pop(context, j),
+                  style: ElevatedButton.styleFrom(
+                    padding: EdgeInsets.zero,
+                    minimumSize: const Size(48, 48),
+                  ),
+                  child: Text(
+                    SabaqService.toBnDigits(j.juz),
+                    style: const TextStyle(fontSize: 19),
+                  ),
+                ),
+            ],
+          ),
+        ),
+      ),
+    );
+    if (picked == null || !mounted) return;
+    if (picked.surah == widget.surahNumber) {
+      _scrollToAyah(picked.ayah);
+      return;
+    }
+    await Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => ReaderScreen(
+          surahNumber: picked.surah,
+          initialAyah: picked.ayah,
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final detail = _detail;
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(
+          detail == null
+              ? 'সূরা পড়ুন'
+              : 'সূরা ${detail.info.banglaName}',
+        ),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.auto_stories, size: 28),
+            tooltip: 'পারা বেছে নিন',
+            onPressed: _showJuzPicker,
+          ),
+          IconButton(
+            icon: Icon(
+              _pageMode ? Icons.view_list : Icons.view_carousel,
+              size: 28,
+            ),
+            tooltip: _pageMode ? 'তালিকা ভাবে পড়ুন' : 'পৃষ্ঠা ভাবে পড়ুন',
+            onPressed: _togglePageMode,
+          ),
+          PopupMenuButton<String>(
+            icon: const Icon(Icons.record_voice_over, size: 28),
+            tooltip: 'কারি বদলান',
+            onSelected: (value) async {
+              if (value == _qariId) return;
+              await StorageService.setQariId(value);
+              setState(() => _qariId = value);
+              await _load();
+            },
+            itemBuilder: (context) => kQaris
+                .map(
+                  (q) => PopupMenuItem<String>(
+                    value: q.id,
+                    child: Text(
+                      '${q.nameBn}${q.id == _qariId ? ' ✓' : ''}',
+                      style: const TextStyle(fontSize: 18),
+                    ),
+                  ),
+                )
+                .toList(),
+          ),
+        ],
+      ),
+      body: _loading
+          ? const LoadingView(message: 'সূরা লোড হচ্ছে…')
+          : _error != null
+              ? ErrorView(message: _error!, onRetry: _load)
+              : _buildReader(detail!),
+    );
+  }
+
+  Widget _buildReader(SurahDetail detail) {
+    final showBismillah = detail.info.number != 1 && detail.info.number != 9;
+    final itemCount = detail.ayahs.length + (showBismillah ? 1 : 0);
+    return Column(
+      children: [
+        Expanded(
+          child: _pageMode
+              ? _buildPageReader(detail, showBismillah, itemCount)
+              : ListView.builder(
+                  padding: const EdgeInsets.all(16),
+                  itemCount: itemCount,
+                  itemBuilder: (context, index) {
+                    if (showBismillah && index == 0) {
+                      return const Card(
+                        color: AppColors.goldLight,
+                        child: Padding(
+                          padding: EdgeInsets.all(16),
+                          child: Text(
+                            'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
+                            textAlign: TextAlign.center,
+                            style: TextStyle(fontSize: 26),
+                          ),
+                        ),
+                      );
+                    }
+                    final ayah =
+                        detail.ayahs[index - (showBismillah ? 1 : 0)];
+                    return _AyahCard(
+                      key: _ayahKeys.putIfAbsent(
+                        ayah.numberInSurah,
+                        () => GlobalKey(),
+                      ),
+                      ayah: ayah,
+                      surahNumber: widget.surahNumber,
+                      fontSize: _fontSize,
+                      isPlaying: _playingAyah == ayah.numberInSurah,
+                      isBookmarked: _bookmarks.contains(
+                        '${widget.surahNumber}:${ayah.numberInSurah}',
+                      ),
+                      onPlay: () => _playAyah(ayah),
+                      onBookmark: () => _toggleBookmark(ayah),
+                    );
+                  },
+                ),
+        ),
+        _buildControls(),
+      ],
+    );
+  }
+
+  Widget _buildPageReader(
+    SurahDetail detail,
+    bool showBismillah,
+    int itemCount,
+  ) {
+    _pageController ??= PageController(
+      initialPage: _currentAyah - 1 + (showBismillah ? 1 : 0),
+    );
+    return PageView.builder(
+      controller: _pageController,
+      itemCount: itemCount,
+      onPageChanged: (index) {
+        final ayahIndex = index - (showBismillah ? 1 : 0);
+        if (ayahIndex >= 0 && ayahIndex < detail.ayahs.length) {
+          final ayah = detail.ayahs[ayahIndex];
+          setState(() => _currentAyah = ayah.numberInSurah);
+          unawaited(
+            StorageService.setLastRead(
+              '${widget.surahNumber}:${ayah.numberInSurah}',
+            ),
+          );
+        }
+      },
+      itemBuilder: (context, index) {
+        if (showBismillah && index == 0) {
+          return const Center(
+            child: Card(
+              color: AppColors.goldLight,
+              child: Padding(
+                padding: EdgeInsets.all(24),
+                child: Text(
+                  'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 30),
+                ),
+              ),
+            ),
+          );
+        }
+        final ayah = detail.ayahs[index - (showBismillah ? 1 : 0)];
+        return SingleChildScrollView(
+          padding: const EdgeInsets.all(16),
+          child: _AyahCard(
+            ayah: ayah,
+            surahNumber: widget.surahNumber,
+            fontSize: _fontSize,
+            isPlaying: _playingAyah == ayah.numberInSurah,
+            isBookmarked: _bookmarks.contains(
+              '${widget.surahNumber}:${ayah.numberInSurah}',
+            ),
+            onPlay: () => _playAyah(ayah),
+            onBookmark: () => _toggleBookmark(ayah),
+          ),
+        );
+      },
+    );
+  }
+
+  Widget _buildControls() {
+    return Container(
+      padding: const EdgeInsets.fromLTRB(16, 10, 16, 16),
+      decoration: BoxDecoration(
+        color: Theme.of(context).cardColor,
+        border: const Border(top: BorderSide(color: AppColors.gold, width: 2)),
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Row(
+            children: [
+              const Text('গতি: ', style: TextStyle(fontSize: 18)),
+              Expanded(
+                child: SegmentedButton<double>(
+                  segments: const [
+                    ButtonSegment(value: 0.5, label: Text('০.৫x')),
+                    ButtonSegment(value: 0.75, label: Text('০.৭৫x')),
+                    ButtonSegment(value: 1.0, label: Text('১x')),
+                  ],
+                  selected: {_speed},
+                  onSelectionChanged: (values) async {
+                    final v = values.first;
+                    setState(() => _speed = v);
+                    await AudioService.instance.setSpeed(v);
+                  },
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              const Text('রিপিট: ', style: TextStyle(fontSize: 18)),
+              Expanded(
+                child: SegmentedButton<int>(
+                  segments: const [
+                    ButtonSegment(value: 1, label: Text('১ বার')),
+                    ButtonSegment(value: 3, label: Text('৩ বার')),
+                    ButtonSegment(value: 5, label: Text('৫ বার')),
+                    ButtonSegment(value: 10, label: Text('১০ বার')),
+                  ],
+                  selected: {_repeat},
+                  onSelectionChanged: (values) {
+                    setState(() => _repeat = values.first);
+                  },
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 4),
+          Row(
+            children: [
+              const Text('অক্ষর: ', style: TextStyle(fontSize: 18)),
+              Expanded(
+                child: Slider(
+                  value: _fontSize,
+                  min: 18,
+                  max: 42,
+                  divisions: 12,
+                  label: '${_fontSize.round()}',
+                  onChanged: (v) => setState(() => _fontSize = v),
+                  onChangeEnd: (v) =>
+                      unawaited(StorageService.setReaderFontSize(v)),
+                ),
+              ),
+              IconButton(
+                icon: const Icon(Icons.zoom_in, size: 28),
+                tooltip: 'আরবি লেখায় দুই আঙুলে জুম করা যায়',
+                onPressed: () {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    const SnackBar(
+                      content: Text(
+                        'আরবি লেখাটা দুই আঙুল দিয়ে ছড়িয়ে জুম করুন, বা স্লাইডারে বড় করুন।',
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ],
+          ),
+          Text(
+            'কারি: ${qariById(_qariId).nameBn} — আসল তিলাওয়াত, AI পড়ে না',
+            style: Theme.of(context).textTheme.bodySmall,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _AyahCard extends StatelessWidget {
+  final Ayah ayah;
+  final int surahNumber;
+  final double fontSize;
+  final bool isPlaying;
+  final bool isBookmarked;
+  final VoidCallback onPlay;
+  final VoidCallback onBookmark;
+
+  const _AyahCard({
+    super.key,
+    required this.ayah,
+    required this.surahNumber,
+    required this.fontSize,
+    required this.isPlaying,
+    required this.isBookmarked,
+    required this.onPlay,
+    required this.onBookmark,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final mutashabihat = mutashabihatFor(surahNumber, ayah.numberInSurah);
+    return Card(
+      margin: const EdgeInsets.only(bottom: 12),
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                CircleAvatar(
+                  backgroundColor: AppColors.lightGreen,
+                  child: Text(
+                    SabaqService.toBnDigits(ayah.numberInSurah),
+                    style: const TextStyle(
+                      fontSize: 17,
+                      fontWeight: FontWeight.bold,
+                      color: AppColors.green,
+                    ),
+                  ),
+                ),
+                IconButton(
+                  onPressed: onBookmark,
+                  icon: Icon(
+                    isBookmarked ? Icons.bookmark : Icons.bookmark_border,
+                    size: 30,
+                    color: isBookmarked ? AppColors.gold : AppColors.muted,
+                  ),
+                  tooltip: isBookmarked ? 'বুকমার্ক মোছুন' : 'বুকমার্ক করুন',
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            InteractiveViewer(
+              panEnabled: false,
+              scaleEnabled: true,
+              minScale: 1,
+              maxScale: 3,
+              child: Directionality(
+                textDirection: TextDirection.rtl,
+                child: Text(
+                  ayah.arabicText,
+                  textAlign: TextAlign.right,
+                  style: TextStyle(fontSize: fontSize, height: 1.9),
+                ),
+              ),
+            ),
+            const SizedBox(height: 10),
+            Text(ayah.banglaText, style: const TextStyle(fontSize: 18)),
+            if (mutashabihat != null) ...[
+              const SizedBox(height: 10),
+              Container(
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: AppColors.goldLight,
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Text(
+                      '⚠ মুশাব্বাহ — মিলিয়ে ফেলবেন না',
+                      style: TextStyle(
+                        fontSize: 17,
+                        fontWeight: FontWeight.bold,
+                        color: AppColors.goldDeep,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      'মিল: ${mutashabihat.sharedWords}',
+                      style: const TextStyle(fontSize: 17),
+                    ),
+                    Text(
+                      mutashabihat.warning,
+                      style: const TextStyle(fontSize: 17),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+            const SizedBox(height: 12),
+            SizedBox(
+              width: double.infinity,
+              child: ElevatedButton.icon(
+                onPressed: onPlay,
+                icon: Icon(isPlaying ? Icons.stop : Icons.play_arrow),
+                label: Text(isPlaying ? 'থামান' : 'শুনুন'),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
