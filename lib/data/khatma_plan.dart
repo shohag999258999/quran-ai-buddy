@@ -1,1 +1,51 @@
-Ly8vIDMwLWRheSBraGF0bWEgcGxhbjogb25lIGp1eiAocGFyYSkgcGVyIGRheS4KLy8vIFJhbmdlcyBhcmUgdGhlIHN0YW5kYXJkIGp1eiBib3VuZGFyaWVzIChzdXJhaDpheWFoIHRvIHN1cmFoOmF5YWgpLAovLy8gZS5nLiBKdXogMSA9IEFsLUZhdGloYSAxIHRvIEFsLUJhcWFyYWggMTQxLCBKdXogMzAgPSBBbi1OYWJhIDEgdG8gQW4tTmFzIDYuCmNsYXNzIEtoYXRtYURheSB7CiAgZmluYWwgaW50IGRheTsKICBmaW5hbCBpbnQgc3RhcnRTdXJhaDsKICBmaW5hbCBpbnQgc3RhcnRBeWFoOwogIGZpbmFsIGludCBlbmRTdXJhaDsKICBmaW5hbCBpbnQgZW5kQXlhaDsKCiAgY29uc3QgS2hhdG1hRGF5KHsKICAgIHJlcXVpcmVkIHRoaXMuZGF5LAogICAgcmVxdWlyZWQgdGhpcy5zdGFydFN1cmFoLAogICAgcmVxdWlyZWQgdGhpcy5zdGFydEF5YWgsCiAgICByZXF1aXJlZCB0aGlzLmVuZFN1cmFoLAogICAgcmVxdWlyZWQgdGhpcy5lbmRBeWFoLAogIH0pOwp9Cgpjb25zdCBMaXN0PEtoYXRtYURheT4ga0toYXRtYVBsYW4gPSBbCiAgS2hhdG1hRGF5KGRheTogMSwgc3RhcnRTdXJhaDogMSwgc3RhcnRBeWFoOiAxLCBlbmRTdXJhaDogMiwgZW5kQXlhaDogMTQxKSwKICBLaGF0bWFEYXkoZGF5OiAyLCBzdGFydFN1cmFoOiAyLCBzdGFydEF5YWg6IDE0MiwgZW5kU3VyYWg6IDIsIGVuZEF5YWg6IDI1MiksCiAgS2hhdG1hRGF5KGRheTogMywgc3RhcnRTdXJhaDogMiwgc3RhcnRBeWFoOiAyNTMsIGVuZFN1cmFoOiAzLCBlbmRBeWFoOiA5MiksCiAgS2hhdG1hRGF5KGRheTogNCwgc3RhcnRTdXJhaDogMywgc3RhcnRBeWFoOiA5MywgZW5kU3VyYWg6IDQsIGVuZEF5YWg6IDIzKSwKICBLaGF0bWFEYXkoZGF5OiA1LCBzdGFydFN1cmFoOiA0LCBzdGFydEF5YWg6IDI0LCBlbmRTdXJhaDogNCwgZW5kQXlhaDogMTQ3KSwKICBLaGF0bWFEYXkoZGF5OiA2LCBzdGFydFN1cmFoOiA0LCBzdGFydEF5YWg6IDE0OCwgZW5kU3VyYWg6IDUsIGVuZEF5YWg6IDgxKSwKICBLaGF0bWFEYXkoZGF5OiA3LCBzdGFydFN1cmFoOiA1LCBzdGFydEF5YWg6IDgyLCBlbmRTdXJhaDogNiwgZW5kQXlhaDogMTEwKSwKICBLaGF0bWFEYXkoZGF5OiA4LCBzdGFydFN1cmFoOiA2LCBzdGFydEF5YWg6IDExMSwgZW5kU3VyYWg6IDcsIGVuZEF5YWg6IDg3KSwKICBLaGF0bWFEYXkoZGF5OiA5LCBzdGFydFN1cmFoOiA3LCBzdGFydEF5YWg6IDg4LCBlbmRTdXJhaDogOCwgZW5kQXlhaDogNDApLAogIEtoYXRtYURheShkYXk6IDEwLCBzdGFydFN1cmFoOiA4LCBzdGFydEF5YWg6IDQxLCBlbmRTdXJhaDogOSwgZW5kQXlhaDogOTIpLAogIEtoYXRtYURheShkYXk6IDExLCBzdGFydFN1cmFoOiA5LCBzdGFydEF5YWg6IDkzLCBlbmRTdXJhaDogMTEsIGVuZEF5YWg6IDUpLAogIEtoYXRtYURheShkYXk6IDEyLCBzdGFydFN1cmFoOiAxMSwgc3RhcnRBeWFoOiA2LCBlbmRTdXJhaDogMTIsIGVuZEF5YWg6IDUyKSwKICBLaGF0bWFEYXkoZGF5OiAxMywgc3RhcnRTdXJhaDogMTIsIHN0YXJ0QXlhaDogNTMsIGVuZFN1cmFoOiAxNCwgZW5kQXlhaDogNTIpLAogIEtoYXRtYURheShkYXk6IDE0LCBzdGFydFN1cmFoOiAxNSwgc3RhcnRBeWFoOiAxLCBlbmRTdXJhaDogMTYsIGVuZEF5YWg6IDEyOCksCiAgS2hhdG1hRGF5KGRheTogMTUsIHN0YXJ0U3VyYWg6IDE3LCBzdGFydEF5YWg6IDEsIGVuZFN1cmFoOiAxOCwgZW5kQXlhaDogNzQpLAogIEtoYXRtYURheShkYXk6IDE2LCBzdGFydFN1cmFoOiAxOCwgc3RhcnRBeWFoOiA3NSwgZW5kU3VyYWg6IDIwLCBlbmRBeWFoOiAxMzUpLAogIEtoYXRtYURheShkYXk6IDE3LCBzdGFydFN1cmFoOiAyMSwgc3RhcnRBeWFoOiAxLCBlbmRTdXJhaDogMjIsIGVuZEF5YWg6IDc4KSwKICBLaGF0bWFEYXkoZGF5OiAxOCwgc3RhcnRTdXJhaDogMjMsIHN0YXJ0QXlhaDogMSwgZW5kU3VyYWg6IDI1LCBlbmRBeWFoOiAyMCksCiAgS2hhdG1hRGF5KGRheTogMTksIHN0YXJ0U3VyYWg6IDI1LCBzdGFydEF5YWg6IDIxLCBlbmRTdXJhaDogMjcsIGVuZEF5YWg6IDU1KSwKICBLaGF0bWFEYXkoZGF5OiAyMCwgc3RhcnRTdXJhaDogMjcsIHN0YXJ0QXlhaDogNTYsIGVuZFN1cmFoOiAyOSwgZW5kQXlhaDogNDUpLAogIEtoYXRtYURheShkYXk6IDIxLCBzdGFydFN1cmFoOiAyOSwgc3RhcnRBeWFoOiA0NiwgZW5kU3VyYWg6IDMzLCBlbmRBeWFoOiAzMCksCiAgS2hhdG1hRGF5KGRheTogMjIsIHN0YXJ0U3VyYWg6IDMzLCBzdGFydEF5YWg6IDMxLCBlbmRTdXJhaDogMzYsIGVuZEF5YWg6IDI3KSwKICBLaGF0bWFEYXkoZGF5OiAyMywgc3RhcnRTdXJhaDogMzYsIHN0YXJ0QXlhaDogMjgsIGVuZFN1cmFoOiAzOSwgZW5kQXlhaDogMzEpLAogIEtoYXRtYURheShkYXk6IDI0LCBzdGFydFN1cmFoOiAzOSwgc3RhcnRBeWFoOiAzMiwgZW5kU3VyYWg6IDQxLCBlbmRBeWFoOiA0NiksCiAgS2hhdG1hRGF5KGRheTogMjUsIHN0YXJ0U3VyYWg6IDQxLCBzdGFydEF5YWg6IDQ3LCBlbmRTdXJhaDogNDUsIGVuZEF5YWg6IDM3KSwKICBLaGF0bWFEYXkoZGF5OiAyNiwgc3RhcnRTdXJhaDogNDYsIHN0YXJ0QXlhaDogMSwgZW5kU3VyYWg6IDUxLCBlbmRBeWFoOiAzMCksCiAgS2hhdG1hRGF5KGRheTogMjcsIHN0YXJ0U3VyYWg6IDUxLCBzdGFydEF5YWg6IDMxLCBlbmRTdXJhaDogNTcsIGVuZEF5YWg6IDI5KSwKICBLaGF0bWFEYXkoZGF5OiAyOCwgc3RhcnRTdXJhaDogNTgsIHN0YXJ0QXlhaDogMSwgZW5kU3VyYWg6IDY2LCBlbmRBeWFoOiAxMiksCiAgS2hhdG1hRGF5KGRheTogMjksIHN0YXJ0U3VyYWg6IDY3LCBzdGFydEF5YWg6IDEsIGVuZFN1cmFoOiA3NywgZW5kQXlhaDogNTApLAogIEtoYXRtYURheShkYXk6IDMwLCBzdGFydFN1cmFoOiA3OCwgc3RhcnRBeWFoOiAxLCBlbmRTdXJhaDogMTE0LCBlbmRBeWFoOiA2KSwKXTsK
+/// 30-day khatma plan: one juz (para) per day.
+/// Ranges are the standard juz boundaries (surah:ayah to surah:ayah),
+/// e.g. Juz 1 = Al-Fatiha 1 to Al-Baqarah 141, Juz 30 = An-Naba 1 to An-Nas 6.
+class KhatmaDay {
+  final int day;
+  final int startSurah;
+  final int startAyah;
+  final int endSurah;
+  final int endAyah;
+
+  const KhatmaDay({
+    required this.day,
+    required this.startSurah,
+    required this.startAyah,
+    required this.endSurah,
+    required this.endAyah,
+  });
+}
+
+const List<KhatmaDay> kKhatmaPlan = [
+  KhatmaDay(day: 1, startSurah: 1, startAyah: 1, endSurah: 2, endAyah: 141),
+  KhatmaDay(day: 2, startSurah: 2, startAyah: 142, endSurah: 2, endAyah: 252),
+  KhatmaDay(day: 3, startSurah: 2, startAyah: 253, endSurah: 3, endAyah: 92),
+  KhatmaDay(day: 4, startSurah: 3, startAyah: 93, endSurah: 4, endAyah: 23),
+  KhatmaDay(day: 5, startSurah: 4, startAyah: 24, endSurah: 4, endAyah: 147),
+  KhatmaDay(day: 6, startSurah: 4, startAyah: 148, endSurah: 5, endAyah: 81),
+  KhatmaDay(day: 7, startSurah: 5, startAyah: 82, endSurah: 6, endAyah: 110),
+  KhatmaDay(day: 8, startSurah: 6, startAyah: 111, endSurah: 7, endAyah: 87),
+  KhatmaDay(day: 9, startSurah: 7, startAyah: 88, endSurah: 8, endAyah: 40),
+  KhatmaDay(day: 10, startSurah: 8, startAyah: 41, endSurah: 9, endAyah: 92),
+  KhatmaDay(day: 11, startSurah: 9, startAyah: 93, endSurah: 11, endAyah: 5),
+  KhatmaDay(day: 12, startSurah: 11, startAyah: 6, endSurah: 12, endAyah: 52),
+  KhatmaDay(day: 13, startSurah: 12, startAyah: 53, endSurah: 14, endAyah: 52),
+  KhatmaDay(day: 14, startSurah: 15, startAyah: 1, endSurah: 16, endAyah: 128),
+  KhatmaDay(day: 15, startSurah: 17, startAyah: 1, endSurah: 18, endAyah: 74),
+  KhatmaDay(day: 16, startSurah: 18, startAyah: 75, endSurah: 20, endAyah: 135),
+  KhatmaDay(day: 17, startSurah: 21, startAyah: 1, endSurah: 22, endAyah: 78),
+  KhatmaDay(day: 18, startSurah: 23, startAyah: 1, endSurah: 25, endAyah: 20),
+  KhatmaDay(day: 19, startSurah: 25, startAyah: 21, endSurah: 27, endAyah: 55),
+  KhatmaDay(day: 20, startSurah: 27, startAyah: 56, endSurah: 29, endAyah: 45),
+  KhatmaDay(day: 21, startSurah: 29, startAyah: 46, endSurah: 33, endAyah: 30),
+  KhatmaDay(day: 22, startSurah: 33, startAyah: 31, endSurah: 36, endAyah: 27),
+  KhatmaDay(day: 23, startSurah: 36, startAyah: 28, endSurah: 39, endAyah: 31),
+  KhatmaDay(day: 24, startSurah: 39, startAyah: 32, endSurah: 41, endAyah: 46),
+  KhatmaDay(day: 25, startSurah: 41, startAyah: 47, endSurah: 45, endAyah: 37),
+  KhatmaDay(day: 26, startSurah: 46, startAyah: 1, endSurah: 51, endAyah: 30),
+  KhatmaDay(day: 27, startSurah: 51, startAyah: 31, endSurah: 57, endAyah: 29),
+  KhatmaDay(day: 28, startSurah: 58, startAyah: 1, endSurah: 66, endAyah: 12),
+  KhatmaDay(day: 29, startSurah: 67, startAyah: 1, endSurah: 77, endAyah: 50),
+  KhatmaDay(day: 30, startSurah: 78, startAyah: 1, endSurah: 114, endAyah: 6),
+];
