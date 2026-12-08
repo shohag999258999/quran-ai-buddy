@@ -1,1 +1,29 @@
-bmFtZTogcXVyYW5fYWlfYnVkZHkKZGVzY3JpcHRpb246ICLgppXgp4HgprDgpobgpqgg4Ka24KeH4KaW4Ka+4KawIEFJIOCmrOCmqOCnjeCmp+CngSDigJQgQmFuZ2xhLWZpcnN0IFF1cmFuIGxlYXJuaW5nIGFwcDogcmVhbCBxYXJpIGF1ZGlvLCBwcmF5ZXIgdGltZXMgd2l0aCBhZGhhbiwgdGFzYmloLCBxdWl6IGFuZCBraGF0bWEgcGxhbi4iCnB1Ymxpc2hfdG86ICJub25lIgp2ZXJzaW9uOiAxLjAuMCsxCgplbnZpcm9ubWVudDoKICBzZGs6IF4zLjUuMAogIGZsdXR0ZXI6ICI+PTMuMjQuMCIKCmRlcGVuZGVuY2llczoKICBmbHV0dGVyOgogICAgc2RrOiBmbHV0dGVyCiAgIyBBbGwgdmVyc2lvbnMgdmVyaWZpZWQgb24gcHViLmRldiBvbiAyMDI2LTEyLTA4LgogIGh0dHA6IF4xLjYuMAogIGF1ZGlvcGxheWVyczogXjYuOC4xCiAgc2hhcmVkX3ByZWZlcmVuY2VzOiBeMi41LjYKICBmbHV0dGVyX2xvY2FsX25vdGlmaWNhdGlvbnM6IF4yMy4wLjQKICB0aW1lem9uZTogXjAuMTEuMgogIGdlb2xvY2F0b3I6IF4xNC4yLjAKICBtYXRlcmlhbF91aTogXjEuMTMuMAogIGZsdXR0ZXJfdHRzOiBeNC4yLjUKCmRldl9kZXBlbmRlbmNpZXM6CiAgZmx1dHRlcl90ZXN0OgogICAgc2RrOiBmbHV0dGVyCiAgZmx1dHRlcl9saW50czogXjYuMC4wCgpmbHV0dGVyOgogIHVzZXMtbWF0ZXJpYWwtZGVzaWduOiB0cnVlCg==
+name: quran_ai_buddy
+description: "কুরআন শেখার AI বন্ধু — Bangla-first Quran learning app: real qari audio, prayer times with adhan, tasbih, quiz and khatma plan."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # All versions verified on pub.dev on 2026-12-08.
+  http: ^1.6.0
+  audioplayers: ^6.8.1
+  shared_preferences: ^2.5.6
+  flutter_local_notifications: ^23.0.4
+  timezone: ^0.11.2
+  geolocator: ^14.2.0
+  material_ui: ^1.13.0
+  flutter_tts: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
