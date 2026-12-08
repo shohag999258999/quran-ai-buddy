@@ -1,1 +1,6 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBLZWVwIHRoZSBhZGhhbiBub3RpZmljYXRpb24gc291bmQ6IFI4IHJlc291cmNlIHNocmlua2luZyB3b3VsZCBvdGhlcndpc2UKICAgICBzdHJpcCBpdCwgYmVjYXVzZSB0aGUgRGFydCBjb2RlIHJlZmVycyB0byBpdCBvbmx5IGJ5IG5hbWUgKCJhZGhhbiIpIHdoZW4KICAgICBzY2hlZHVsaW5nIHByYXllciBub3RpZmljYXRpb25zLCBub3QgdGhyb3VnaCBhbiBBbmRyb2lkIFIgcmVmZXJlbmNlLiAtLT4KPHJlc291cmNlcyB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiCiAgICB0b29sczprZWVwPSJAcmF3L2FkaGFuIiAvPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keep the adhan notification sound: R8 resource shrinking would otherwise
+     strip it, because the Dart code refers to it only by name ("adhan") when
+     scheduling prayer notifications, not through an Android R reference. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/adhan" />
