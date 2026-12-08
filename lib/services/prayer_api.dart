@@ -1,1 +1,126 @@
-aW1wb3J0ICdkYXJ0OmNvbnZlcnQnOwoKaW1wb3J0ICdwYWNrYWdlOmh0dHAvaHR0cC5kYXJ0JyBhcyBodHRwOwoKLy8vIEFsYWRoYW4gQVBJIGNsaWVudCAoaHR0cHM6Ly9hcGkuYWxhZGhhbi5jb20vdjEg4oCUIGZyZWUsIG5vIEFQSSBrZXkpLgovLy8KLy8vIFZlcmlmaWVkIGxpdmUgb24gMjAyNi0xMi0wODoKLy8vIC0gR0VUIC92MS90aW1pbmdzQnlDaXR5P2NpdHk9RGhha2EmY291bnRyeT1CYW5nbGFkZXNoJm1ldGhvZD0xJnNjaG9vbD0xCi8vLyAgIC0+IDIwMCwgbWV0aG9kICJVbml2ZXJzaXR5IG9mIElzbGFtaWMgU2NpZW5jZXMsIEthcmFjaGkiLAovLy8gICBzY2hvb2wgIkhBTkFGSSIsIEZhanIgMDU6MDgsIERodWhyIDExOjUwLCBBc3IgMTU6MzYsCi8vLyAgIE1hZ2hyaWIgMTc6MTIsIElzaGEgMTg6MzIsIEhpanJpIDI4LTA2LTE0NDguCi8vLyAgIChUaGUgQVBJIGFuc3dlcnMgd2l0aCBhIDMwMiByZWRpcmVjdCBmaXJzdDsgRGFydCdzIGh0dHAgY2xpZW50Ci8vLyAgIGZvbGxvd3MgcmVkaXJlY3RzIGF1dG9tYXRpY2FsbHkuKQovLy8gLSBHRVQgL3YxL3FpYmxhLzIzLjgxMDMvOTAuNDEyNSAtPiAyMDAsIGRpcmVjdGlvbiAyNzcuNTY3IChEaGFrYSkuCi8vLwovLy8gbWV0aG9kPTEgKEthcmFjaGksIEZhanIvSXNoYSAxOCBkZWcpICsgc2Nob29sPTEgKEhhbmFmaSBBc3IpIGlzIHRoZQovLy8gY29tYmluYXRpb24gdXNlZCBmb3IgQmFuZ2xhZGVzaC4gUHJheWVyIHRpbWVzIGFyZSBhcHByb3hpbWF0ZToKLy8vIHRoZSBhcHAgYWx3YXlzIHRlbGxzIHRoZSB1c2VyIHRvIGZvbGxvdyB0aGVpciBsb2NhbCBtb3NxdWUncyBqYW1hYXQgdGltZS4KY2xhc3MgUHJheWVyQXBpRXhjZXB0aW9uIGltcGxlbWVudHMgRXhjZXB0aW9uIHsKICBmaW5hbCBTdHJpbmcgbWVzc2FnZTsKICBjb25zdCBQcmF5ZXJBcGlFeGNlcHRpb24odGhpcy5tZXNzYWdlKTsKCiAgQG92ZXJyaWRlCiAgU3RyaW5nIHRvU3RyaW5nKCkgPT4gbWVzc2FnZTsKfQoKY2xhc3MgUHJheWVyRGF5IHsKICAvLy8gS2V5czogRmFqciwgRGh1aHIsIEFzciwgTWFnaHJpYiwgSXNoYS4gVmFsdWVzOiB0b2RheSdzIGxvY2FsIHRpbWUuCiAgZmluYWwgTWFwPFN0cmluZywgRGF0ZVRpbWU+IHRpbWVzOwoKICAvLy8gSGlqcmkgZGF0ZSBzdHJpbmcgZnJvbSB0aGUgQVBJLCBlLmcuICIyOC0wNi0xNDQ4Ii4KICBmaW5hbCBTdHJpbmcgaGlqcmlEYXRlOwoKICAvLy8gR3JlZ29yaWFuIGRhdGUgc3RyaW5nIGZyb20gdGhlIEFQSSwgZS5nLiAiMDgtMTItMjAyNiIuCiAgZmluYWwgU3RyaW5nIGdyZWdvcmlhbkRhdGU7CgogIGNvbnN0IFByYXllckRheSh7CiAgICByZXF1aXJlZCB0aGlzLnRpbWVzLAogICAgcmVxdWlyZWQgdGhpcy5oaWpyaURhdGUsCiAgICByZXF1aXJlZCB0aGlzLmdyZWdvcmlhbkRhdGUsCiAgfSk7Cn0KCmNsYXNzIFByYXllckFwaSB7CiAgc3RhdGljIGNvbnN0IFN0cmluZyBfYmFzZSA9ICdodHRwczovL2FwaS5hbGFkaGFuLmNvbS92MSc7CiAgc3RhdGljIGNvbnN0IER1cmF0aW9uIF90aW1lb3V0ID0gRHVyYXRpb24oc2Vjb25kczogMjApOwoKICBzdGF0aWMgRnV0dXJlPFByYXllckRheT4gZmV0Y2hUaW1pbmdzKHsKICAgIHJlcXVpcmVkIFN0cmluZyBjaXR5LAogICAgcmVxdWlyZWQgU3RyaW5nIGNvdW50cnksCiAgfSkgYXN5bmMgewogICAgZmluYWwgdXJpID0gVXJpLnBhcnNlKAogICAgICAnJF9iYXNlL3RpbWluZ3NCeUNpdHk/Y2l0eT0ke1VyaS5lbmNvZGVDb21wb25lbnQoY2l0eSl9JwogICAgICAnJmNvdW50cnk9JHtVcmkuZW5jb2RlQ29tcG9uZW50KGNvdW50cnkpfSZtZXRob2Q9MSZzY2hvb2w9MScsCiAgICApOwogICAgdHJ5IHsKICAgICAgZmluYWwgcmVzID0gYXdhaXQgaHR0cC5nZXQodXJpKS50aW1lb3V0KF90aW1lb3V0KTsKICAgICAgaWYgKHJlcy5zdGF0dXNDb2RlICE9IDIwMCkgewogICAgICAgIHRocm93IFByYXllckFwaUV4Y2VwdGlvbigKICAgICAgICAgICfgpqjgpr7gpq7gpr7gppzgp4fgprAg4Ka44Kau4Kav4Ka8IOCmhuCmqOCmviDgpq/gpr7gpq/gprzgpqjgpr8gKOCmuOCmvuCmsOCnjeCmreCmvuCmsCAke3Jlcy5zdGF0dXNDb2RlfSngpaQnLAogICAgICAgICk7CiAgICAgIH0KICAgICAgZmluYWwgZGF0YSA9IChqc29uRGVjb2RlKHJlcy5ib2R5KSBhcyBNYXA8U3RyaW5nLCBkeW5hbWljPilbJ2RhdGEnXQogICAgICAgICAgYXMgTWFwPFN0cmluZywgZHluYW1pYz47CiAgICAgIGZpbmFsIHRpbWluZ3MgPSBkYXRhWyd0aW1pbmdzJ10gYXMgTWFwPFN0cmluZywgZHluYW1pYz47CiAgICAgIGZpbmFsIG5vdyA9IERhdGVUaW1lLm5vdygpOwoKICAgICAgRGF0ZVRpbWUgcGFyc2UoU3RyaW5nIGtleSkgewogICAgICAgIC8vIFRpbWVzIGxvb2sgbGlrZSAiMDU6MDgiOyBzb21lIGVuZHBvaW50cyBhcHBlbmQgIiAoKzA2KSIuCiAgICAgICAgZmluYWwgcmF3ID0gKHRpbWluZ3Nba2V5XSBhcyBTdHJpbmcpLnNwbGl0KCcgJykuZmlyc3Q7CiAgICAgICAgZmluYWwgcGFydHMgPSByYXcuc3BsaXQoJzonKTsKICAgICAgICByZXR1cm4gRGF0ZVRpbWUoCiAgICAgICAgICBub3cueWVhciwKICAgICAgICAgIG5vdy5tb250aCwKICAgICAgICAgIG5vdy5kYXksCiAgICAgICAgICBpbnQucGFyc2UocGFydHNbMF0pLAogICAgICAgICAgaW50LnBhcnNlKHBhcnRzWzFdKSwKICAgICAgICApOwogICAgICB9CgogICAgICByZXR1cm4gUHJheWVyRGF5KAogICAgICAgIHRpbWVzOiB7CiAgICAgICAgICAnRmFqcic6IHBhcnNlKCdGYWpyJyksCiAgICAgICAgICAnRGh1aHInOiBwYXJzZSgnRGh1aHInKSwKICAgICAgICAgICdBc3InOiBwYXJzZSgnQXNyJyksCiAgICAgICAgICAnTWFnaHJpYic6IHBhcnNlKCdNYWdocmliJyksCiAgICAgICAgICAnSXNoYSc6IHBhcnNlKCdJc2hhJyksCiAgICAgICAgfSwKICAgICAgICBoaWpyaURhdGU6IChkYXRhWydkYXRlJ11bJ2hpanJpJ10gYXMgTWFwPFN0cmluZywgZHluYW1pYz4pWydkYXRlJ10KICAgICAgICAgICAgYXMgU3RyaW5nLAogICAgICAgIGdyZWdvcmlhbkRhdGU6CiAgICAgICAgICAgIChkYXRhWydkYXRlJ11bJ2dyZWdvcmlhbiddIGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+KVsnZGF0ZSddCiAgICAgICAgICAgICAgICBhcyBTdHJpbmcsCiAgICAgICk7CiAgICB9IG9uIFByYXllckFwaUV4Y2VwdGlvbiB7CiAgICAgIHJldGhyb3c7CiAgICB9IGNhdGNoIChfKSB7CiAgICAgIHRocm93IGNvbnN0IFByYXllckFwaUV4Y2VwdGlvbigKICAgICAgICAn4KaH4Kao4KeN4Kaf4Ka+4Kaw4Kao4KeH4KafIOCmuOCmguCmr+Cni+CmlyDgpqrgpr7gppPgpq/gprzgpr4g4Kav4Ka+4Kaa4KeN4Kab4KeHIOCmqOCmvuClpCDgprjgpoLgpq/gp4vgppcg4Kam4KeH4KaW4KeHIOCmhuCmrOCmvuCmsCDgpprgp4fgprfgp43gpp/gpr4g4KaV4Kaw4KeB4Kao4KWkJywKICAgICAgKTsKICAgIH0KICB9CgogIC8vLyBRaWJsYSBkaXJlY3Rpb24gaW4gZGVncmVlcyBjbG9ja3dpc2UgZnJvbSB0cnVlIG5vcnRoLgogIHN0YXRpYyBGdXR1cmU8ZG91YmxlPiBmZXRjaFFpYmxhRGlyZWN0aW9uKHsKICAgIHJlcXVpcmVkIGRvdWJsZSBsYXRpdHVkZSwKICAgIHJlcXVpcmVkIGRvdWJsZSBsb25naXR1ZGUsCiAgfSkgYXN5bmMgewogICAgZmluYWwgdXJpID0gVXJpLnBhcnNlKCckX2Jhc2UvcWlibGEvJGxhdGl0dWRlLyRsb25naXR1ZGUnKTsKICAgIHRyeSB7CiAgICAgIGZpbmFsIHJlcyA9IGF3YWl0IGh0dHAuZ2V0KHVyaSkudGltZW91dChfdGltZW91dCk7CiAgICAgIGlmIChyZXMuc3RhdHVzQ29kZSAhPSAyMDApIHsKICAgICAgICB0aHJvdyBjb25zdCBQcmF5ZXJBcGlFeGNlcHRpb24oJ+CmleCmv+CmrOCmsuCmvuCmsCDgpqbgpr/gppUg4KaG4Kao4Ka+IOCmr+CmvuCmr+CmvOCmqOCmv+ClpCcpOwogICAgICB9CiAgICAgIGZpbmFsIGRhdGEgPSAoanNvbkRlY29kZShyZXMuYm9keSkgYXMgTWFwPFN0cmluZywgZHluYW1pYz4pWydkYXRhJ10KICAgICAgICAgIGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+OwogICAgICByZXR1cm4gKGRhdGFbJ2RpcmVjdGlvbiddIGFzIG51bSkudG9Eb3VibGUoKTsKICAgIH0gb24gUHJheWVyQXBpRXhjZXB0aW9uIHsKICAgICAgcmV0aHJvdzsKICAgIH0gY2F0Y2ggKF8pIHsKICAgICAgdGhyb3cgY29uc3QgUHJheWVyQXBpRXhjZXB0aW9uKAogICAgICAgICfgpofgpqjgp43gpp/gpr7gprDgpqjgp4fgpp8g4Ka44KaC4Kav4KeL4KaXIOCmquCmvuCmk+Cmr+CmvOCmviDgpq/gpr7gpprgp43gppvgp4cg4Kao4Ka+4KWkJywKICAgICAgKTsKICAgIH0KICB9Cn0K
+import 'dart:convert';
+
+import 'package:http/http.dart' as http;
+
+/// Aladhan API client (https://api.aladhan.com/v1 — free, no API key).
+///
+/// Verified live on 2026-12-08:
+/// - GET /v1/timingsByCity?city=Dhaka&country=Bangladesh&method=1&school=1
+///   -> 200, method "University of Islamic Sciences, Karachi",
+///   school "HANAFI", Fajr 05:08, Dhuhr 11:50, Asr 15:36,
+///   Maghrib 17:12, Isha 18:32, Hijri 28-06-1448.
+///   (The API answers with a 302 redirect first; Dart's http client
+///   follows redirects automatically.)
+/// - GET /v1/qibla/23.8103/90.4125 -> 200, direction 277.567 (Dhaka).
+///
+/// method=1 (Karachi, Fajr/Isha 18 deg) + school=1 (Hanafi Asr) is the
+/// combination used for Bangladesh. Prayer times are approximate:
+/// the app always tells the user to follow their local mosque's jamaat time.
+class PrayerApiException implements Exception {
+  final String message;
+  const PrayerApiException(this.message);
+
+  @override
+  String toString() => message;
+}
+
+class PrayerDay {
+  /// Keys: Fajr, Dhuhr, Asr, Maghrib, Isha. Values: today's local time.
+  final Map<String, DateTime> times;
+
+  /// Hijri date string from the API, e.g. "28-06-1448".
+  final String hijriDate;
+
+  /// Gregorian date string from the API, e.g. "08-12-2026".
+  final String gregorianDate;
+
+  const PrayerDay({
+    required this.times,
+    required this.hijriDate,
+    required this.gregorianDate,
+  });
+}
+
+class PrayerApi {
+  static const String _base = 'https://api.aladhan.com/v1';
+  static const Duration _timeout = Duration(seconds: 20);
+
+  static Future<PrayerDay> fetchTimings({
+    required String city,
+    required String country,
+  }) async {
+    final uri = Uri.parse(
+      '$_base/timingsByCity?city=${Uri.encodeComponent(city)}'
+      '&country=${Uri.encodeComponent(country)}&method=1&school=1',
+    );
+    try {
+      final res = await http.get(uri).timeout(_timeout);
+      if (res.statusCode != 200) {
+        throw PrayerApiException(
+          'নামাজের সময় আনা যায়নি (সার্ভার ${res.statusCode})।',
+        );
+      }
+      final data = (jsonDecode(res.body) as Map<String, dynamic>)['data']
+          as Map<String, dynamic>;
+      final timings = data['timings'] as Map<String, dynamic>;
+      final now = DateTime.now();
+
+      DateTime parse(String key) {
+        // Times look like "05:08"; some endpoints append " (+06)".
+        final raw = (timings[key] as String).split(' ').first;
+        final parts = raw.split(':');
+        return DateTime(
+          now.year,
+          now.month,
+          now.day,
+          int.parse(parts[0]),
+          int.parse(parts[1]),
+        );
+      }
+
+      return PrayerDay(
+        times: {
+          'Fajr': parse('Fajr'),
+          'Dhuhr': parse('Dhuhr'),
+          'Asr': parse('Asr'),
+          'Maghrib': parse('Maghrib'),
+          'Isha': parse('Isha'),
+        },
+        hijriDate: (data['date']['hijri'] as Map<String, dynamic>)['date']
+            as String,
+        gregorianDate:
+            (data['date']['gregorian'] as Map<String, dynamic>)['date']
+                as String,
+      );
+    } on PrayerApiException {
+      rethrow;
+    } catch (_) {
+      throw const PrayerApiException(
+        'ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না। সংযোগ দেখে আবার চেষ্টা করুন।',
+      );
+    }
+  }
+
+  /// Qibla direction in degrees clockwise from true north.
+  static Future<double> fetchQiblaDirection({
+    required double latitude,
+    required double longitude,
+  }) async {
+    final uri = Uri.parse('$_base/qibla/$latitude/$longitude');
+    try {
+      final res = await http.get(uri).timeout(_timeout);
+      if (res.statusCode != 200) {
+        throw const PrayerApiException('কিবলার দিক আনা যায়নি।');
+      }
+      final data = (jsonDecode(res.body) as Map<String, dynamic>)['data']
+          as Map<String, dynamic>;
+      return (data['direction'] as num).toDouble();
+    } on PrayerApiException {
+      rethrow;
+    } catch (_) {
+      throw const PrayerApiException(
+        'ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না।',
+      );
+    }
+  }
+}
