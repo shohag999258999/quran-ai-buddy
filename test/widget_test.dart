@@ -1,1 +1,21 @@
-Ly8g4KaV4KeB4Kaw4KaG4KaoIEFJIEJ1ZGR5IOKAlCDgprjgp43gpq7gp4vgppUg4Kaf4KeH4Ka44KeN4KafOiDgpoXgp43gpq/gpr7gpqrgpp/gpr8g4KaW4KeB4Kay4KeHIOCmueCni+CmriDgprjgp43gppXgp43gprDgpr/gpqgg4Kam4KeH4KaW4Ka+4Kav4Ka8IOCmleCmv+CmqOCmviDgpq/gpr7gpprgpr7gpocg4KaV4Kaw4KeH4KWkCi8vCi8vIOCmhuCml+CnhyDgpo/gppbgpr7gpqjgp4cgRmx1dHRlci3gpo/gprAg4Kah4Ka/4Kar4Kay4KeN4KafIOCmleCmvuCmieCmqOCnjeCmn+CmvuCmsC3gpp/gp4fgprjgp43gpp8g4Kab4Ka/4KayLCDgpq/gp4fgpp/gpr4g4Kat4KeB4KayIOCmm+Cmv+CmsjoKLy8gYG1hdGVyaWFsX3VpYCDgpqjgpr7gpq7gp4cg4KaV4KeL4Kao4KeLIOCmquCnjeCmr+CmvuCmleCnh+CmnCDgpo/gpocg4Kaq4KeN4Kaw4Kac4KeH4KaV4KeN4Kaf4KeHIOCmqOCnh+Cmhywg4KaG4KawIGBNeUFwcGAg4Kao4Ka+4Kau4KeHCi8vIOCmleCni+CmqOCniyDgppXgp43gprLgpr7gprjgppMg4Kao4KeH4KaHIOKAlCDgpqvgprLgp4cgYGZsdXR0ZXIgYW5hbHl6ZWAg4Kan4Ka+4Kaq4KeHIOCmrOCmv+CmsuCnjeCmoSDgpq3gp4fgppngp4cg4Kav4KeH4Kak4KWkCgppbXBvcnQgJ3BhY2thZ2U6bWF0ZXJpYWxfdWkvbWF0ZXJpYWxfdWkuZGFydCc7CmltcG9ydCAncGFja2FnZTpmbHV0dGVyX3Rlc3QvZmx1dHRlcl90ZXN0LmRhcnQnOwppbXBvcnQgJ3BhY2thZ2U6c2hhcmVkX3ByZWZlcmVuY2VzL3NoYXJlZF9wcmVmZXJlbmNlcy5kYXJ0JzsKCmltcG9ydCAncGFja2FnZTpxdXJhbl9haV9idWRkeS9tYWluLmRhcnQnOwoKdm9pZCBtYWluKCkgewogIHRlc3RXaWRnZXRzKCfgpoXgp43gpq/gpr7gpqog4KaW4KeB4Kay4KeHIOCmueCni+CmriDgprjgp43gppXgp43gprDgpr/gpqgg4Kam4KeH4KaW4Ka+4Kav4Ka8JywgKFdpZGdldFRlc3RlciB0ZXN0ZXIpIGFzeW5jIHsKICAgIFNoYXJlZFByZWZlcmVuY2VzLnNldE1vY2tJbml0aWFsVmFsdWVzKHt9KTsKICAgIGF3YWl0IHRlc3Rlci5wdW1wV2lkZ2V0KGNvbnN0IFF1cmFuQWlCdWRkeUFwcCgpKTsKICAgIGF3YWl0IHRlc3Rlci5wdW1wQW5kU2V0dGxlKCk7CiAgICBleHBlY3QoZmluZC50ZXh0KCfgppXgp4HgprDgpobgpqggQUkgQnVkZHknKSwgZmluZHNPbmVXaWRnZXQpOwogICAgZXhwZWN0KGZpbmQuYnlUeXBlKE1hdGVyaWFsQXBwKSwgZmluZHNPbmVXaWRnZXQpOwogIH0pOwp9Cg==
+// কুরআন AI Buddy — স্মোক টেস্ট: অ্যাপটি খুলে হোম স্ক্রিন দেখায় কিনা যাচাই করে।
+//
+// আগে এখানে Flutter-এর ডিফল্ট কাউন্টার-টেস্ট ছিল, যেটা ভুল ছিল:
+// `material_ui` নামে কোনো প্যাকেজ এই প্রজেক্টে নেই, আর `MyApp` নামে
+// কোনো ক্লাসও নেই — ফলে `flutter analyze` ধাপে বিল্ড ভেঙে যেত।
+
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'package:quran_ai_buddy/main.dart';
+
+void main() {
+  testWidgets('অ্যাপ খুলে হোম স্ক্রিন দেখায়', (WidgetTester tester) async {
+    SharedPreferences.setMockInitialValues({});
+    await tester.pumpWidget(const QuranAiBuddyApp());
+    await tester.pumpAndSettle();
+    expect(find.text('কুরআন AI Buddy'), findsOneWidget);
+    expect(find.byType(MaterialApp), findsOneWidget);
+  });
+}
