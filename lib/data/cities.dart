@@ -1,1 +1,49 @@
-Ly8vIENpdGllcyBmb3IgdGhlIHByYXllci10aW1lcyBwaWNrZXIuIERoYWthIGlzIHRoZSBkZWZhdWx0LgovLy8gYG5hbWVFbmAvYGNvdW50cnlgIGFyZSBzZW50IHRvIEFsYWRoYW4gZXhhY3RseSBhcyB3cml0dGVuIGhlcmU7Ci8vLyBgdGltZVpvbmVgIGlzIHVzZWQgdG8gc2NoZWR1bGUgYWRoYW4vcmVtaW5kZXIgbm90aWZpY2F0aW9ucyBpbiB0aGUKLy8vIGNpdHkncyBsb2NhbCB0aW1lLgpjbGFzcyBDaXR5SW5mbyB7CiAgZmluYWwgU3RyaW5nIG5hbWVCbjsKICBmaW5hbCBTdHJpbmcgbmFtZUVuOwogIGZpbmFsIFN0cmluZyBjb3VudHJ5OwogIGZpbmFsIFN0cmluZyB0aW1lWm9uZTsKCiAgY29uc3QgQ2l0eUluZm8oewogICAgcmVxdWlyZWQgdGhpcy5uYW1lQm4sCiAgICByZXF1aXJlZCB0aGlzLm5hbWVFbiwKICAgIHJlcXVpcmVkIHRoaXMuY291bnRyeSwKICAgIHJlcXVpcmVkIHRoaXMudGltZVpvbmUsCiAgfSk7Cn0KCmNvbnN0IExpc3Q8Q2l0eUluZm8+IGtDaXRpZXMgPSBbCiAgLy8gQmFuZ2xhZGVzaCAoMTEgY2l0aWVzKQogIENpdHlJbmZvKG5hbWVCbjogJ+CmouCmvuCmleCmvicsIG5hbWVFbjogJ0RoYWthJywgY291bnRyeTogJ0JhbmdsYWRlc2gnLCB0aW1lWm9uZTogJ0FzaWEvRGhha2EnKSwKICBDaXR5SW5mbyhuYW1lQm46ICfgppfgpr7gppzgp4Dgpqrgp4HgprAnLCBuYW1lRW46ICdHYXppcHVyJywgY291bnRyeTogJ0JhbmdsYWRlc2gnLCB0aW1lWm9uZTogJ0FzaWEvRGhha2EnKSwKICBDaXR5SW5mbyhuYW1lQm46ICfgpprgpp/gp43gpp/gppfgp43gprDgpr7gpq4nLCBuYW1lRW46ICdDaGl0dGFnb25nJywgY291bnRyeTogJ0JhbmdsYWRlc2gnLCB0aW1lWm9uZTogJ0FzaWEvRGhha2EnKSwKICBDaXR5SW5mbyhuYW1lQm46ICfgprjgpr/gprLgp4fgpp8nLCBuYW1lRW46ICdTeWxoZXQnLCBjb3VudHJ5OiAnQmFuZ2xhZGVzaCcsIHRpbWVab25lOiAnQXNpYS9EaGFrYScpLAogIENpdHlJbmZvKG5hbWVCbjogJ+CmluCngeCmsuCmqOCmvicsIG5hbWVFbjogJ0todWxuYScsIGNvdW50cnk6ICdCYW5nbGFkZXNoJywgdGltZVpvbmU6ICdBc2lhL0RoYWthJyksCiAgQ2l0eUluZm8obmFtZUJuOiAn4Kaw4Ka+4Kac4Ka24Ka+4Ka54KeAJywgbmFtZUVuOiAnUmFqc2hhaGknLCBjb3VudHJ5OiAnQmFuZ2xhZGVzaCcsIHRpbWVab25lOiAnQXNpYS9EaGFrYScpLAogIENpdHlJbmZvKG5hbWVCbjogJ+CmrOCmsOCmv+CmtuCmvuCmsicsIG5hbWVFbjogJ0JhcmlzYWwnLCBjb3VudHJ5OiAnQmFuZ2xhZGVzaCcsIHRpbWVab25lOiAnQXNpYS9EaGFrYScpLAogIENpdHlJbmZvKG5hbWVCbjogJ+CmsOCmguCmquCngeCmsCcsIG5hbWVFbjogJ1JhbmdwdXInLCBjb3VudHJ5OiAnQmFuZ2xhZGVzaCcsIHRpbWVab25lOiAnQXNpYS9EaGFrYScpLAogIENpdHlJbmZvKG5hbWVCbjogJ+CmruCmr+CmvOCmruCmqOCmuOCmv+CmguCmuScsIG5hbWVFbjogJ015bWVuc2luZ2gnLCBjb3VudHJ5OiAnQmFuZ2xhZGVzaCcsIHRpbWVab25lOiAnQXNpYS9EaGFrYScpLAogIENpdHlJbmZvKG5hbWVCbjogJ+CmleCngeCmruCmv+CmsuCnjeCmsuCmvicsIG5hbWVFbjogJ0N1bWlsbGEnLCBjb3VudHJ5OiAnQmFuZ2xhZGVzaCcsIHRpbWVab25lOiAnQXNpYS9EaGFrYScpLAogIENpdHlJbmZvKG5hbWVCbjogJ+CmqOCmvuCmsOCmvuCmr+CmvOCmo+Cml+CmnuCnjeCmnCcsIG5hbWVFbjogJ05hcmF5YW5nYW5qJywgY291bnRyeTogJ0JhbmdsYWRlc2gnLCB0aW1lWm9uZTogJ0FzaWEvRGhha2EnKSwKICAvLyBNYWxheXNpYSAmIFNpbmdhcG9yZQogIENpdHlJbmZvKG5hbWVCbjogJ+CmleCngeCmr+CmvOCmvuCmsuCmvuCmsuCmvuCmruCmquCngeCmsCcsIG5hbWVFbjogJ0t1YWxhIEx1bXB1cicsIGNvdW50cnk6ICdNYWxheXNpYScsIHRpbWVab25lOiAnQXNpYS9LdWFsYV9MdW1wdXInKSwKICBDaXR5SW5mbyhuYW1lQm46ICfgprjgpr/gppngp43gppfgpr7gpqrgp4HgprAnLCBuYW1lRW46ICdTaW5nYXBvcmUnLCBjb3VudHJ5OiAnU2luZ2Fwb3JlJywgdGltZVpvbmU6ICdBc2lhL1NpbmdhcG9yZScpLAogIC8vIEd1bGYgY291bnRyaWVzCiAgQ2l0eUluZm8obmFtZUJuOiAn4Kac4KeH4Kam4KeN4Kam4Ka+JywgbmFtZUVuOiAnSmVkZGFoJywgY291bnRyeTogJ1NhdWRpIEFyYWJpYScsIHRpbWVab25lOiAnQXNpYS9SaXlhZGgnKSwKICBDaXR5SW5mbyhuYW1lQm46ICfgpq7gppXgp43gppXgpr4nLCBuYW1lRW46ICdNYWtrYWgnLCBjb3VudHJ5OiAnU2F1ZGkgQXJhYmlhJywgdGltZVpvbmU6ICdBc2lhL1JpeWFkaCcpLAogIENpdHlJbmZvKG5hbWVCbjogJ+CmruCmpuCmv+CmqOCmvicsIG5hbWVFbjogJ01hZGluYWgnLCBjb3VudHJ5OiAnU2F1ZGkgQXJhYmlhJywgdGltZVpvbmU6ICdBc2lhL1JpeWFkaCcpLAogIENpdHlJbmZvKG5hbWVCbjogJ+CmsOCmv+Cmr+CmvOCmvuCmpicsIG5hbWVFbjogJ1JpeWFkaCcsIGNvdW50cnk6ICdTYXVkaSBBcmFiaWEnLCB0aW1lWm9uZTogJ0FzaWEvUml5YWRoJyksCiAgQ2l0eUluZm8obmFtZUJuOiAn4Kam4Ka+4Kau4KeN4Kau4Ka+4KauJywgbmFtZUVuOiAnRGFtbWFtJywgY291bnRyeTogJ1NhdWRpIEFyYWJpYScsIHRpbWVab25lOiAnQXNpYS9SaXlhZGgnKSwKICBDaXR5SW5mbyhuYW1lQm46ICfgpqbgp4vgprngpr4nLCBuYW1lRW46ICdEb2hhJywgY291bnRyeTogJ1FhdGFyJywgdGltZVpvbmU6ICdBc2lhL1FhdGFyJyksCiAgQ2l0eUluZm8obmFtZUJuOiAn4Kam4KeB4Kas4Ka+4KaHJywgbmFtZUVuOiAnRHViYWknLCBjb3VudHJ5OiAnVW5pdGVkIEFyYWIgRW1pcmF0ZXMnLCB0aW1lWm9uZTogJ0FzaWEvRHViYWknKSwKICBDaXR5SW5mbyhuYW1lQm46ICfgpobgpqzgp4Hgpqfgpr7gpqzgpr8nLCBuYW1lRW46ICdBYnUgRGhhYmknLCBjb3VudHJ5OiAnVW5pdGVkIEFyYWIgRW1pcmF0ZXMnLCB0aW1lWm9uZTogJ0FzaWEvRHViYWknKSwKICBDaXR5SW5mbyhuYW1lQm46ICfgpq7gpr7gprjgppXgpr7gpp8nLCBuYW1lRW46ICdNdXNjYXQnLCBjb3VudHJ5OiAnT21hbicsIHRpbWVab25lOiAnQXNpYS9NdXNjYXQnKSwKICBDaXR5SW5mbyhuYW1lQm46ICfgppXgp4Hgpq/gprzgp4fgpqQg4Ka44Ka/4Kaf4Ka/JywgbmFtZUVuOiAnS3V3YWl0IENpdHknLCBjb3VudHJ5OiAnS3V3YWl0JywgdGltZVpvbmU6ICdBc2lhL0t1d2FpdCcpLApdOwoKQ2l0eUluZm8gY2l0eUJ5RW5nbGlzaE5hbWUoU3RyaW5nIG5hbWVFbikgPT4KICAgIGtDaXRpZXMuZmlyc3RXaGVyZSgoYykgPT4gYy5uYW1lRW4gPT0gbmFtZUVuLCBvckVsc2U6ICgpID0+IGtDaXRpZXMuZmlyc3QpOwo=
+/// Cities for the prayer-times picker. Dhaka is the default.
+/// `nameEn`/`country` are sent to Aladhan exactly as written here;
+/// `timeZone` is used to schedule adhan/reminder notifications in the
+/// city's local time.
+class CityInfo {
+  final String nameBn;
+  final String nameEn;
+  final String country;
+  final String timeZone;
+
+  const CityInfo({
+    required this.nameBn,
+    required this.nameEn,
+    required this.country,
+    required this.timeZone,
+  });
+}
+
+const List<CityInfo> kCities = [
+  // Bangladesh (11 cities)
+  CityInfo(nameBn: 'ঢাকা', nameEn: 'Dhaka', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'গাজীপুর', nameEn: 'Gazipur', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'চট্টগ্রাম', nameEn: 'Chittagong', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'সিলেট', nameEn: 'Sylhet', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'খুলনা', nameEn: 'Khulna', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'রাজশাহী', nameEn: 'Rajshahi', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'বরিশাল', nameEn: 'Barisal', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'রংপুর', nameEn: 'Rangpur', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'ময়মনসিংহ', nameEn: 'Mymensingh', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'কুমিল্লা', nameEn: 'Cumilla', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  CityInfo(nameBn: 'নারায়ণগঞ্জ', nameEn: 'Narayanganj', country: 'Bangladesh', timeZone: 'Asia/Dhaka'),
+  // Malaysia & Singapore
+  CityInfo(nameBn: 'কুয়ালালামপুর', nameEn: 'Kuala Lumpur', country: 'Malaysia', timeZone: 'Asia/Kuala_Lumpur'),
+  CityInfo(nameBn: 'সিঙ্গাপুর', nameEn: 'Singapore', country: 'Singapore', timeZone: 'Asia/Singapore'),
+  // Gulf countries
+  CityInfo(nameBn: 'জেদ্দা', nameEn: 'Jeddah', country: 'Saudi Arabia', timeZone: 'Asia/Riyadh'),
+  CityInfo(nameBn: 'মক্কা', nameEn: 'Makkah', country: 'Saudi Arabia', timeZone: 'Asia/Riyadh'),
+  CityInfo(nameBn: 'মদিনা', nameEn: 'Madinah', country: 'Saudi Arabia', timeZone: 'Asia/Riyadh'),
+  CityInfo(nameBn: 'রিয়াদ', nameEn: 'Riyadh', country: 'Saudi Arabia', timeZone: 'Asia/Riyadh'),
+  CityInfo(nameBn: 'দাম্মাম', nameEn: 'Dammam', country: 'Saudi Arabia', timeZone: 'Asia/Riyadh'),
+  CityInfo(nameBn: 'দোহা', nameEn: 'Doha', country: 'Qatar', timeZone: 'Asia/Qatar'),
+  CityInfo(nameBn: 'দুবাই', nameEn: 'Dubai', country: 'United Arab Emirates', timeZone: 'Asia/Dubai'),
+  CityInfo(nameBn: 'আবুধাবি', nameEn: 'Abu Dhabi', country: 'United Arab Emirates', timeZone: 'Asia/Dubai'),
+  CityInfo(nameBn: 'মাসকাট', nameEn: 'Muscat', country: 'Oman', timeZone: 'Asia/Muscat'),
+  CityInfo(nameBn: 'কুয়েত সিটি', nameEn: 'Kuwait City', country: 'Kuwait', timeZone: 'Asia/Kuwait'),
+];
+
+CityInfo cityByEnglishName(String nameEn) =>
+    kCities.firstWhere((c) => c.nameEn == nameEn, orElse: () => kCities.first);
