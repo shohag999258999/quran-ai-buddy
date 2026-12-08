@@ -1,1 +1,112 @@
-aW1wb3J0ICdwYWNrYWdlOm1hdGVyaWFsX3VpL21hdGVyaWFsX3VpLmRhcnQnOwoKaW1wb3J0ICcuLi9kYXRhL3N1cmFoX2xpc3QuZGFydCc7CmltcG9ydCAnLi4vbW9kZWxzL3N1cmFoLmRhcnQnOwppbXBvcnQgJy4uL3NlcnZpY2VzL3NhYmFxX3NlcnZpY2UuZGFydCc7CmltcG9ydCAnLi4vdGhlbWUuZGFydCc7CmltcG9ydCAncmVhZGVyX3NjcmVlbi5kYXJ0JzsKCmNsYXNzIFN1cmFoTGlzdFNjcmVlbiBleHRlbmRzIFN0YXRlZnVsV2lkZ2V0IHsKICBjb25zdCBTdXJhaExpc3RTY3JlZW4oe3N1cGVyLmtleX0pOwoKICBAb3ZlcnJpZGUKICBTdGF0ZTxTdXJhaExpc3RTY3JlZW4+IGNyZWF0ZVN0YXRlKCkgPT4gX1N1cmFoTGlzdFNjcmVlblN0YXRlKCk7Cn0KCmNsYXNzIF9TdXJhaExpc3RTY3JlZW5TdGF0ZSBleHRlbmRzIFN0YXRlPFN1cmFoTGlzdFNjcmVlbj4gewogIFN0cmluZyBfcXVlcnkgPSAnJzsKCiAgTGlzdDxTdXJhaEluZm8+IGdldCBfZmlsdGVyZWQgewogICAgZmluYWwgcSA9IF9xdWVyeS50cmltKCk7CiAgICBpZiAocS5pc0VtcHR5KSByZXR1cm4ga1N1cmFoczsKICAgIGZpbmFsIGxvd2VyID0gcS50b0xvd2VyQ2FzZSgpOwogICAgcmV0dXJuIGtTdXJhaHMud2hlcmUoKHMpIHsKICAgICAgcmV0dXJuIHMuYmFuZ2xhTmFtZS5jb250YWlucyhxKSB8fAogICAgICAgICAgcy5lbmdsaXNoTmFtZS50b0xvd2VyQ2FzZSgpLmNvbnRhaW5zKGxvd2VyKSB8fAogICAgICAgICAgcy5udW1iZXIudG9TdHJpbmcoKSA9PSBxOwogICAgfSkudG9MaXN0KCk7CiAgfQoKICBAb3ZlcnJpZGUKICBXaWRnZXQgYnVpbGQoQnVpbGRDb250ZXh0IGNvbnRleHQpIHsKICAgIGZpbmFsIGxpc3QgPSBfZmlsdGVyZWQ7CiAgICByZXR1cm4gU2NhZmZvbGQoCiAgICAgIGFwcEJhcjogQXBwQmFyKHRpdGxlOiBjb25zdCBUZXh0KCfgprjgp4LgprDgpr7gprAg4Kak4Ka+4Kay4Ka/4KaV4Ka+JykpLAogICAgICBib2R5OiBDb2x1bW4oCiAgICAgICAgY2hpbGRyZW46IFsKICAgICAgICAgIFBhZGRpbmcoCiAgICAgICAgICAgIHBhZGRpbmc6IGNvbnN0IEVkZ2VJbnNldHMuYWxsKDE2KSwKICAgICAgICAgICAgY2hpbGQ6IFRleHRGaWVsZCgKICAgICAgICAgICAgICBzdHlsZTogY29uc3QgVGV4dFN0eWxlKGZvbnRTaXplOiAyMCksCiAgICAgICAgICAgICAgZGVjb3JhdGlvbjogY29uc3QgSW5wdXREZWNvcmF0aW9uKAogICAgICAgICAgICAgICAgaGludFRleHQ6ICfgprjgp4LgprDgpr4g4KaW4KeB4KaB4Kac4KeB4Kao4oCmICjgpqjgpr7gpq4g4Kas4Ka+IOCmqOCmruCnjeCmrOCmsCknLAogICAgICAgICAgICAgICAgcHJlZml4SWNvbjogSWNvbihJY29ucy5zZWFyY2gsIHNpemU6IDI4KSwKICAgICAgICAgICAgICAgIGJvcmRlcjogT3V0bGluZUlucHV0Qm9yZGVyKCksCiAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICBvbkNoYW5nZWQ6ICh2KSA9PiBzZXRTdGF0ZSgoKSA9PiBfcXVlcnkgPSB2KSwKICAgICAgICAgICAgKSwKICAgICAgICAgICksCiAgICAgICAgICBFeHBhbmRlZCgKICAgICAgICAgICAgY2hpbGQ6IGxpc3QuaXNFbXB0eQogICAgICAgICAgICAgICAgPyBjb25zdCBDZW50ZXIoCiAgICAgICAgICAgICAgICAgICAgY2hpbGQ6IFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAn4KaV4KeL4Kao4KeLIOCmuOCnguCmsOCmviDgpqrgpr7gppPgpq/gprzgpr4g4Kav4Ka+4Kav4Ka84Kao4Ka/4KWkJywKICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiBUZXh0U3R5bGUoZm9udFNpemU6IDE5KSwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICA6IExpc3RWaWV3LmJ1aWxkZXIoCiAgICAgICAgICAgICAgICAgICAgaXRlbUNvdW50OiBsaXN0Lmxlbmd0aCwKICAgICAgICAgICAgICAgICAgICBpdGVtQnVpbGRlcjogKGNvbnRleHQsIGluZGV4KSB7CiAgICAgICAgICAgICAgICAgICAgICBmaW5hbCBzdXJhaCA9IGxpc3RbaW5kZXhdOwogICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIENhcmQoCiAgICAgICAgICAgICAgICAgICAgICAgIG1hcmdpbjogY29uc3QgRWRnZUluc2V0cy5zeW1tZXRyaWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgaG9yaXpvbnRhbDogMTYsCiAgICAgICAgICAgICAgICAgICAgICAgICAgdmVydGljYWw6IDQsCiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIGNoaWxkOiBMaXN0VGlsZSgKICAgICAgICAgICAgICAgICAgICAgICAgICBsZWFkaW5nOiBDaXJjbGVBdmF0YXIoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kQ29sb3I6IEFwcENvbG9ycy5saWdodEdyZWVuLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2hpbGQ6IFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNhYmFxU2VydmljZS50b0JuRGlnaXRzKHN1cmFoLm51bWJlciksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiBjb25zdCBUZXh0U3R5bGUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemU6IDE4LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQ6IEZvbnRXZWlnaHQuYm9sZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvcjogQXBwQ29sb3JzLmdyZWVuLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlOiBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VyYWguYmFuZ2xhTmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiBjb25zdCBUZXh0U3R5bGUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplOiAyMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodDogRm9udFdlaWdodC5ib2xkLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgIHN1YnRpdGxlOiBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgJyR7c3VyYWguZW5nbGlzaE5hbWV9IOKAoiAke1NhYmFxU2VydmljZS50b0JuRGlnaXRzKHN1cmFoLmF5YWhDb3VudCl9IOCmhuCmr+CmvOCmvuCmpCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHlsZTogY29uc3QgVGV4dFN0eWxlKGZvbnRTaXplOiAxNiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICB0cmFpbGluZzogY29uc3QgSWNvbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEljb25zLmNoZXZyb25fcmlnaHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaXplOiAzMCwKICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgIG9uVGFwOiAoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBOYXZpZ2F0b3IucHVzaCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTWF0ZXJpYWxQYWdlUm91dGUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYnVpbGRlcjogKF8pID0+IFJlYWRlclNjcmVlbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1cmFoTnVtYmVyOiBzdXJhaC5udW1iZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICksCiAgICAgICAgXSwKICAgICAgKSwKICAgICk7CiAgfQp9Cg==
+import 'package:material_ui/material_ui.dart';
+
+import '../data/surah_list.dart';
+import '../models/surah.dart';
+import '../services/sabaq_service.dart';
+import '../theme.dart';
+import 'reader_screen.dart';
+
+class SurahListScreen extends StatefulWidget {
+  const SurahListScreen({super.key});
+
+  @override
+  State<SurahListScreen> createState() => _SurahListScreenState();
+}
+
+class _SurahListScreenState extends State<SurahListScreen> {
+  String _query = '';
+
+  List<SurahInfo> get _filtered {
+    final q = _query.trim();
+    if (q.isEmpty) return kSurahs;
+    final lower = q.toLowerCase();
+    return kSurahs.where((s) {
+      return s.banglaName.contains(q) ||
+          s.englishName.toLowerCase().contains(lower) ||
+          s.number.toString() == q;
+    }).toList();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final list = _filtered;
+    return Scaffold(
+      appBar: AppBar(title: const Text('সূরার তালিকা')),
+      body: Column(
+        children: [
+          Padding(
+            padding: const EdgeInsets.all(16),
+            child: TextField(
+              style: const TextStyle(fontSize: 20),
+              decoration: const InputDecoration(
+                hintText: 'সূরা খুঁজুন… (নাম বা নম্বর)',
+                prefixIcon: Icon(Icons.search, size: 28),
+                border: OutlineInputBorder(),
+              ),
+              onChanged: (v) => setState(() => _query = v),
+            ),
+          ),
+          Expanded(
+            child: list.isEmpty
+                ? const Center(
+                    child: Text(
+                      'কোনো সূরা পাওয়া যায়নি।',
+                      style: TextStyle(fontSize: 19),
+                    ),
+                  )
+                : ListView.builder(
+                    itemCount: list.length,
+                    itemBuilder: (context, index) {
+                      final surah = list[index];
+                      return Card(
+                        margin: const EdgeInsets.symmetric(
+                          horizontal: 16,
+                          vertical: 4,
+                        ),
+                        child: ListTile(
+                          leading: CircleAvatar(
+                            backgroundColor: AppColors.lightGreen,
+                            child: Text(
+                              SabaqService.toBnDigits(surah.number),
+                              style: const TextStyle(
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold,
+                                color: AppColors.green,
+                              ),
+                            ),
+                          ),
+                          title: Text(
+                            surah.banglaName,
+                            style: const TextStyle(
+                              fontSize: 20,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          subtitle: Text(
+                            '${surah.englishName} • ${SabaqService.toBnDigits(surah.ayahCount)} আয়াত',
+                            style: const TextStyle(fontSize: 16),
+                          ),
+                          trailing: const Icon(
+                            Icons.chevron_right,
+                            size: 30,
+                          ),
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => ReaderScreen(
+                                  surahNumber: surah.number,
+                                ),
+                              ),
+                            );
+                          },
+                        ),
+                      );
+                    },
+                  ),
+          ),
+        ],
+      ),
+    );
+  }
+}
