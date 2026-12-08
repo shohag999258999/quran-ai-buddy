@@ -1,1 +1,115 @@
-Ly8vIE11dGFzaGFiaWhhdCDigJQgd2VsbC1rbm93biBzaW1pbGFyIHZlcnNlcyB0aGF0IGhpZnogc3R1ZGVudHMgb2Z0ZW4KLy8vIG1peCB1cCAo4Kau4KeB4Ka24Ka+4Kas4KeN4Kas4Ka+4Ka5OiDgpo/gppXgpocg4Kaw4KaV4KauIOCmhuCmr+CmvOCmvuCmpCkuCi8vLwovLy8gU1RBUlRFUiBMSVNUIOKAlCB0ZWFjaGVyIHRvIHJldmlldyBhbmQgZXhwYW5kLgovLy8gRXZlcnkgcGFpciBiZWxvdyB3YXMgdmVyaWZpZWQgbGl2ZSBhZ2FpbnN0IEFsUXVyYW4gQ2xvdWQKLy8vIChHRVQgL3YxL2F5YWgve3N1cmFofTp7YXlhaH0pIG9uIDIwMjYtMTItMDg6IHRoZSBzaGFyZWQgd29yZHMgc2hvd24KLy8vIGluIFtzaGFyZWRXb3Jkc10gYXJlIHRoZSByZWFsIG9wZW5pbmcvZW5kaW5nIHdvcmRzIG9mIGJvdGggYXlhaHMuCi8vLyBOb3RoaW5nIGhlcmUgaXMgaW52ZW50ZWQ7IHRoZSBsaXN0IGlzIGRlbGliZXJhdGVseSBzbWFsbCBzbyB0aGUKLy8vIHRlYWNoZXIgY2FuIGNoZWNrIGVhY2ggcGFpciBhbmQgYWRkIG1vcmUgd2l0aCBjb25maWRlbmNlLgpjbGFzcyBNdXRhc2hhYmloYXRQYWlyIHsKICAvLy8gRmlyc3QgdmVyc2U6IHN1cmFoIG51bWJlciwgYXlhaCBudW1iZXIuCiAgZmluYWwgaW50IHN1cmFoQTsKICBmaW5hbCBpbnQgYXlhaEE7CgogIC8vLyBTZWNvbmQgdmVyc2U6IHN1cmFoIG51bWJlciwgYXlhaCBudW1iZXIuCiAgZmluYWwgaW50IHN1cmFoQjsKICBmaW5hbCBpbnQgYXlhaEI7CgogIC8vLyBUaGUgd29yZHMgYm90aCBheWFocyBzaGFyZSAoQmFuZ2xhIHRyYW5zbGl0ZXJhdGlvbiwgYXMgcHJpbnRlZCkuCiAgZmluYWwgU3RyaW5nIHNoYXJlZFdvcmRzOwoKICAvLy8gT25lLWxpbmUgQmFuZ2xhIHdhcm5pbmcgZm9yIHRoZSBzdHVkZW50LgogIGZpbmFsIFN0cmluZyB3YXJuaW5nOwoKICBjb25zdCBNdXRhc2hhYmloYXRQYWlyKHsKICAgIHJlcXVpcmVkIHRoaXMuc3VyYWhBLAogICAgcmVxdWlyZWQgdGhpcy5heWFoQSwKICAgIHJlcXVpcmVkIHRoaXMuc3VyYWhCLAogICAgcmVxdWlyZWQgdGhpcy5heWFoQiwKICAgIHJlcXVpcmVkIHRoaXMuc2hhcmVkV29yZHMsCiAgICByZXF1aXJlZCB0aGlzLndhcm5pbmcsCiAgfSk7CgogIC8vLyAic3VyYWg6YXlhaCIga2V5cyBmb3IgcXVpY2sgbG9va3VwLgogIFN0cmluZyBnZXQga2V5QSA9PiAnJHN1cmFoQTokYXlhaEEnOwogIFN0cmluZyBnZXQga2V5QiA9PiAnJHN1cmFoQjokYXlhaEInOwoKICBib29sIG1hdGNoZXMoaW50IHN1cmFoLCBpbnQgYXlhaCkgPT4KICAgICAgKHN1cmFoID09IHN1cmFoQSAmJiBheWFoID09IGF5YWhBKSB8fAogICAgICAoc3VyYWggPT0gc3VyYWhCICYmIGF5YWggPT0gYXlhaEIpOwoKICAvLy8gVGhlIG90aGVyIHZlcnNlIG9mIHRoZSBwYWlyLCBmb3IgW3N1cmFoXTpbYXlhaF0uCiAgKGludCwgaW50KSBvdGhlcihpbnQgc3VyYWgsIGludCBheWFoKSA9PgogICAgICAoc3VyYWggPT0gc3VyYWhBICYmIGF5YWggPT0gYXlhaEEpCiAgICAgICAgICA/IChzdXJhaEIsIGF5YWhCKQogICAgICAgICAgOiAoc3VyYWhBLCBheWFoQSk7Cn0KCmNvbnN0IExpc3Q8TXV0YXNoYWJpaGF0UGFpcj4ga011dGFzaGFiaWhhdCA9IFsKICBNdXRhc2hhYmloYXRQYWlyKAogICAgc3VyYWhBOiAyLAogICAgYXlhaEE6IDQ3LAogICAgc3VyYWhCOiAyLAogICAgYXlhaEI6IDEyMiwKICAgIHNoYXJlZFdvcmRzOiAn4KaH4Kav4Ka84Ka+IOCmrOCmvuCmqOCmvyDgpofgprjgprDgpr7gpojgprLigKYgKOCmpuCngeCmhyDgpobgpq/gprzgpr7gpqTgp4fgprAg4Ka24KeB4Kaw4KeBIOCmueCngeCmrOCmueCngSDgpo/gppUpJywKICAgIHdhcm5pbmc6ICfgpo/gppXgpocg4Ka44KeC4Kaw4Ka+4Kav4Ka8IOCmpuCngeCmhyDgppzgpr7gpq/gprzgppfgpr7gpq/gprwg4KaP4KaV4KaHIOCmhuCmr+CmvOCmvuCmpCDigJQg4Kaq4Kaw4KeH4KawIOCmheCmguCmtuCmn+CmviDgpq7gpr/gprLgpr/gpq/gprzgp4cg4Kar4KeH4Kay4Kas4KeH4KaoIOCmqOCmvuClpCcsCiAgKSwKICBNdXRhc2hhYmloYXRQYWlyKAogICAgc3VyYWhBOiAyLAogICAgYXlhaEE6IDEzNCwKICAgIHN1cmFoQjogMiwKICAgIGF5YWhCOiAxNDEsCiAgICBzaGFyZWRXb3JkczogJ+CmpOCmv+CmsuCmleCmviDgpongpq7gp43gpq7gpr7gpqTgp4Hgpqgg4KaV4Ka+4KamIOCmluCmvuCmsuCmvuCmpOKApiAo4Kam4KeB4KaHIOCmhuCmr+CmvOCmvuCmpCDgprngp4Hgpqzgprngp4Eg4KaP4KaVKScsCiAgICB3YXJuaW5nOiAn4KaP4KaV4KaHIOCmuOCnguCmsOCmvuCmr+CmvCDgpqbgp4Hgpocg4Kac4Ka+4Kav4Ka84KaX4Ka+4Kav4Ka8IOCmj+CmleCmhyDgpobgpq/gprzgpr7gpqQg4oCUIOCmleCni+CmqOCmn+CmviDgppXgp4vgpqXgpr7gpq/gprwsIOCmruCmqOCnhyDgprDgpr7gppbgp4HgpqjgpaQnLAogICksCiAgTXV0YXNoYWJpaGF0UGFpcigKICAgIHN1cmFoQTogMiwKICAgIGF5YWhBOiAyLAogICAgc3VyYWhCOiAzMiwKICAgIGF5YWhCOiAyLAogICAgc2hhcmVkV29yZHM6ICfgprLgpr4g4Kaw4Ka+4KaH4Kas4Ka+IOCmq+Cmv+CmueCmvyAo4Kam4KeB4KaHIOCmhuCmr+CmvOCmvuCmpOCnh+CmhyDgpobgppvgp4cpJywKICAgIHdhcm5pbmc6ICfgprbgp4HgprDgp4Hgpp/gpr4g4KaG4Kay4Ka+4Kam4Ka+IOKAlCDgpo/gppXgpp/gpr7gpq/gprwgIuCmr+CmvuCmsuCmv+CmleCmvuCmsiDgppXgpr/gpqTgpr7gpqwiLCDgpobgprDgp4fgppXgpp/gpr7gpq/gprwgIuCmpOCmvuCmqOCmr+Cmv+CmsuCngeCmsiDgppXgpr/gpqTgpr7gpqwi4KWkJywKICApLAogIE11dGFzaGFiaWhhdFBhaXIoCiAgICBzdXJhaEE6IDI2LAogICAgYXlhaEE6IDEwOCwKICAgIHN1cmFoQjogMjYsCiAgICBheWFoQjogMTEwLAogICAgc2hhcmVkV29yZHM6ICfgpqvgpr7gpqTgp43gpqTgpr7gppXgp4HgprLgp43gprLgpr7gprngpr4g4KaT4Kav4Ka84Ka+IOCmhuCmpOCmv+CmieCmqCAo4Kam4KeB4KaHIOCmhuCmr+CmvOCmvuCmpCDgprngp4Hgpqzgprngp4Eg4KaP4KaVKScsCiAgICB3YXJuaW5nOiAn4Ka44KeC4Kaw4Ka+IOCmhuCmti3gprbgp4HgpobgprDgpr7gpq/gprwg4KaP4KaHIOCmrOCmvuCmleCnjeCmr+Cmn+CmviDgpqzgpr7gprDgpqzgpr7gprAg4KaG4Ka44KeHIOKAlCDgppXgp4vgpqgg4Kao4Kas4Ka/4KawIOCmleCmpeCmvuCmr+CmvCDgppXgp4vgpqjgpp/gpr4sIOCmluCnh+Cmr+CmvOCmvuCmsiDgprDgpr7gppbgp4HgpqjgpaQnLAogICksCiAgTXV0YXNoYWJpaGF0UGFpcigKICAgIHN1cmFoQTogMTEsCiAgICBheWFoQTogMjUsCiAgICBzdXJhaEI6IDcxLAogICAgYXlhaEI6IDEsCiAgICBzaGFyZWRXb3JkczogJ+CmhuCmsOCmuOCmvuCmsuCmqOCmviDgpqjgp4Hgprngpr7gpqgg4KaH4Kay4Ka+IOCmleCmvuCmieCmruCmv+CmueCmvyAo4Kao4KeC4Ka5IOCmhi4t4KaP4KawIOCmleCmvuCmueCmv+CmqOCmv+CmsCDgprbgp4HgprDgp4EpJywKICAgIHdhcm5pbmc6ICfgprbgp4HgprDgp4Hgpp/gpr4g4Kaq4KeN4Kaw4Ka+4Kav4Ka8IOCmj+CmleCmhyDigJQg4KaP4KaV4Kaf4Ka+4Kav4Ka8ICLgppPgpq/gprzgpr4g4Kay4Ka+4KaV4Ka+4KamIiwg4KaG4Kaw4KeH4KaV4Kaf4Ka+4Kav4Ka8ICLgpofgpqjgp43gpqjgpr4i4KWkJywKICApLAogIE11dGFzaGFiaWhhdFBhaXIoCiAgICBzdXJhaEE6IDIsCiAgICBheWFoQTogNjIsCiAgICBzdXJhaEI6IDIsCiAgICBheWFoQjogMTEyLAogICAgc2hhcmVkV29yZHM6ICfgpqvgpr7gprLgpr4g4KaW4Ka+4KaT4Kar4KeB4KaoIOCmhuCmsuCmvuCmh+CmueCmv+CmriDgppPgpq/gprzgpr4g4Kay4Ka+IOCmueCngeCmriDgpofgpq/gprzgpr7gprngpq/gpr7gpqjgp4HgpqggKOCmpuCngeCmhyDgpobgpq/gprzgpr7gpqTgp4fgprAg4Ka24KeH4Ka3IOCmj+CmlSknLAogICAgd2FybmluZzogJ+CmtuCnh+CmtyDgpo/gppXgpocsIOCmleCmv+CmqOCnjeCmpOCngSDgprbgp4HgprDgp4Eg4KaG4Kay4Ka+4Kam4Ka+IOKAlCDgprbgp4HgprDgp4Hgpp/gpr4g4Kau4Kao4KeHIOCmsOCmvuCmluCmsuCnh+CmhyDgpq3gp4HgprIg4Ka54Kas4KeHIOCmqOCmvuClpCcsCiAgKSwKICBNdXRhc2hhYmloYXRQYWlyKAogICAgc3VyYWhBOiA1NSwKICAgIGF5YWhBOiAxMywKICAgIHN1cmFoQjogNTUsCiAgICBheWFoQjogMTYsCiAgICBzaGFyZWRXb3JkczogJ+Cmq+CmvuCmrOCmvyDgpobgpofgpq/gprzgp43gpq/gpr8g4KaG4Kay4Ka+LeCmhyDgprDgpr7gpqzgp43gpqzgpr/gppXgp4Hgpq7gpr4g4Kak4KeB4KaV4Ka+4Kav4Kav4Ka/4Kas4Ka+4KaoICjgpo/gppXgpocg4KaG4Kav4Ka84Ka+4KakIOCmrOCmvuCmsOCmrOCmvuCmsCknLAogICAgd2FybmluZzogJ+CmuOCnguCmsOCmviDgpobgprAt4Kaw4Ka54Kau4Ka+4Kao4KeHIOCmj+CmhyDgpobgpq/gprzgpr7gpqTgpp/gpr4g4KaF4Kao4KeH4KaV4Kas4Ka+4KawIOCmhuCmuOCnhyDigJQg4KaV4KeL4Kao4Kaf4Ka+4KawIOCmquCmsCDgppXgp4vgpqjgpp/gpr4sIOCml+CngeCmqOCnhyDgppfgp4Hgpqjgp4cg4Kaq4Kah4Ka84KeB4Kao4KWkJywKICApLApdOwoKLy8vIFRoZSBtdXRhc2hhYmloYXQgbm90ZSBmb3IgW3N1cmFoXTpbYXlhaF0sIG9yIG51bGwgaWYgdGhpcyBheWFoCi8vLyBpcyBub3QgaW4gdGhlIHN0YXJ0ZXIgbGlzdC4KTXV0YXNoYWJpaGF0UGFpcj8gbXV0YXNoYWJpaGF0Rm9yKGludCBzdXJhaCwgaW50IGF5YWgpIHsKICBmb3IgKGZpbmFsIHBhaXIgaW4ga011dGFzaGFiaWhhdCkgewogICAgaWYgKHBhaXIubWF0Y2hlcyhzdXJhaCwgYXlhaCkpIHJldHVybiBwYWlyOwogIH0KICByZXR1cm4gbnVsbDsKfQo=
+/// Mutashabihat — well-known similar verses that hifz students often
+/// mix up (মুশাব্বাহ: একই রকম আয়াত).
+///
+/// STARTER LIST — teacher to review and expand.
+/// Every pair below was verified live against AlQuran Cloud
+/// (GET /v1/ayah/{surah}:{ayah}) on 2026-12-08: the shared words shown
+/// in [sharedWords] are the real opening/ending words of both ayahs.
+/// Nothing here is invented; the list is deliberately small so the
+/// teacher can check each pair and add more with confidence.
+class MutashabihatPair {
+  /// First verse: surah number, ayah number.
+  final int surahA;
+  final int ayahA;
+
+  /// Second verse: surah number, ayah number.
+  final int surahB;
+  final int ayahB;
+
+  /// The words both ayahs share (Bangla transliteration, as printed).
+  final String sharedWords;
+
+  /// One-line Bangla warning for the student.
+  final String warning;
+
+  const MutashabihatPair({
+    required this.surahA,
+    required this.ayahA,
+    required this.surahB,
+    required this.ayahB,
+    required this.sharedWords,
+    required this.warning,
+  });
+
+  /// "surah:ayah" keys for quick lookup.
+  String get keyA => '$surahA:$ayahA';
+  String get keyB => '$surahB:$ayahB';
+
+  bool matches(int surah, int ayah) =>
+      (surah == surahA && ayah == ayahA) ||
+      (surah == surahB && ayah == ayahB);
+
+  /// The other verse of the pair, for [surah]:[ayah].
+  (int, int) other(int surah, int ayah) =>
+      (surah == surahA && ayah == ayahA)
+          ? (surahB, ayahB)
+          : (surahA, ayahA);
+}
+
+const List<MutashabihatPair> kMutashabihat = [
+  MutashabihatPair(
+    surahA: 2,
+    ayahA: 47,
+    surahB: 2,
+    ayahB: 122,
+    sharedWords: 'ইয়া বানি ইসরাঈল… (দুই আয়াতের শুরু হুবহু এক)',
+    warning: 'একই সূরায় দুই জায়গায় একই আয়াত — পরের অংশটা মিলিয়ে ফেলবেন না।',
+  ),
+  MutashabihatPair(
+    surahA: 2,
+    ayahA: 134,
+    surahB: 2,
+    ayahB: 141,
+    sharedWords: 'তিলকা উম্মাতুন কাদ খালাত… (দুই আয়াত হুবহু এক)',
+    warning: 'একই সূরায় দুই জায়গায় একই আয়াত — কোনটা কোথায়, মনে রাখুন।',
+  ),
+  MutashabihatPair(
+    surahA: 2,
+    ayahA: 2,
+    surahB: 32,
+    ayahB: 2,
+    sharedWords: 'লা রাইবা ফিহি (দুই আয়াতেই আছে)',
+    warning: 'শুরুটা আলাদা — একটায় "যালিকাল কিতাব", আরেকটায় "তানযিলুল কিতাব"।',
+  ),
+  MutashabihatPair(
+    surahA: 26,
+    ayahA: 108,
+    surahB: 26,
+    ayahB: 110,
+    sharedWords: 'ফাত্তাকুল্লাহা ওয়া আতিউন (দুই আয়াত হুবহু এক)',
+    warning: 'সূরা আশ-শুআরায় এই বাক্যটা বারবার আসে — কোন নবির কথায় কোনটা, খেয়াল রাখুন।',
+  ),
+  MutashabihatPair(
+    surahA: 11,
+    ayahA: 25,
+    surahB: 71,
+    ayahB: 1,
+    sharedWords: 'আরসালনা নুহান ইলা কাউমিহি (নূহ আ.-এর কাহিনির শুরু)',
+    warning: 'শুরুটা প্রায় একই — একটায় "ওয়া লাকাদ", আরেকটায় "ইন্না"।',
+  ),
+  MutashabihatPair(
+    surahA: 2,
+    ayahA: 62,
+    surahB: 2,
+    ayahB: 112,
+    sharedWords: 'ফালা খাওফুন আলাইহিম ওয়া লা হুম ইয়াহযানুন (দুই আয়াতের শেষ এক)',
+    warning: 'শেষ একই, কিন্তু শুরু আলাদা — শুরুটা মনে রাখলেই ভুল হবে না।',
+  ),
+  MutashabihatPair(
+    surahA: 55,
+    ayahA: 13,
+    surahB: 55,
+    ayahB: 16,
+    sharedWords: 'ফাবি আইয়্যি আলা-ই রাব্বিকুমা তুকাযযিবান (একই আয়াত বারবার)',
+    warning: 'সূরা আর-রহমানে এই আয়াতটা অনেকবার আসে — কোনটার পর কোনটা, গুনে গুনে পড়ুন।',
+  ),
+];
+
+/// The mutashabihat note for [surah]:[ayah], or null if this ayah
+/// is not in the starter list.
+MutashabihatPair? mutashabihatFor(int surah, int ayah) {
+  for (final pair in kMutashabihat) {
+    if (pair.matches(surah, ayah)) return pair;
+  }
+  return null;
+}
