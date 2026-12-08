@@ -1,1 +1,154 @@
-IyDgppXgp4HgprDgpobgpqggQUkgQnVkZHkg4oCUIEFQSyDgpqzgpr7gpqjgpr7gpqjgp4vgprAg4KaX4Ka+4KaH4KahICjgprjgprngppwg4Kas4Ka+4KaC4Kay4Ka+KQoK4KaP4KaHIOCml+CmvuCmh+CmoeCnhyDgpqfgpr7gpqrgp4cg4Kan4Ka+4Kaq4KeHIOCmsuCnh+CmluCmviDgpobgppvgp4c6IEZsdXR0ZXIg4KaV4KeL4KahIOCmpeCnh+CmleCnhyDgppXgp4Dgpq3gpr7gpqzgp4cg4Kar4KeN4Kaw4Ka/4Kak4KeHIEFQSwrgpqzgpr7gpqjgpr7gpqzgp4fgpqgsIEFQSy3gprAg4Kay4Ka/4KaC4KaVIOCmruCmvuCmqOCngeCmt+CmleCnhyDgpqbgpr/gprLgp4cg4Kak4Ka+4Kaw4Ka+IFBsYXkgU3RvcmUg4Kab4Ka+4Kah4Ka84Ka+4KaHIOCmleCngOCmreCmvuCmrOCnhyDgpofgpqjgprjgp43gpp/gprIK4KaV4Kaw4Kas4KeHLCDgpobgprAg4Kaq4Kaw4KeHIFBsYXkgU3RvcmUt4KaPIOCmpuCnh+Cmk+Cmr+CmvOCmvuCmsCDgprDgpr7gprjgp43gpqTgpr4g4KaV4KeA4KWkCgo+ICoq4Ka44Kak4KeN4Kav4Ka/IOCmleCmpeCmviDgpobgppfgp4fgpoc6Kiog4KaP4KaHIOCml+CmvuCmh+CmoeCnh+CmsCDgppXgp4vgpqEg4KaP4KaHIOCmleCmruCnjeCmquCmv+CmieCmn+CmvuCmsOCnhyDgppXgpq7gp43gpqrgpr7gpofgprIg4KaV4Kaw4KeHIOCmpuCnh+CmluCmvgo+IOCmueCmr+CmvOCmqOCmvyAo4KaP4KaW4Ka+4Kao4KeHIEZsdXR0ZXIg4KaH4Kao4Ka44KeN4Kaf4KayIOCmqOCnh+CmhyngpaQg4Kaq4KeN4Kaw4Kal4KauIOCmrOCmv+CmsuCnjeCmoeCnhyDgppvgp4vgpp/gppbgpr7gpp/gp4sg4Kat4KeB4KayIOCmp+CmsOCmvgo+IOCmquCmoeCmvOCmpOCnhyDgpqrgpr7gprDgp4cg4oCUIOCmrOCmv+CmsuCnjeCmoeCnh+CmsCDgprLgppfgp4cg4Kay4Ka+4KayIOCmsuCnh+CmluCmvuCmr+CmvCDgppXgpr7gprDgpqMg4Kay4KeH4KaW4Ka+IOCmpeCmvuCmleCmrOCnhywg4Ka44KeH4Kaf4Ka+IOCmpuCnh+CmluCnhwo+IOCmoOCmv+CmlSDgppXgprDgpqTgp4cg4Ka54Kas4KeH4KWkIOCmqOCmv+CmmuCnh+CmsCAi4Ka44Kau4Ka44KeN4Kav4Ka+IOCmueCmsuCnhyIg4KaF4KaC4Ka24KeHIOCmuOCmvuCmp+CmvuCmsOCmoyDgpq3gp4HgprLgppfgp4HgprLgp4sg4Kay4KeH4KaW4Ka+IOCmhuCmm+Cnh+ClpAoKLS0tCgojIyDgpqfgpr7gpqog4KemIOKAlCDgppXgp4Ag4KaV4KeAIOCmsuCmvuCml+CmrOCnhwoKfCDgppzgpr/gpqjgpr/gprggfCDgpp/gpr7gppXgpr4gfCDgppXgp4vgpqXgpr7gpq/gprwg4Kaq4Ka+4Kas4KeH4KaoIHwKfC0tLXwtLS18LS0tfAp8IEdpdEh1YiDgpoXgp43gpq/gpr7gppXgpr7gpongpqjgp43gpp8gfCDgpqvgp43gprDgpr8gfCBnaXRodWIuY29tIOKAlCDgpofgpq7gp4fgpofgprIg4Kam4Ka/4Kav4Ka84KeHIOCmuOCmvuCmh+CmqCDgpobgpqogfAp8IENvZGVtYWdpYyDgpoXgp43gpq/gpr7gppXgpr7gpongpqjgp43gpp8gfCDgpqvgp43gprDgpr8gfCBjb2RlbWFnaWMuaW8g4oCUIEdpdEh1YiDgpqbgpr/gpq/gprzgp4cg4Ka44Ka+4KaH4KaoIOCmh+CmqCB8CnwgR29vZ2xlIERyaXZlIHwg4Kar4KeN4Kaw4Ka/IHwg4Kar4KeL4Kao4KeH4KaHIOCmhuCmm+CnhyAoR29vZ2xlIOCmheCnjeCmr+CmvuCmleCmvuCmieCmqOCnjeCmnykgfAp8IOCmj+CmhyBgZmx1dHRlci1hcHBgIOCmq+Cni+CmsuCnjeCmoeCmvuCmsOCnh+CmsCDgprjgpqwg4Kar4Ka+4KaH4KayIHwg4oCUIHwg4KaV4KeL4KahIOCmsuCnh+CmluCmviDgprbgp4fgprcgfAoK4KaV4Ka+4Kaw4KeN4KahL+Cmn+CmvuCmleCmviDgppXgp4vgpqXgpr7gppMg4Kay4Ka+4KaX4Kas4KeHIOCmqOCmvuClpAoKLS0tCgojIyDgpqfgpr7gpqog4KenIOKAlCDgppXgp4vgpqEgR2l0SHViLeCmjyDgpqTgp4vgprLgpr4KCuCnpy4g4Kar4KeL4Kao4KeH4KawIENocm9tZSDgpqbgpr/gpq/gprzgp4cgKipnaXRodWIuY29tKiot4KaPIOCmr+CmvuCmqCwg4Ka44Ka+4KaH4KaoIOCmh+CmqCDgppXgprDgp4HgpqjgpaQK4KeoLiAqKisqKiDihpIgKipOZXcgcmVwb3NpdG9yeSoqIOCmmuCmvuCmquCngeCmqOClpArgp6kuIOCmqOCmvuCmriDgpqbgpr/gpqg6IGBxdXJhbi1haS1idWRkeWDgpaQgKipQdWJsaWMqKiDgpqzgp4fgppvgp4cg4Kao4Ka/4KaoICjgpqrgpr7gpqzgprLgpr/gppUg4Kao4Ka+IOCmleCmsOCmsuCnhwogICDgpqvgp43gprDgpr8g4Kas4Ka/4Kay4KeN4Kah4KeH4KawIOCmuOCngeCmrOCmv+Cmp+CmviDgpqrgpr7gpqzgp4fgpqgg4Kao4Ka+IOKAlCDgpqjgpr/gpprgp4cg4Kam4KeH4KaW4KeB4KaoKeClpCAqKkNyZWF0ZSByZXBvc2l0b3J5Kiog4Kaa4Ka+4Kaq4KeB4Kao4KWkCuCnqi4gKip1cGxvYWRpbmcgYW4gZXhpc3RpbmcgZmlsZSoqIOCmsuCmv+CmguCmleCnhyDgpprgpr7gpqrgp4HgpqjgpaQK4KerLiBgZmx1dHRlci1hcHBgIOCmq+Cni+CmsuCnjeCmoeCmvuCmsOCnh+CmsCDgpq3gp4fgpqTgprDgp4fgprAg4Ka44KasIOCmq+CmvuCmh+CmsiDgppMg4Kar4KeL4Kay4KeN4Kah4Ka+4KawIOCmhuCmquCmsuCni+CmoSDgppXgprDgp4HgpqjgpaQKICAg4Kar4KeL4Kao4KeHIENocm9tZS3gpo/gprAg4Kau4KeH4Kao4KeBIOCmpeCnh+CmleCnhyAqKkRlc2t0b3Agc2l0ZSoqIOCmmuCmvuCmsuCngSDgppXgprDgprLgp4cg4Kar4KeL4Kay4KeN4Kah4Ka+4KawCiAgIOCmn+Cnh+CmqOCnhyDgpobgpqjgpr4g4Ka44Ka54KacIOCmueCmr+CmvOClpCDgpo/gppXgpqzgpr7gprDgp4cg4KaF4Kao4KeH4KaVIOCmq+CmvuCmh+CmsiDgpqbgp4fgppPgpq/gprzgpr4g4Kav4Ka+4Kav4Ka84KWkCuCnrC4g4Kao4Ka/4Kaa4KeHICoqQ29tbWl0IGNoYW5nZXMqKiDgpprgpr7gpqrgp4HgpqjgpaQKCj4g4KaV4Kau4KeN4Kaq4Ka/4KaJ4Kaf4Ka+4KawL+CmsuCnjeCmr+CmvuCmquCmn+CmqiDgpqXgpr7gppXgprLgp4cgYGdpdCBwdXNoYCDgppXgprDgpr4g4KaF4Kao4KeH4KaVIOCmuOCmueCmnOClpCDgpqvgp4vgpqjgp4cg4KaP4KaV4Kaf4KeBCj4g4Ka44Kau4Kav4Ka8IOCmsuCmvuCml+CmrOCnhywg4Kak4Kas4KeHIOCmj+CmleCmrOCmvuCmsOCmhyDgppXgprDgpqTgp4cg4Ka54Kas4KeH4KWkCgotLS0KCiMjIOCmp+CmvuCmqiDgp6gg4oCUIENvZGVtYWdpYyDgpqbgpr/gpq/gprzgp4cgQVBLIOCmrOCmvuCmqOCmvuCmqOCniyAo4Kar4KeN4Kaw4Ka/KQoK4KenLiAqKmNvZGVtYWdpYy5pbyoqLeCmjyDgpq/gpr7gpqgg4oaSICoqU2lnbiB1cCB3aXRoIEdpdEh1YioqIOCmpuCmv+Cmr+CmvOCnhyDgprjgpr7gpofgpqgg4KaH4KaoIOCmleCmsOCngeCmqOClpArgp6guICoqQWRkIGFwcGxpY2F0aW9uKiog4oaSIOCmhuCmquCmqOCmvuCmsCBgcXVyYW4tYWktYnVkZHlgIOCmsOCmv+CmquCni+CmnOCmv+Cmn+CmsOCmvyDgpqzgp4fgppvgp4cg4Kao4Ka/4Kao4KWkCuCnqS4gQ29kZW1hZ2ljIOCmqOCmv+CmnOCnh+CmhyBgY29kZW1hZ2ljLnlhbWxgIOCmq+CmvuCmh+CmsuCmn+CmvyDgpqbgp4fgppbgp4cgKipBbmRyb2lkIEFQSyoqCiAgIOCmk+Cmr+CmvOCmvuCmsOCnjeCmleCmq+CnjeCmsuCni+Cmn+CmvyDgpprgpr/gpqjgp4cg4Kao4KeH4Kas4KeH4KWkIOCmleCmv+Cmm+CngSDgpqzgpqbgprLgpr7gpqTgp4cg4Ka54Kas4KeHIOCmqOCmvuClpArgp6ouICoqU3RhcnQgbmV3IGJ1aWxkKiog4Kaa4Ka+4Kaq4KeB4Kao4KWkIOCmrOCmv+CmsuCnjeCmoSDgprngpqTgp4cg4Ker4oCT4Ken4KerIOCmruCmv+CmqOCmv+CmnyDgprLgpr7gppfgpqTgp4cg4Kaq4Ka+4Kaw4KeH4KWkCuCnqy4g4Kas4Ka/4Kay4KeN4KahIOCmtuCnh+CmtyDgprngprLgp4cgKipBcnRpZmFjdHMqKiDgpqXgp4fgppXgp4cgYGFwcC1yZWxlYXNlLmFwa2Ag4Kah4Ka+4KaJ4Kao4Kay4KeL4KahIOCmleCmsOCngeCmqOClpAoKKirgpqvgp43gprDgpr8g4Ka44KeA4Kau4Ka+IChDb2RlbWFnaWMt4KaP4KawIOCmqOCmv+CmnOCnh+CmsCDgpqbgpr7gpq4t4Kak4Ka+4Kay4Ka/4KaV4Ka+IOCmpeCnh+CmleCnhywg4Kah4Ka/4Ka44KeH4Kau4KeN4Kas4KawIOCnqOCnpuCnqOCnrCk6KioK4Ker4Kem4KemIG1hY09TIE0yIOCmruCmv+CmqOCmv+CmnyDgpqrgp43gprDgpqTgpr8g4Kau4Ka+4Ka44KeHLCDgpqzgp43gpq/gppXgp43gpqTgpr/gppfgpqQg4KaF4KeN4Kav4Ka+4KaV4Ka+4KaJ4Kao4KeN4Kaf4KeHLCDgpqrgp43gprDgpqTgpr8g4Kau4Ka+4Ka44KeH4KawCuCnpyDgpqTgpr7gprDgpr/gppbgp4cg4KaG4Kas4Ka+4KawIOCnq+CnpuCnpiDgpq7gpr/gpqjgpr/gpp8g4Kaq4Ka+4Kas4KeH4Kao4KWkIOCmj+CmhyDgppPgpq/gprzgpr7gprDgp43gppXgpqvgp43gprLgp4sgYG1hY19taW5pX20yYCDgpq7gp4fgprbgpr/gpqgK4Kas4KeN4Kav4Kas4Ka54Ka+4KawIOCmleCmsOCnhyDgpqzgprLgp4fgpocg4Kar4KeN4Kaw4Ka/IOCmruCmv+CmqOCmv+Cmn+CnhyDgpprgprLgpqzgp4fgpaQgKirgpq7gp4fgprbgpr/gpqjgp4fgprAg4Kan4Kaw4KaoIExpbnV4LeCmjyDgpqzgpqbgprLgpr7gpqzgp4fgpqgK4Kao4Ka+Kiog4oCUIExpbnV4L1dpbmRvd3Mg4Kas4Ka/4Kay4KeN4KahIOCmq+CnjeCmsOCmvyDgpqjgpq/gprwgKOCmquCnjeCmsOCmpOCmvyDgpq7gpr/gpqjgpr/gpp8gJDAuMDQ1KeClpAoKIyMjIOCmrOCmv+CmleCmsuCnjeCmqjogR2l0SHViIEFjdGlvbnMg4Kam4Ka/4Kav4Ka84KeHIEFQSyDgpqzgpr7gpqjgpr7gpqjgp4sgKOCmj+Cmn+CmvuCmkyDgpqvgp43gprDgpr8pCgotIOCmsOCmv+CmquCni+CmnOCmv+Cmn+CmsOCmvyAqKlB1YmxpYyoqIOCmueCmsuCnhyBHaXRIdWIgQWN0aW9ucy3gpo8g4Ka44KeN4Kaf4KeN4Kav4Ka+4Kao4KeN4Kah4Ka+4Kaw4KeN4KahIExpbnV4CiAg4Kaw4Ka+4Kao4Ka+4KawICoq4Kar4KeN4Kaw4Ka/IOCmkyDgpobgpqjgprLgpr/gpq7gpr/gpp/gp4fgpqEqKiAoR2l0SHViLeCmj+CmsCDgpqjgpr/gppzgp4fgprAg4Kas4Ka/4Kay4Ka/4KaCIOCmoeCmleCngeCmruCnh+CmqOCnjeCmnyDgpqXgp4fgppXgp4csCiAg4Kao4Kat4KeH4Kau4KeN4Kas4KawIOCnqOCnpuCnqOCnrCngpaQKLSDgpqrgp43gprDgpr7gpofgpq3gp4fgpp8g4Kaw4Ka/4Kaq4KeLIOCmueCmsuCnhyDgpq7gpr7gprjgp4cgJDEyICjiiYjgp6gs4Kem4Kem4KemIOCmruCmv+CmqOCmv+Cmnykg4Kar4KeN4Kaw4Ka/IOCmquCmvuCmrOCnh+CmqOClpAotIOCmrOCnjeCmr+CmrOCmueCmvuCmsDogR2l0SHViLeCmjyDgprDgpr/gpqrgp4vgprAgKipBY3Rpb25zKiog4Kaf4KeN4Kav4Ka+4KasIOKGkiAqKkJ1aWxkIEFuZHJvaWQgQVBLKioKICDihpIgKipSdW4gd29ya2Zsb3cqKiDihpIg4Ka24KeH4Ka3IOCmueCmsuCnhyBgYXBwLXJlbGVhc2UtYXBrYCDgpqHgpr7gpongpqjgprLgp4vgpqEg4KaV4Kaw4KeB4Kao4KWkCi0g4KaP4KaHIOCmquCmpuCnjeCmp+CmpOCmv+CmsCDgppXgpqjgpqvgpr/gppcg4Kar4Ka+4KaH4Kay4Kaf4Ka/IOCmsOCmv+CmquCni+CmpOCnh+CmhyDgpobgppvgp4c6CiAgYC5naXRodWIvd29ya2Zsb3dzL2J1aWxkLWFway55bWxg4KWkCgotLS0KCiMjIOCmp+CmvuCmqiDgp6kg4oCUIEFQSy3gprAg4Kay4Ka/4KaC4KaVIOCmrOCmvuCmqOCmvuCmqOCniyAoR29vZ2xlIERyaXZlKQoK4KenLiDgpqvgp4vgpqjgp4cgR29vZ2xlIERyaXZlIOCmheCnjeCmr+CmvuCmqiDgppbgp4HgprLgp4Hgpqgg4oaSICoqKyoqIOKGkiAqKlVwbG9hZCoqIOKGkiDgpqHgpr7gpongpqjgprLgp4vgpqEKICAg4KaV4Kaw4Ka+IGBhcHAtcmVsZWFzZS5hcGtgIOCmq+CmvuCmh+CmsuCmn+CmvyDgpobgpqrgprLgp4vgpqEg4KaV4Kaw4KeB4Kao4KWkCuCnqC4g4Kar4Ka+4KaH4Kay4Kaf4Ka/4KawIOCmquCmvuCmtuCnhyAqKuKLrioqIOKGkiAqKk1hbmFnZSBhY2Nlc3MqKiDihpIgKipHZW5lcmFsIGFjY2VzcyoqCiAgIOKGkiAqKkFueW9uZSB3aXRoIHRoZSBsaW5rKiog4KaV4Kaw4KeB4Kao4KWkCuCnqS4gKipDb3B5IGxpbmsqKiDgpprgpr7gpqrgp4Hgpqgg4oCUIOCmj+CmhyDgprLgpr/gpoLgppXgpp/gpr7gpocg4Kau4Ka+4Kao4KeB4Ka34KaV4KeHIOCmpuCnh+CmrOCnh+CmqOClpArgp6ouIOCmrOCnjeCmsuCml+CnhyDgpo/gppXgpp/gpr4g4Kaq4KeL4Ka44KeN4KafIOCmsuCmv+CmluCngeCmqCAo4Kav4KeH4Kau4KaoICLgppXgp4HgprDgpobgpqggQUkgQnVkZHkg4KaF4KeN4Kav4Ka+4KaqIOCmoeCmvuCmieCmqOCmsuCni+CmoQogICDgppXgprDgp4HgpqgiKSDgpobgprAg4Ka44KeH4KaW4Ka+4Kao4KeHIOCmj+CmhyDgprLgpr/gpoLgppUg4Kam4Ka/4Kav4Ka84KeHIOCmoeCmvuCmieCmqOCmsuCni+CmoSDgpqzgp4vgpqTgpr7gpq4g4Kas4Ka44Ka+4Kao4KWkCgoqKuCmhuCmquCmoeCnh+CmnyDgpqbgp4fgppPgpq/gprzgpr46Kiog4Kao4Kak4KeB4KaoIEFQSyDgpo/gprLgp4cgRHJpdmUt4KaPIOCmj+CmleCmhyDgpqvgpr7gpofgprLgp4fgprAg4KaJ4Kaq4KawCioqTWFuYWdlIHZlcnNpb25zKiog4oaSICoqVXBsb2FkIG5ldyB2ZXJzaW9uKiog4KaV4Kaw4Kay4KeHIOCmsuCmv+CmguCmlSDgpo/gppXgpocK4Kal4Ka+4KaV4Kas4KeHIOKAlCDgpqrgp4HgprDgpqjgp4sg4Kay4Ka/4KaC4KaV4KeH4KaHIOCmqOCmpOCngeCmqCDgpoXgp43gpq/gpr7gpqog4Kaq4Ka+4KaT4Kav4Ka84Ka+IOCmr+CmvuCmrOCnh+ClpAoKLS0tCgojIyDgpqfgpr7gpqog4KeqIOKAlCDgpq7gpr7gpqjgp4Hgprcg4KaV4KeA4Kat4Ka+4Kas4KeHIOCmh+CmqOCmuOCnjeCmn+CmsiDgppXgprDgpqzgp4cgKEFuZHJvaWQsIFBsYXkgU3RvcmUg4Kab4Ka+4Kah4Ka84Ka+KQoK4KenLiDgpobgpqrgpqjgpr7gprAg4Kam4KeH4KaT4Kav4Ka84Ka+IOCmsuCmv+CmguCmleCnhyDgpprgpr7gpqog4Kam4Ka/4Kay4KeHIEFQSyDgpqvgpr7gpofgprLgpp/gpr8g4Kah4Ka+4KaJ4Kao4Kay4KeL4KahIOCmueCmrOCnh+ClpArgp6guIOCmoeCmvuCmieCmqOCmsuCni+CmoSDgprbgp4fgprfgp4cg4Kar4Ka+4KaH4Kay4Kaf4Ka/IOCmluCngeCmsuCmsuCnhyDgpqvgp4vgpqgg4Kas4Kay4Kas4KeHICLgpoXgppzgpr7gpqjgpr4g4KaF4KeN4Kav4Ka+4KaqIOCmh+CmqOCmuOCnjeCmn+CmsiIg4oCUCiAgICoqU2V0dGluZ3MqKi3gpo8g4KaX4Ka/4Kav4Ka84KeHIENocm9tZSAo4Kas4Ka+IERyaXZlKSDgpoXgp43gpq/gpr7gpqrgp4fgprAg4Kac4Kao4KeN4KavCiAgICoqQWxsb3cgZnJvbSB0aGlzIHNvdXJjZSAvIEluc3RhbGwgdW5rbm93biBhcHBzKiog4Kaa4Ka+4Kay4KeBIOCmleCmsOCmpOCnhyDgprngpqzgp4fgpaQKICAg4KaP4Kaf4Ka+IOCmj+CmleCmrOCmvuCmsOCmhyDgppXgprDgpqTgp4cg4Ka54Kav4Ka84KWkCuCnqS4gKipJbnN0YWxsKiog4Kaa4Ka+4Kaq4KeB4KaoIOKGkiAqKk9wZW4qKiDgpprgpr7gpqrgp4HgpqjgpaQg4KaF4KeN4Kav4Ka+4KaqIOCmluCngeCmsuCnhyDgpq/gpr7gpqzgp4fgpaQKCj4g4KaP4KaHIOCmuOCmpOCmsOCnjeCmleCmrOCmvuCmsOCnjeCmpOCmvuCmn+CmviBBbmRyb2lkLeCmj+CmsCDgpqjgpr/gppzgp4fgprAg4Kao4Ka/4Kaw4Ka+4Kaq4Kak4KeN4Kak4Ka+IOCmrOCnjeCmr+CmrOCmuOCnjeCmpeCmviDigJQgUGxheSBTdG9yZS3gpo/gprAKPiDgpqzgpr7gpofgprDgp4fgprAg4Kav4KeH4KaV4KeL4Kao4KeLIEFQSy3gpqTgp4fgpocg4KaP4Kaf4Ka+IOCmhuCmuOCnh+ClpCDgpq3gpq/gprwg4Kaq4Ka+4KaT4Kav4Ka84Ka+4KawIOCmleCmv+Cmm+CngSDgpqjgp4fgpocsIOCmpOCmrOCnhyDgpqzgp43gpq/gpqzgprngpr7gprDgppXgpr7gprDgp4DgppXgp4cKPiDgpobgppfgp4fgpocg4Kas4Kay4KeHIOCmsOCmvuCmluCmviDgpq3gpr7gprLgp4vgpaQKCi0tLQoKIyMg4KaG4Kav4Ka+4Kao4KeH4KawIOCmhuCmk+Cmr+CmvOCmvuCmnCAo4KaP4KaV4Kas4Ka+4KawIOCmleCmsOCmpOCnhyDgprngpqzgp4cpCgrgpqjgp4vgpp/gpr/gpqvgpr/gppXgp4fgprbgpqjgp4cg4KaG4Kav4Ka+4Kao4KeH4KawIOCmhuCmk+Cmr+CmvOCmvuCmnCDgprbgp4HgpqjgpqTgp4cg4Kaa4Ka+4KaH4Kay4KeHLCBBUEsg4Kas4Ka+4Kao4Ka+4Kao4KeL4KawIOCmhuCml+CnhyDgpo/gpocg4Kar4Ka+4KaH4Kay4Kaf4Ka/CmBhbmRyb2lkL2FwcC9zcmMvbWFpbi9yZXMvcmF3L2Ag4Kar4KeL4Kay4KeN4Kah4Ka+4Kaw4KeHIGBhZGhhbi5tcDNgIOCmqOCmvuCmruCnhyDgprDgpr7gppbgp4Hgpqg6CgoqKmh0dHBzOi8vd3d3LmlzbGFtY2FuLmNvbS9hdWRpby9hZGhhbi9hemFuMS5tcDMqKgoKKOCmr+CmvuCmmuCmvuCmhyDgppXgprDgpr46IOCmhuCmuOCmsiBNUDMsIOCnp+CnqeCnqSDgprjgp4fgppXgp4fgpqjgp43gpqHgpaQg4Kas4KeN4Kav4Ka+4KaV4KaG4KaqOiBgYXphbjIubXAzYCwg4Ken4Keu4KesIOCmuOCnh+CmleCnh+CmqOCnjeCmoeClpCkK4Kar4Ka+4KaH4Kay4Kaf4Ka/IOCmqOCmviDgpqXgpr7gppXgprLgp4fgppMg4KaF4KeN4Kav4Ka+4KaqIOCmmuCmsuCmrOCnhyDigJQg4Ka24KeB4Kan4KeBIOCmqOCni+Cmn+Cmv+Cmq+Cmv+CmleCnh+CmtuCmqOCnhyDgpqvgp4vgpqjgp4fgprAg4Ka44Ka+4Kan4Ka+4Kaw4KajCuCmhuCmk+Cmr+CmvOCmvuCmnCDgpqzgpr7gppzgpqzgp4fgpaQg4KaF4KeN4Kav4Ka+4Kaq4KeH4KawIOCmreCnh+CmpOCmsOCnh+CmsCAi4KaG4Kav4Ka+4KaoIOCmtuCngeCmqOCngeCmqCIg4Kas4KeL4Kak4Ka+4KauIOCmh+CmqOCnjeCmn+CmvuCmsOCmqOCnh+CmnyDgpqXgp4fgppXgp4cK4Ka44Kaw4Ka+4Ka44Kaw4Ka/IOCmrOCmvuCmnOCmvuCmr+CmvCwg4KaP4KawIOCmnOCmqOCnjeCmryDgpqvgpr7gpofgprLgpp/gpr8g4Kay4Ka+4KaX4KeHIOCmqOCmvuClpAoKLS0tCgojIyDgpqrgprDgp4cgUGxheSBTdG9yZS3gpo8g4Kam4KeH4KaT4Kav4Ka84Ka+4KawIOCmsOCmvuCmuOCnjeCmpOCmvgoK4KenLiAqKkdvb2dsZSBQbGF5IERldmVsb3BlciDgpoXgp43gpq/gpr7gppXgpr7gpongpqjgp43gpp86Kiog4KaP4KaV4Kas4Ka+4KawICoqJDI1KiogKOCmquCnjeCmsOCmvuCmr+CmvCDgp6ks4Kem4Kem4KemIOCmn+CmvuCmleCmviwKICAg4Kah4Kay4Ka+4Kaw4KeH4KawIOCmpuCmvuCmriDgpoXgpqjgp4Hgpq/gpr7gpq/gprzgp4Ag4Kas4Kam4Kay4Ka+4Kav4Ka8KeClpCDgpqrgprDgpr/gpprgpq/gprwg4Kav4Ka+4Kaa4Ka+4KaHIOCmsuCmvuCml+CmrOCnh+ClpArgp6guICoq4Ka44KaHIChzaWduaW5nKToqKiDgpo/gppbgpqjgppXgpr7gprAgQVBLIGBkZWJ1Z2Ag4Ka44KaHIOCmpuCmv+Cmr+CmvOCnhyDgpqzgpr7gpqjgpr7gpqjgp4sg4oCUIOCmuOCmsOCmvuCmuOCmsOCmvwogICDgpqHgpr7gpongpqjgprLgp4vgpqHgp4cg4Kaa4Kay4KeHLCDgppXgpr/gpqjgp43gpqTgp4EgUGxheSBTdG9yZS3gpo8g4Kaa4Kay4Kas4KeHIOCmqOCmvuClpCBQbGF5IFN0b3JlLeCmj+CmsCDgppzgpqjgp43gpq8KICAg4KaG4Ka44KayIGB1cGxvYWQga2V5YCDgpqzgpr7gpqjgpr7gpqTgp4cg4Ka54Kas4KeHIChga2V5dG9vbGAg4Kam4Ka/4Kav4Ka84KeHKSDgpobgprAg4Ka44KeH4Kaf4Ka+IOCmqOCmv+CmsOCmvuCmquCmpuCnhwogICDgprDgpr7gppbgpqTgp4cg4Ka54Kas4KeH4KWkIOCmueCmvuCmsOCmv+Cmr+CmvOCnhyDgppfgp4fgprLgp4cg4KaF4KeN4Kav4Ka+4KaqIOCmhuCmquCmoeCnh+CmnyDgppXgprDgpr4g4Kav4Ka+4Kas4KeHIOCmqOCmvuClpArgp6kuICoqQ2xvc2VkIHRlc3Rpbmc6Kiog4Kao4Kak4KeB4KaoIOCmrOCnjeCmr+CmleCnjeCmpOCmv+Cml+CmpCDgpoXgp43gpq/gpr7gppXgpr7gpongpqjgp43gpp/gp4cg4Kaq4KeN4Kaw4Kal4Kau4KeHICoq4Ken4KeoIOCmnOCmqAogICDgpp/gp4fgprjgp43gpp/gpr7gprAg4Ken4KeqIOCmpuCmv+CmqCDgpo/gppXgpp/gpr7gpqjgpr4qKiDgpqrgprDgp4DgppXgp43gprfgpr4g4KaV4Kaw4Kak4KeHIOCmueCmrOCnhywg4Kak4Ka+4Kaw4Kaq4KawIFByb2R1Y3Rpb24g4KaW4KeB4Kay4Kas4KeH4KWkCuCnqi4gKipQcml2YWN5IHBvbGljeToqKiDgpoXgp43gpq/gpr7gpqrgp4fgprAg4Kak4Kal4KeN4KavIOCmuOCmguCml+CnjeCmsOCmueCnh+CmsCDgpqjgp4DgpqTgpr/gpq7gpr7gprLgpr7gprAg4KaP4KaV4Kaf4Ka+IOCmquCmvuCmrOCmsuCmv+CmlQogICDgprLgpr/gpoLgppUg4Kay4Ka+4KaX4Kas4KeHICjgpo/gpocg4KaF4KeN4Kav4Ka+4KaqIOCmleCni+CmqOCniyDgpoXgp43gpq/gpr7gppXgpr7gpongpqjgp43gpp8g4Kas4Ka+IOCmrOCnjeCmr+CmleCnjeCmpOCmv+Cml+CmpCDgpqTgpqXgp43gpq8g4Kao4KeH4Kav4Ka8IOCmqOCmviDigJQKICAg4Ka44KeH4Kaf4Ka+4KaHIOCmsuCmv+CmluCmpOCnhyDgprngpqzgp4cp4KWkCuCnqy4gKirgprjgp43gppXgp43gprDgpr/gpqjgprbgpp8g4KaTIOCmhuCmh+CmleCmqDoqKiBQbGF5IFN0b3JlLeCmj+CmsCDgpqTgpr7gprLgpr/gppXgpr7gprAg4Kac4Kao4KeN4KavIOCnqOKAk+CnqeCmn+CmviDgprjgp43gppXgp43gprDgpr/gpqjgprbgpp8KICAg4KaG4KawIOCnq+Cnp+CnqMOX4Ker4Ken4KeoIOCmhuCmh+CmleCmqCDgprLgpr7gppfgpqzgp4fgpaQKCiMjIGlQaG9uZSDgpqzgp43gpq/gpqzgprngpr7gprDgppXgpr7gprDgp4Dgpqbgp4fgprAg4Kac4Kao4KeN4KavCgoqKkFQSyBpUGhvbmUt4KaPIOCmmuCmsuCnhyDgpqjgpr7gpaQqKiBpUGhvbmUt4KaP4KawIOCmnOCmqOCnjeCmryBBcHAgU3RvcmUg4Kay4Ka+4KaX4Kas4KeHIOKAlCBBcHBsZQpEZXZlbG9wZXIgUHJvZ3JhbSAoJDk5L+CmrOCmm+CmsCkg4KaG4KawIE1hYyDgpqbgpr/gpq/gprzgp4cg4Kas4Ka/4Kay4KeN4KahIOCmleCmsOCmpOCnhyDgprngpq/gprzgpaQgaVBob25lCuCmrOCnjeCmr+CmrOCmueCmvuCmsOCmleCmvuCmsOCngOCmsOCmviDgpobgpqrgpr7gpqTgpqQg4KaT4Kav4Ka84KeH4KasIOCmheCnjeCmr+CmvuCmquCmn+CmvyAoQWRkIHRvIEhvbWUgU2NyZWVuKSDgpqzgp43gpq/gpqzgprngpr7gprAK4KaV4Kaw4Kak4KeHIOCmquCmvuCmsOCmrOCnh+CmqOClpAoKLS0tCgojIyDgprjgpq7gprjgp43gpq/gpr4g4Ka54Kay4KeHCgp8IOCmuOCmruCmuOCnjeCmr+CmviB8IOCmleCngCDgppXgprDgpqzgp4fgpqggfAp8LS0tfC0tLXwKfCDgpqzgpr/gprLgp43gpqEg4Kar4KeH4KayIOCmleCmsOCnh+Cmm+Cnhywg4Kay4Ka+4KayIOCmsuCnh+CmluCmviB8IOCmsuCml+Cnh+CmsCDgprbgp4fgprfgp4fgprAg4Kay4Ka+4KayIOCmsuCmvuCmh+CmqOCml+CngeCmsuCniyDgpqrgpqHgprzgp4Hgpqgg4oCUIOCmleCni+CmqCDgpqvgpr7gpofgprLgp4csIOCmleCni+CmqCDgprLgpr7gpofgpqjgp4cg4Kat4KeB4KayLCDgprjgp4fgppbgpr7gpqjgp4cg4Kay4KeH4KaW4Ka+IOCmpeCmvuCmleCnh+ClpCDgpqzgp4fgprbgpr/gprDgpq3gpr7gppcg4Ka44Kau4Kav4Ka8IOCmquCnjeCmr+CmvuCmleCnh+CmnOCnh+CmsCDgprjgpoLgprjgp43gppXgprDgpqMg4Kas4Ka+IEZsdXR0ZXIt4KaP4KawIOCmqOCmpOCngeCmqCDgpqjgpr/gpq/gprzgpq7gp4fgprAg4KaV4Ka+4Kaw4Kaj4KeHIOCmueCmr+CmvOClpCB8CnwgYGZsdXR0ZXIgYW5hbHl6ZWAt4KaPIOCmreCngeCmsiB8IOCmsuCml+CnhyDgpqbgp4fgppPgpq/gprzgpr4g4Kar4Ka+4KaH4KayIOCmkyDgprLgpr7gpofgpqgg4Kao4Kau4KeN4Kas4KawIOCmheCmqOCngeCmr+CmvuCmr+CmvOCngCDgppXgp4vgpqEg4Kag4Ka/4KaVIOCmleCmsOCngeCmqCwg4KaG4Kas4Ka+4KawIOCmrOCmv+CmsuCnjeCmoSDgpqbgpr/gpqjgpaQgfAp8IEFQSyDgpqHgpr7gpongpqjgprLgp4vgpqEg4Ka54Kaa4KeN4Kab4KeHIOCmqOCmviB8IERyaXZlIOCmsuCmv+CmguCmleCnh+CmsCAiQW55b25lIHdpdGggdGhlIGxpbmsiIOCmmuCmvuCmsuCngSDgpobgppvgp4cg4KaV4Ka/IOCmqOCmviDgpqbgp4fgppbgp4HgpqjgpaQgfAp8IOCmh+CmqOCmuOCnjeCmn+CmsiDgprngpprgp43gppvgp4cg4Kao4Ka+IHwgIkluc3RhbGwgdW5rbm93biBhcHBzIiDgpoXgpqjgp4Hgpq7gpqTgpr8g4Kaa4Ka+4Kay4KeBIOCmhuCmm+CnhyDgppXgpr8g4Kao4Ka+IOCmpuCnh+CmluCngeCmqDsg4Kaq4KeB4Kaw4Kao4KeLIOCmreCmvuCmsOCnjeCmuOCmqCDgpqXgpr7gppXgprLgp4cg4KaG4KaX4KeHIOCmhuCmqOCmh+CmqOCmuOCnjeCmn+CmsiDgppXgprDgp4HgpqjgpaQgfAp8IOCmhuCmr+CmvuCmqOCnh+CmsCDgpqjgp4vgpp/gpr/gpqvgpr/gppXgp4fgprbgpqgg4KaG4Ka44Kab4KeHIOCmqOCmviB8IOCmq+Cni+CmqOCnh+CmsCBTZXR0aW5ncyDihpIgQXBwcyDihpIg4KaV4KeB4Kaw4KaG4KaoIEFJIEJ1ZGR5IOKGkiBOb3RpZmljYXRpb25zIOCmmuCmvuCmsuCngSDgpobgppvgp4cg4KaV4Ka/IOCmqOCmviwg4KaG4KawICJBbGFybXMgJiByZW1pbmRlcnMiIOCmheCmqOCngeCmruCmpOCmvyDgpqbgp4fgppPgpq/gprzgpr4g4KaG4Kab4KeHIOCmleCmvyDgpqjgpr4g4Kam4KeH4KaW4KeB4Kao4KWkIHwKfCDgpoXgpqHgpr/gppMg4Kas4Ka+4Kac4Kab4KeHIOCmqOCmviB8IOCmh+CmqOCnjeCmn+CmvuCmsOCmqOCnh+CmnyDgprjgpoLgpq/gp4vgppcg4Kam4KeH4KaW4KeB4KaoIOKAlCDgpqTgpr/gprLgpr7gppPgpq/gprzgpr7gpqQg4KaTIOCmhuCmr+CmvuCmqCDgpofgpqjgp43gpp/gpr7gprDgpqjgp4fgpp8g4Kal4KeH4KaV4KeHIOCmhuCmuOCnh+ClpCB8CgrgppXgp4vgpqjgp4sg4Kat4KeB4KayIOCmrOCngeCmneCmpOCnhyDgpqjgpr4g4Kaq4Ka+4Kaw4Kay4KeHIOCmrOCmv+CmsuCnjeCmoSDgprLgppfgp4fgprAg4Ka44KeN4KaV4KeN4Kaw4Ka/4Kao4Ka24KafIOCmhuCmruCmvuCmleCnhyDgpqbgp4fgppbgpr7gpqgg4oCUIOCmhuCmruCmvwrgpqbgp4fgppbgp4cg4Kas4Kay4KeHIOCmpuCnh+CmrOCniyDgppXgp4Ag4Kag4Ka/4KaVIOCmleCmsOCmpOCnhyDgprngpqzgp4csIOCmh+CmqOCmtuCmvuCmhuCmsuCnjeCmsuCmvuCmueClpAo=
+# কুরআন AI Buddy — APK বানানোর গাইড (সহজ বাংলা)
+
+এই গাইডে ধাপে ধাপে লেখা আছে: Flutter কোড থেকে কীভাবে ফ্রিতে APK
+বানাবেন, APK-র লিংক মানুষকে দিলে তারা Play Store ছাড়াই কীভাবে ইনস্টল
+করবে, আর পরে Play Store-এ দেওয়ার রাস্তা কী।
+
+> **সত্যি কথা আগেই:** এই গাইডের কোড এই কম্পিউটারে কম্পাইল করে দেখা
+> হয়নি (এখানে Flutter ইনস্টল নেই)। প্রথম বিল্ডে ছোটখাটো ভুল ধরা
+> পড়তে পারে — বিল্ডের লগে লাল লেখায় কারণ লেখা থাকবে, সেটা দেখে
+> ঠিক করতে হবে। নিচের "সমস্যা হলে" অংশে সাধারণ ভুলগুলো লেখা আছে।
+
+---
+
+## ধাপ ০ — কী কী লাগবে
+
+| জিনিস | টাকা | কোথায় পাবেন |
+|---|---|---|
+| GitHub অ্যাকাউন্ট | ফ্রি | github.com — ইমেইল দিয়ে সাইন আপ |
+| Codemagic অ্যাকাউন্ট | ফ্রি | codemagic.io — GitHub দিয়ে সাইন ইন |
+| Google Drive | ফ্রি | ফোনেই আছে (Google অ্যাকাউন্ট) |
+| এই `flutter-app` ফোল্ডারের সব ফাইল | — | কোড লেখা শেষ |
+
+কার্ড/টাকা কোথাও লাগবে না।
+
+---
+
+## ধাপ ১ — কোড GitHub-এ তোলা
+
+১. ফোনের Chrome দিয়ে **github.com**-এ যান, সাইন ইন করুন।
+২. **+** → **New repository** চাপুন।
+৩. নাম দিন: `quran-ai-buddy`। **Public** বেছে নিন (পাবলিক না করলে
+   ফ্রি বিল্ডের সুবিধা পাবেন না — নিচে দেখুন)। **Create repository** চাপুন।
+৪. **uploading an existing file** লিংকে চাপুন।
+৫. `flutter-app` ফোল্ডারের ভেতরের সব ফাইল ও ফোল্ডার আপলোড করুন।
+   ফোনে Chrome-এর মেনু থেকে **Desktop site** চালু করলে ফোল্ডার
+   টেনে আনা সহজ হয়। একবারে অনেক ফাইল দেওয়া যায়।
+৬. নিচে **Commit changes** চাপুন।
+
+> কম্পিউটার/ল্যাপটপ থাকলে `git push` করা অনেক সহজ। ফোনে একটু
+> সময় লাগবে, তবে একবারই করতে হবে।
+
+---
+
+## ধাপ ২ — Codemagic দিয়ে APK বানানো (ফ্রি)
+
+১. **codemagic.io**-এ যান → **Sign up with GitHub** দিয়ে সাইন ইন করুন।
+২. **Add application** → আপনার `quran-ai-buddy` রিপোজিটরি বেছে নিন।
+৩. Codemagic নিজেই `codemagic.yaml` ফাইলটি দেখে **Android APK**
+   ওয়ার্কফ্লোটি চিনে নেবে। কিছু বদলাতে হবে না।
+৪. **Start new build** চাপুন। বিল্ড হতে ৫–১৫ মিনিট লাগতে পারে।
+৫. বিল্ড শেষ হলে **Artifacts** থেকে `app-release.apk` ডাউনলোড করুন।
+
+**ফ্রি সীমা (Codemagic-এর নিজের দাম-তালিকা থেকে, ডিসেম্বর ২০২৬):**
+৫০০ macOS M2 মিনিট প্রতি মাসে, ব্যক্তিগত অ্যাকাউন্টে, প্রতি মাসের
+১ তারিখে আবার ৫০০ মিনিট পাবেন। এই ওয়ার্কফ্লো `mac_mini_m2` মেশিন
+ব্যবহার করে বলেই ফ্রি মিনিটে চলবে। **মেশিনের ধরন Linux-এ বদলাবেন
+না** — Linux/Windows বিল্ড ফ্রি নয় (প্রতি মিনিট $0.045)।
+
+### বিকল্প: GitHub Actions দিয়ে APK বানানো (এটাও ফ্রি)
+
+- রিপোজিটরি **Public** হলে GitHub Actions-এ স্ট্যান্ডার্ড Linux
+  রানার **ফ্রি ও আনলিমিটেড** (GitHub-এর নিজের বিলিং ডকুমেন্ট থেকে,
+  নভেম্বর ২০২৬)।
+- প্রাইভেট রিপো হলে মাসে $12 (≈২,০০০ মিনিট) ফ্রি পাবেন।
+- ব্যবহার: GitHub-এ রিপোর **Actions** ট্যাব → **Build Android APK**
+  → **Run workflow** → শেষ হলে `app-release-apk` ডাউনলোড করুন।
+- এই পদ্ধতির কনফিগ ফাইলটি রিপোতেই আছে:
+  `.github/workflows/build-apk.yml`।
+
+---
+
+## ধাপ ৩ — APK-র লিংক বানানো (Google Drive)
+
+১. ফোনে Google Drive অ্যাপ খুলুন → **+** → **Upload** → ডাউনলোড
+   করা `app-release.apk` ফাইলটি আপলোড করুন।
+২. ফাইলটির পাশে **⋮** → **Manage access** → **General access**
+   → **Anyone with the link** করুন।
+৩. **Copy link** চাপুন — এই লিংকটাই মানুষকে দেবেন।
+৪. ব্লগে একটা পোস্ট লিখুন (যেমন "কুরআন AI Buddy অ্যাপ ডাউনলোড
+   করুন") আর সেখানে এই লিংক দিয়ে ডাউনলোড বোতাম বসান।
+
+**আপডেট দেওয়া:** নতুন APK এলে Drive-এ একই ফাইলের উপর
+**Manage versions** → **Upload new version** করলে লিংক একই
+থাকবে — পুরনো লিংকেই নতুন অ্যাপ পাওয়া যাবে।
+
+---
+
+## ধাপ ৪ — মানুষ কীভাবে ইনস্টল করবে (Android, Play Store ছাড়া)
+
+১. আপনার দেওয়া লিংকে চাপ দিলে APK ফাইলটি ডাউনলোড হবে।
+২. ডাউনলোড শেষে ফাইলটি খুললে ফোন বলবে "অজানা অ্যাপ ইনস্টল" —
+   **Settings**-এ গিয়ে Chrome (বা Drive) অ্যাপের জন্য
+   **Allow from this source / Install unknown apps** চালু করতে হবে।
+   এটা একবারই করতে হয়।
+৩. **Install** চাপুন → **Open** চাপুন। অ্যাপ খুলে যাবে।
+
+> এই সতর্কবার্তাটা Android-এর নিজের নিরাপত্তা ব্যবস্থা — Play Store-এর
+> বাইরের যেকোনো APK-তেই এটা আসে। ভয় পাওয়ার কিছু নেই, তবে ব্যবহারকারীকে
+> আগেই বলে রাখা ভালো।
+
+---
+
+## আযানের আওয়াজ (একবার করতে হবে)
+
+নোটিফিকেশনে আযানের আওয়াজ শুনতে চাইলে, APK বানানোর আগে এই ফাইলটি
+`android/app/src/main/res/raw/` ফোল্ডারে `adhan.mp3` নামে রাখুন:
+
+**https://www.islamcan.com/audio/adhan/azan1.mp3**
+
+(যাচাই করা: আসল MP3, ১৩৩ সেকেন্ড। ব্যাকআপ: `azan2.mp3`, ১৮৬ সেকেন্ড।)
+ফাইলটি না থাকলেও অ্যাপ চলবে — শুধু নোটিফিকেশনে ফোনের সাধারণ
+আওয়াজ বাজবে। অ্যাপের ভেতরের "আযান শুনুন" বোতাম ইন্টারনেট থেকে
+সরাসরি বাজায়, এর জন্য ফাইলটি লাগে না।
+
+---
+
+## পরে Play Store-এ দেওয়ার রাস্তা
+
+১. **Google Play Developer অ্যাকাউন্ট:** একবার **$25** (প্রায় ৩,০০০ টাকা,
+   ডলারের দাম অনুযায়ী বদলায়)। পরিচয় যাচাই লাগবে।
+২. **সই (signing):** এখনকার APK `debug` সই দিয়ে বানানো — সরাসরি
+   ডাউনলোডে চলে, কিন্তু Play Store-এ চলবে না। Play Store-এর জন্য
+   আসল `upload key` বানাতে হবে (`keytool` দিয়ে) আর সেটা নিরাপদে
+   রাখতে হবে। হারিয়ে গেলে অ্যাপ আপডেট করা যাবে না।
+৩. **Closed testing:** নতুন ব্যক্তিগত অ্যাকাউন্টে প্রথমে **১২ জন
+   টেস্টার ১৪ দিন একটানা** পরীক্ষা করতে হবে, তারপর Production খুলবে।
+৪. **Privacy policy:** অ্যাপের তথ্য সংগ্রহের নীতিমালার একটা পাবলিক
+   লিংক লাগবে (এই অ্যাপ কোনো অ্যাকাউন্ট বা ব্যক্তিগত তথ্য নেয় না —
+   সেটাই লিখতে হবে)।
+৫. **স্ক্রিনশট ও আইকন:** Play Store-এর তালিকার জন্য ২–৩টা স্ক্রিনশট
+   আর ৫১২×৫১২ আইকন লাগবে।
+
+## iPhone ব্যবহারকারীদের জন্য
+
+**APK iPhone-এ চলে না।** iPhone-এর জন্য App Store লাগবে — Apple
+Developer Program ($99/বছর) আর Mac দিয়ে বিল্ড করতে হয়। iPhone
+ব্যবহারকারীরা আপাতত ওয়েব অ্যাপটি (Add to Home Screen) ব্যবহার
+করতে পারবেন।
+
+---
+
+## সমস্যা হলে
+
+| সমস্যা | কী করবেন |
+|---|---|
+| বিল্ড ফেল করেছে, লাল লেখা | লগের শেষের লাল লাইনগুলো পড়ুন — কোন ফাইলে, কোন লাইনে ভুল, সেখানে লেখা থাকে। বেশিরভাগ সময় প্যাকেজের সংস্করণ বা Flutter-এর নতুন নিয়মের কারণে হয়। |
+| `flutter analyze`-এ ভুল | লগে দেওয়া ফাইল ও লাইন নম্বর অনুযায়ী কোড ঠিক করুন, আবার বিল্ড দিন। |
+| APK ডাউনলোড হচ্ছে না | Drive লিংকের "Anyone with the link" চালু আছে কি না দেখুন। |
+| ইনস্টল হচ্ছে না | "Install unknown apps" অনুমতি চালু আছে কি না দেখুন; পুরনো ভার্সন থাকলে আগে আনইনস্টল করুন। |
+| আযানের নোটিফিকেশন আসছে না | ফোনের Settings → Apps → কুরআন AI Buddy → Notifications চালু আছে কি না, আর "Alarms & reminders" অনুমতি দেওয়া আছে কি না দেখুন। |
+| অডিও বাজছে না | ইন্টারনেট সংযোগ দেখুন — তিলাওয়াত ও আযান ইন্টারনেট থেকে আসে। |
+
+কোনো ভুল বুঝতে না পারলে বিল্ড লগের স্ক্রিনশট আমাকে দেখান — আমি
+দেখে বলে দেবো কী ঠিক করতে হবে, ইনশাআল্লাহ।
