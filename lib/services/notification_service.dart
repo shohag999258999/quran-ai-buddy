@@ -1,1 +1,140 @@
-aW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXJfbG9jYWxfbm90aWZpY2F0aW9ucy9mbHV0dGVyX2xvY2FsX25vdGlmaWNhdGlvbnMuZGFydCc7CmltcG9ydCAncGFja2FnZTp0aW1lem9uZS9kYXRhL2xhdGVzdC5kYXJ0JyBhcyB0emRhdGE7CmltcG9ydCAncGFja2FnZTp0aW1lem9uZS90aW1lem9uZS5kYXJ0JyBhcyB0ejsKCmltcG9ydCAnLi4vZGF0YS9jaXRpZXMuZGFydCc7CmltcG9ydCAncHJheWVyX2FwaS5kYXJ0JzsKCi8vLyBMb2NhbCBub3RpZmljYXRpb25zIGZvciBhZGhhbiArIDEwLW1pbnV0ZSBwcmF5ZXIgcmVtaW5kZXJzLgovLy8KLy8vIEhvbmVzdCBsaW1pdHMgKEFuZHJvaWQgcnVsZXMsIG5vdCBhcHAgYnVncyk6Ci8vLyAtIEV4YWN0LXRpbWUgZGVsaXZlcnkgbmVlZHMgdGhlICJBbGFybXMgJiByZW1pbmRlcnMiIHBlcm1pc3Npb247Ci8vLyAgIHRoZSBhcHAgYXNrcyBmb3IgaXQgYXQgZmlyc3Qgc3RhcnQuIElmIHRoZSB1c2VyIHJlZnVzZXMsIEFuZHJvaWQKLy8vICAgbWF5IGRlbGl2ZXIgdGhlIG5vdGlmaWNhdGlvbiBhIGZldyBtaW51dGVzIGxhdGUuCi8vLyAtIFRoZSBub3RpZmljYXRpb24gc291bmQgaXMgdGhlIGFkaGFuIE1QMyBvbmx5IHdoZW4KLy8vICAgYW5kcm9pZC9hcHAvc3JjL21haW4vcmVzL3Jhdy9hZGhhbi5tcDMgZXhpc3RzIChzZWUgQlVJTEQtR1VJREUtQk4ubWQpLgovLy8gICBXaXRob3V0IHRoYXQgZmlsZSB0aGUgbm90aWZpY2F0aW9uIHN0aWxsIGFwcGVhcnMsIHdpdGggdGhlIGRlZmF1bHQgc291bmQuCi8vLyAtIE5vdGlmaWNhdGlvbnMgYXJlIHJlLXNjaGVkdWxlZCBldmVyeSB0aW1lIHRoZSBwcmF5ZXIgc2NyZWVuIGxvYWRzLAovLy8gICBzbyB0aGV5IGFsd2F5cyBmb2xsb3cgdGhlIGN1cnJlbnQgY2l0eSBhbmQgdG9nZ2xlcy4KY2xhc3MgTm90aWZpY2F0aW9uU2VydmljZSB7CiAgTm90aWZpY2F0aW9uU2VydmljZS5fKCk7CgogIHN0YXRpYyBmaW5hbCBOb3RpZmljYXRpb25TZXJ2aWNlIGluc3RhbmNlID0gTm90aWZpY2F0aW9uU2VydmljZS5fKCk7CgogIGZpbmFsIEZsdXR0ZXJMb2NhbE5vdGlmaWNhdGlvbnNQbHVnaW4gX3BsdWdpbiA9CiAgICAgIEZsdXR0ZXJMb2NhbE5vdGlmaWNhdGlvbnNQbHVnaW4oKTsKICBib29sIF9yZWFkeSA9IGZhbHNlOwoKICBzdGF0aWMgY29uc3QgTWFwPFN0cmluZywgU3RyaW5nPiBwcmF5ZXJOYW1lc0JuID0gewogICAgJ0ZhanInOiAn4Kar4Kac4KawJywKICAgICdEaHVocic6ICfgpq/gp4vgprngprAnLAogICAgJ0Fzcic6ICfgpobgprjgprAnLAogICAgJ01hZ2hyaWInOiAn4Kau4Ka+4KaX4Kaw4Ka/4KasJywKICAgICdJc2hhJzogJ+Cmj+CmtuCmvicsCiAgfTsKCiAgRnV0dXJlPHZvaWQ+IGluaXQoKSBhc3luYyB7CiAgICB0emRhdGEuaW5pdGlhbGl6ZVRpbWVab25lcygpOwogICAgY29uc3QgYW5kcm9pZCA9IEFuZHJvaWRJbml0aWFsaXphdGlvblNldHRpbmdzKCdAbWlwbWFwL2ljX2xhdW5jaGVyJyk7CiAgICBjb25zdCBpb3MgPSBEYXJ3aW5Jbml0aWFsaXphdGlvblNldHRpbmdzKCk7CiAgICBhd2FpdCBfcGx1Z2luLmluaXRpYWxpemUoCiAgICAgIHNldHRpbmdzOiBjb25zdCBJbml0aWFsaXphdGlvblNldHRpbmdzKGFuZHJvaWQ6IGFuZHJvaWQsIGlPUzogaW9zKSwKICAgICk7CiAgICBmaW5hbCBhbmRyb2lkSW1wbCA9IF9wbHVnaW4KICAgICAgICAucmVzb2x2ZVBsYXRmb3JtU3BlY2lmaWNJbXBsZW1lbnRhdGlvbjwKICAgICAgICAgIEFuZHJvaWRGbHV0dGVyTG9jYWxOb3RpZmljYXRpb25zUGx1Z2luCiAgICAgICAgPigpOwogICAgYXdhaXQgYW5kcm9pZEltcGw/LnJlcXVlc3ROb3RpZmljYXRpb25zUGVybWlzc2lvbigpOwogICAgYXdhaXQgYW5kcm9pZEltcGw/LnJlcXVlc3RFeGFjdEFsYXJtc1Blcm1pc3Npb24oKTsKICAgIF9yZWFkeSA9IHRydWU7CiAgfQoKICAvLy8gU2V0IHRoZSB0aW1lem9uZSB1c2VkIGZvciBzY2hlZHVsaW5nLCBmcm9tIHRoZSBzZWxlY3RlZCBjaXR5LgogIHZvaWQgc2V0TG9jYWxUaW1lWm9uZShTdHJpbmcgaWFuYU5hbWUpIHsKICAgIHRyeSB7CiAgICAgIHR6LnNldExvY2FsTG9jYXRpb24odHouZ2V0TG9jYXRpb24oaWFuYU5hbWUpKTsKICAgIH0gY2F0Y2ggKF8pIHsKICAgICAgdHouc2V0TG9jYWxMb2NhdGlvbih0ei5nZXRMb2NhdGlvbignQXNpYS9EaGFrYScpKTsKICAgIH0KICB9CgogIC8vLyBDYW5jZWwgZXZlcnl0aGluZyBhbmQgcmUtc2NoZWR1bGUgZm9yIFtkYXldIHVzaW5nIHRoZSBjdXJyZW50IHRvZ2dsZXMuCiAgRnV0dXJlPHZvaWQ+IHNjaGVkdWxlUHJheWVyRGF5KAogICAgUHJheWVyRGF5IGRheSwKICAgIENpdHlJbmZvIGNpdHksCiAgICBNYXA8U3RyaW5nLCBib29sPiBhZGhhbk9uLAogICAgTWFwPFN0cmluZywgYm9vbD4gcmVtaW5kZXJPbiwKICApIGFzeW5jIHsKICAgIGlmICghX3JlYWR5KSByZXR1cm47CiAgICBzZXRMb2NhbFRpbWVab25lKGNpdHkudGltZVpvbmUpOwogICAgYXdhaXQgX3BsdWdpbi5jYW5jZWxBbGwoKTsKICAgIHZhciBpZCA9IDA7CiAgICBmb3IgKGZpbmFsIGVudHJ5IGluIGRheS50aW1lcy5lbnRyaWVzKSB7CiAgICAgIGZpbmFsIGtleSA9IGVudHJ5LmtleTsKICAgICAgZmluYWwgdGltZSA9IGVudHJ5LnZhbHVlOwogICAgICBmaW5hbCBuYW1lQm4gPSBwcmF5ZXJOYW1lc0JuW2tleV0gPz8ga2V5OwogICAgICBpZiAoYWRoYW5PbltrZXldID09IHRydWUpIHsKICAgICAgICBpZCsrOwogICAgICAgIGF3YWl0IF9zY2hlZHVsZSgKICAgICAgICAgIGlkLAogICAgICAgICAgdGltZSwKICAgICAgICAgICfgpqjgpr7gpq7gpr7gppzgp4fgprAg4Ka44Kau4Kav4Ka8IOCmueCmr+CmvOCnh+Cmm+CnhycsCiAgICAgICAgICAnJG5hbWVCbiDgpqjgpr7gpq7gpr7gppzgp4fgprAg4Ka44Kau4Kav4Ka8IOCmueCmr+CmvOCnh+Cmm+Cnh+ClpCcsCiAgICAgICAgICBhZGhhblNvdW5kOiB0cnVlLAogICAgICAgICk7CiAgICAgIH0KICAgICAgaWYgKHJlbWluZGVyT25ba2V5XSA9PSB0cnVlKSB7CiAgICAgICAgZmluYWwgcmVtaW5kQXQgPSB0aW1lLnN1YnRyYWN0KGNvbnN0IER1cmF0aW9uKG1pbnV0ZXM6IDEwKSk7CiAgICAgICAgaWYgKHJlbWluZEF0LmlzQWZ0ZXIoRGF0ZVRpbWUubm93KCkpKSB7CiAgICAgICAgICBpZCsrOwogICAgICAgICAgYXdhaXQgX3NjaGVkdWxlKAogICAgICAgICAgICBpZCwKICAgICAgICAgICAgcmVtaW5kQXQsCiAgICAgICAgICAgICfgpqjgpr7gpq7gpr7gppzgp4fgprAg4Kaw4Ka/4Kau4Ka+4KaH4Kao4KeN4Kah4Ka+4KawJywKICAgICAgICAgICAgJyRuYW1lQm4g4Kao4Ka+4Kau4Ka+4Kac4KeH4KawIOCmhuCmsCDgp6fgp6Yg4Kau4Ka/4Kao4Ka/4KafIOCmrOCmvuCmleCmv+ClpCcsCiAgICAgICAgICAgIGFkaGFuU291bmQ6IGZhbHNlLAogICAgICAgICAgKTsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9CgogIEZ1dHVyZTx2b2lkPiBfc2NoZWR1bGUoCiAgICBpbnQgaWQsCiAgICBEYXRlVGltZSB3aGVuLAogICAgU3RyaW5nIHRpdGxlLAogICAgU3RyaW5nIGJvZHksIHsKICAgIHJlcXVpcmVkIGJvb2wgYWRoYW5Tb3VuZCwKICB9KSBhc3luYyB7CiAgICBpZiAod2hlbi5pc0JlZm9yZShEYXRlVGltZS5ub3coKSkpIHJldHVybjsKICAgIGZpbmFsIGRldGFpbHMgPSBOb3RpZmljYXRpb25EZXRhaWxzKAogICAgICBhbmRyb2lkOiBBbmRyb2lkTm90aWZpY2F0aW9uRGV0YWlscygKICAgICAgICAncHJheWVyX3RpbWVzJywKICAgICAgICAn4Kao4Ka+4Kau4Ka+4Kac4KeH4KawIOCmuOCmruCmr+CmvCcsCiAgICAgICAgY2hhbm5lbERlc2NyaXB0aW9uOiAn4Kao4Ka+4Kau4Ka+4Kac4KeH4KawIOCmuOCmruCmr+CmvCDgppMg4KaG4Kav4Ka+4Kao4KeH4KawIOCmqOCni+Cmn+Cmv+Cmq+Cmv+CmleCnh+CmtuCmqCcsCiAgICAgICAgaW1wb3J0YW5jZTogSW1wb3J0YW5jZS5tYXgsCiAgICAgICAgcHJpb3JpdHk6IFByaW9yaXR5LmhpZ2gsCiAgICAgICAgcGxheVNvdW5kOiB0cnVlLAogICAgICAgIC8vIEN1c3RvbSBhZGhhbiBzb3VuZDsgZmFsbHMgYmFjayB0byB0aGUgZGVmYXVsdCBzb3VuZCBpZiB0aGUKICAgICAgICAvLyByZXMvcmF3L2FkaGFuLm1wMyBmaWxlIHdhcyBub3QgYnVuZGxlZCAoc2VlIEJVSUxELUdVSURFLUJOLm1kKS4KICAgICAgICBzb3VuZDogYWRoYW5Tb3VuZAogICAgICAgICAgICA/IGNvbnN0IFJhd1Jlc291cmNlQW5kcm9pZE5vdGlmaWNhdGlvblNvdW5kKCdhZGhhbicpCiAgICAgICAgICAgIDogbnVsbCwKICAgICAgKSwKICAgICAgaU9TOiBEYXJ3aW5Ob3RpZmljYXRpb25EZXRhaWxzKAogICAgICAgIHByZXNlbnRTb3VuZDogdHJ1ZSwKICAgICAgICBzb3VuZDogYWRoYW5Tb3VuZCA/ICdhZGhhbi5tcDMnIDogbnVsbCwKICAgICAgKSwKICAgICk7CiAgICBhd2FpdCBfcGx1Z2luLnpvbmVkU2NoZWR1bGUoCiAgICAgIGlkOiBpZCwKICAgICAgdGl0bGU6IHRpdGxlLAogICAgICBib2R5OiBib2R5LAogICAgICBzY2hlZHVsZWREYXRlOiB0ei5UWkRhdGVUaW1lLmZyb20od2hlbiwgdHoubG9jYWwpLAogICAgICBub3RpZmljYXRpb25EZXRhaWxzOiBkZXRhaWxzLAogICAgICBhbmRyb2lkU2NoZWR1bGVNb2RlOiBBbmRyb2lkU2NoZWR1bGVNb2RlLmV4YWN0QWxsb3dXaGlsZUlkbGUsCiAgICApOwogIH0KCiAgRnV0dXJlPHZvaWQ+IGNhbmNlbEFsbCgpID0+IF9wbHVnaW4uY2FuY2VsQWxsKCk7Cn0K
+import 'package:flutter_local_notifications/flutter_local_notifications.dart';
+import 'package:timezone/data/latest.dart' as tzdata;
+import 'package:timezone/timezone.dart' as tz;
+
+import '../data/cities.dart';
+import 'prayer_api.dart';
+
+/// Local notifications for adhan + 10-minute prayer reminders.
+///
+/// Honest limits (Android rules, not app bugs):
+/// - Exact-time delivery needs the "Alarms & reminders" permission;
+///   the app asks for it at first start. If the user refuses, Android
+///   may deliver the notification a few minutes late.
+/// - The notification sound is the adhan MP3 only when
+///   android/app/src/main/res/raw/adhan.mp3 exists (see BUILD-GUIDE-BN.md).
+///   Without that file the notification still appears, with the default sound.
+/// - Notifications are re-scheduled every time the prayer screen loads,
+///   so they always follow the current city and toggles.
+class NotificationService {
+  NotificationService._();
+
+  static final NotificationService instance = NotificationService._();
+
+  final FlutterLocalNotificationsPlugin _plugin =
+      FlutterLocalNotificationsPlugin();
+  bool _ready = false;
+
+  static const Map<String, String> prayerNamesBn = {
+    'Fajr': 'ফজর',
+    'Dhuhr': 'যোহর',
+    'Asr': 'আসর',
+    'Maghrib': 'মাগরিব',
+    'Isha': 'এশা',
+  };
+
+  Future<void> init() async {
+    tzdata.initializeTimeZones();
+    const android = AndroidInitializationSettings('@mipmap/ic_launcher');
+    const ios = DarwinInitializationSettings();
+    await _plugin.initialize(
+      settings: const InitializationSettings(android: android, iOS: ios),
+    );
+    final androidImpl = _plugin
+        .resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin
+        >();
+    await androidImpl?.requestNotificationsPermission();
+    await androidImpl?.requestExactAlarmsPermission();
+    _ready = true;
+  }
+
+  /// Set the timezone used for scheduling, from the selected city.
+  void setLocalTimeZone(String ianaName) {
+    try {
+      tz.setLocalLocation(tz.getLocation(ianaName));
+    } catch (_) {
+      tz.setLocalLocation(tz.getLocation('Asia/Dhaka'));
+    }
+  }
+
+  /// Cancel everything and re-schedule for [day] using the current toggles.
+  Future<void> schedulePrayerDay(
+    PrayerDay day,
+    CityInfo city,
+    Map<String, bool> adhanOn,
+    Map<String, bool> reminderOn,
+  ) async {
+    if (!_ready) return;
+    setLocalTimeZone(city.timeZone);
+    await _plugin.cancelAll();
+    var id = 0;
+    for (final entry in day.times.entries) {
+      final key = entry.key;
+      final time = entry.value;
+      final nameBn = prayerNamesBn[key] ?? key;
+      if (adhanOn[key] == true) {
+        id++;
+        await _schedule(
+          id,
+          time,
+          'নামাজের সময় হয়েছে',
+          '$nameBn নামাজের সময় হয়েছে।',
+          adhanSound: true,
+        );
+      }
+      if (reminderOn[key] == true) {
+        final remindAt = time.subtract(const Duration(minutes: 10));
+        if (remindAt.isAfter(DateTime.now())) {
+          id++;
+          await _schedule(
+            id,
+            remindAt,
+            'নামাজের রিমাইন্ডার',
+            '$nameBn নামাজের আর ১০ মিনিট বাকি।',
+            adhanSound: false,
+          );
+        }
+      }
+    }
+  }
+
+  Future<void> _schedule(
+    int id,
+    DateTime when,
+    String title,
+    String body, {
+    required bool adhanSound,
+  }) async {
+    if (when.isBefore(DateTime.now())) return;
+    final details = NotificationDetails(
+      android: AndroidNotificationDetails(
+        'prayer_times',
+        'নামাজের সময়',
+        channelDescription: 'নামাজের সময় ও আযানের নোটিফিকেশন',
+        importance: Importance.max,
+        priority: Priority.high,
+        playSound: true,
+        // Custom adhan sound; falls back to the default sound if the
+        // res/raw/adhan.mp3 file was not bundled (see BUILD-GUIDE-BN.md).
+        sound: adhanSound
+            ? const RawResourceAndroidNotificationSound('adhan')
+            : null,
+      ),
+      iOS: DarwinNotificationDetails(
+        presentSound: true,
+        sound: adhanSound ? 'adhan.mp3' : null,
+      ),
+    );
+    await _plugin.zonedSchedule(
+      id: id,
+      title: title,
+      body: body,
+      scheduledDate: tz.TZDateTime.from(when, tz.local),
+      notificationDetails: details,
+      androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,
+    );
+  }
+
+  Future<void> cancelAll() => _plugin.cancelAll();
+}
