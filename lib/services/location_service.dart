@@ -1,1 +1,35 @@
-aW1wb3J0ICdwYWNrYWdlOmdlb2xvY2F0b3IvZ2VvbG9jYXRvci5kYXJ0JzsKCi8vLyBEZXZpY2UgbG9jYXRpb24sIHVzZWQgb25seSBmb3IgdGhlIFFpYmxhIGRpcmVjdGlvbi4KLy8vIElmIHRoZSB1c2VyIHJlZnVzZXMgcGVybWlzc2lvbiwgdGhlIGFwcCBmYWxscyBiYWNrIHRvIERoYWthJ3MKLy8vIHZlcmlmaWVkIFFpYmxhIGRpcmVjdGlvbiAoMjc3LjU3IGRlZ3JlZXMpIGFuZCBzYXlzIHNvIG9uIHNjcmVlbi4KY2xhc3MgTG9jYXRpb25TZXJ2aWNlIHsKICAvLy8gRGhha2EncyBRaWJsYSBkaXJlY3Rpb24sIHZlcmlmaWVkIGxpdmUgb24gMjAyNi0xMi0wOCB2aWEKICAvLy8gR0VUIGh0dHBzOi8vYXBpLmFsYWRoYW4uY29tL3YxL3FpYmxhLzIzLjgxMDMvOTAuNDEyNQogIC8vLyAtPiBkaXJlY3Rpb24gMjc3LjU2NyBkZWdyZWVzIGNsb2Nrd2lzZSBmcm9tIHRydWUgbm9ydGguCiAgc3RhdGljIGNvbnN0IGRvdWJsZSBkaGFrYVFpYmxhRGVncmVlcyA9IDI3Ny41NzsKCiAgLy8vIFJldHVybnMgdGhlIGRldmljZSBwb3NpdGlvbiwgb3IgbnVsbCB3aGVuIGxvY2F0aW9uIGlzIHVuYXZhaWxhYmxlCiAgLy8vIG9yIHRoZSB1c2VyIHJlZnVzZXMgcGVybWlzc2lvbi4gTmV2ZXIgdGhyb3dzLgogIHN0YXRpYyBGdXR1cmU8UG9zaXRpb24/PiBjdXJyZW50UG9zaXRpb24oKSBhc3luYyB7CiAgICB0cnkgewogICAgICBmaW5hbCBzZXJ2aWNlRW5hYmxlZCA9IGF3YWl0IEdlb2xvY2F0b3IuaXNMb2NhdGlvblNlcnZpY2VFbmFibGVkKCk7CiAgICAgIGlmICghc2VydmljZUVuYWJsZWQpIHJldHVybiBudWxsOwogICAgICB2YXIgcGVybWlzc2lvbiA9IGF3YWl0IEdlb2xvY2F0b3IuY2hlY2tQZXJtaXNzaW9uKCk7CiAgICAgIGlmIChwZXJtaXNzaW9uID09IExvY2F0aW9uUGVybWlzc2lvbi5kZW5pZWQpIHsKICAgICAgICBwZXJtaXNzaW9uID0gYXdhaXQgR2VvbG9jYXRvci5yZXF1ZXN0UGVybWlzc2lvbigpOwogICAgICB9CiAgICAgIGlmIChwZXJtaXNzaW9uID09IExvY2F0aW9uUGVybWlzc2lvbi5kZW5pZWQgfHwKICAgICAgICAgIHBlcm1pc3Npb24gPT0gTG9jYXRpb25QZXJtaXNzaW9uLmRlbmllZEZvcmV2ZXIpIHsKICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgfQogICAgICByZXR1cm4gYXdhaXQgR2VvbG9jYXRvci5nZXRDdXJyZW50UG9zaXRpb24oCiAgICAgICAgbG9jYXRpb25TZXR0aW5nczogY29uc3QgTG9jYXRpb25TZXR0aW5ncygKICAgICAgICAgIGFjY3VyYWN5OiBMb2NhdGlvbkFjY3VyYWN5LmxvdywKICAgICAgICApLAogICAgICApOwogICAgfSBjYXRjaCAoXykgewogICAgICByZXR1cm4gbnVsbDsKICAgIH0KICB9Cn0K
+import 'package:geolocator/geolocator.dart';
+
+/// Device location, used only for the Qibla direction.
+/// If the user refuses permission, the app falls back to Dhaka's
+/// verified Qibla direction (277.57 degrees) and says so on screen.
+class LocationService {
+  /// Dhaka's Qibla direction, verified live on 2026-12-08 via
+  /// GET https://api.aladhan.com/v1/qibla/23.8103/90.4125
+  /// -> direction 277.567 degrees clockwise from true north.
+  static const double dhakaQiblaDegrees = 277.57;
+
+  /// Returns the device position, or null when location is unavailable
+  /// or the user refuses permission. Never throws.
+  static Future<Position?> currentPosition() async {
+    try {
+      final serviceEnabled = await Geolocator.isLocationServiceEnabled();
+      if (!serviceEnabled) return null;
+      var permission = await Geolocator.checkPermission();
+      if (permission == LocationPermission.denied) {
+        permission = await Geolocator.requestPermission();
+      }
+      if (permission == LocationPermission.denied ||
+          permission == LocationPermission.deniedForever) {
+        return null;
+      }
+      return await Geolocator.getCurrentPosition(
+        locationSettings: const LocationSettings(
+          accuracy: LocationAccuracy.low,
+        ),
+      );
+    } catch (_) {
+      return null;
+    }
+  }
+}
