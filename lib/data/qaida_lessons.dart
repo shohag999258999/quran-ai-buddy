@@ -1,1 +1,239 @@
-Ly8g4Kao4KeC4Kaw4Ka+4Kao4KeAIOCmleCmvuCmr+CmvOCmpuCmvuCmsCDgpqrgpr7gpqAg4oCUIOCmhuCmsuCmv+Cmqy3gpqzgpr4g4Kal4KeH4KaV4KeHIOCmquCngeCmsOCniyDgppXgp4HgprDgpobgpqgg4Kaq4Kaw4KeN4Kav4Kao4KeN4KakIOCmp+CmvuCmquCnhyDgpqfgpr7gpqrgp4fgpaQKLy8g4Ka44KasIOCmhuCmsOCmrOCmvyDgprngprDgpqsg4KaTIOCmieCmpuCmvuCmueCmsOCmoyDgpq7gpr7gpqjgprjgpq7gp43gpq7gpqQg4Kao4KeC4Kaw4Ka+4Kao4KeAIOCmleCmvuCmr+CmvOCmpuCmvuCmsCDgppXgp43gprDgpq4g4KaF4Kao4KeB4Kav4Ka+4Kav4Ka84KeA4KWkCi8vIOCmueCmsOCmq+Cnh+CmsCDgppXgp43gprDgpq46INinINioINiqINirINisINitINiuINivINiwINixINiyINizINi0INi1INi2INi3INi4INi5INi6INmBINmCINmDINmEINmFINmGINmH2YAg2Ygg2YoKCi8vIOCmleCmvuCmr+CmvOCmpuCmvuCmsCDgpo/gppXgpp/gpr4g4KaG4KaH4Kaf4KeH4KauOiDgpo/gppXgpp/gpr4g4KaG4Kaw4Kas4Ka/IOCmueCmsOCmqy/gprbgpqzgp43gpqYsIOCmpOCmvuCmsCDgpqzgpr7gpoLgprLgpr4g4Kao4Ka+4KauIOCmkyDgprjgprngppwg4Kas4KeN4Kav4Ka+4KaW4KeN4Kav4Ka+4KWkCmNsYXNzIFFhaWRhSXRlbSB7CiAgZmluYWwgU3RyaW5nIGFyYWJpYzsKICBmaW5hbCBTdHJpbmcgbGFiZWw7CiAgZmluYWwgU3RyaW5nIGhpbnQ7CgogIGNvbnN0IFFhaWRhSXRlbSh7CiAgICByZXF1aXJlZCB0aGlzLmFyYWJpYywKICAgIHJlcXVpcmVkIHRoaXMubGFiZWwsCiAgICB0aGlzLmhpbnQgPSAnJywKICB9KTsKfQoKLy8g4KaV4Ka+4Kav4Ka84Kam4Ka+4KawIOCmj+CmleCmn+CmviDgpqrgpr7gpqDgpaQKY2xhc3MgUWFpZGFMZXNzb24gewogIGZpbmFsIGludCBudW1iZXI7CiAgZmluYWwgU3RyaW5nIHRpdGxlOwogIGZpbmFsIFN0cmluZyBzdWJ0aXRsZTsKICBmaW5hbCBTdHJpbmcgaW50cm87CiAgZmluYWwgTGlzdDxRYWlkYUl0ZW0+IGl0ZW1zOwogIGZpbmFsIFN0cmluZyB0aXA7CgogIC8vLyDgprbgp4Hgpqfgp4Eg4KeuIOCmqOCmruCnjeCmrOCmsCDgpqrgpr7gpqDgp4cg4Kal4Ka+4KaV4KeHOiDgpoXgpqjgp4Hgprbgp4DgprLgpqjgp4fgprAg4Ka44KeC4Kaw4Ka+4KaX4KeB4Kay4KeLICjgpqjgpq7gp43gpqzgprAg4KaTIOCmrOCmvuCmguCmsuCmviDgpqjgpr7gpq4p4KWkCiAgZmluYWwgTGlzdDxRYWlkYVByYWN0aWNlU3VyYWg+IHByYWN0aWNlU3VyYWhzOwoKICBjb25zdCBRYWlkYUxlc3Nvbih7CiAgICByZXF1aXJlZCB0aGlzLm51bWJlciwKICAgIHJlcXVpcmVkIHRoaXMudGl0bGUsCiAgICByZXF1aXJlZCB0aGlzLnN1YnRpdGxlLAogICAgcmVxdWlyZWQgdGhpcy5pbnRybywKICAgIHJlcXVpcmVkIHRoaXMuaXRlbXMsCiAgICB0aGlzLnRpcCA9ICcnLAogICAgdGhpcy5wcmFjdGljZVN1cmFocyA9IGNvbnN0IFtdLAogIH0pOwp9CgovLyDgpoXgpqjgp4Hgprbgp4DgprLgpqjgp4fgprAg4Ka44KeC4Kaw4Ka+IOKAlCDgpqrgpqHgprzgpr7gprAg4Kaq4Ka+4Kak4Ka+4Kav4Ka8IChSZWFkZXJTY3JlZW4pIOCmluCngeCmsuCnhyDgpqrgpqHgprzgpr4g4Kav4Ka+4Kav4Ka84KWkCmNsYXNzIFFhaWRhUHJhY3RpY2VTdXJhaCB7CiAgZmluYWwgaW50IG51bWJlcjsKICBmaW5hbCBTdHJpbmcgYmFuZ2xhTmFtZTsKCiAgY29uc3QgUWFpZGFQcmFjdGljZVN1cmFoKHtyZXF1aXJlZCB0aGlzLm51bWJlciwgcmVxdWlyZWQgdGhpcy5iYW5nbGFOYW1lfSk7Cn0KCmNvbnN0IExpc3Q8UWFpZGFMZXNzb24+IGtRYWlkYUxlc3NvbnMgPSBbCiAgUWFpZGFMZXNzb24oCiAgICBudW1iZXI6IDEsCiAgICB0aXRsZTogJ+CmueCmsOCmqyDgprbgp4fgppbgpr4nLAogICAgc3VidGl0bGU6ICfgpobgprDgpqzgpr/gprAg4Keo4Kev4Kaf4Ka/IOCmueCmsOCmqycsCiAgICBpbnRybzoKICAgICAgICAn4KaG4Kaw4Kas4Ka/IOCmueCmsOCmqyDgpq7gp4vgpp8g4Keo4Kev4Kaf4Ka/4KWkIOCmquCnjeCmsOCmpOCmv+Cmn+CmviDgprngprDgpqvgp4cg4Kaf4KeN4Kav4Ka+4KaqIOCmleCmsOCmsuCnhyDgpqjgpr7gpq7gpp/gpr4g4Ka24KeB4Kao4Kak4KeHIOCmquCmvuCmsOCmrOCnh+CmqOClpCAnCiAgICAgICAgJ+CmqOCmvuCmruCml+CngeCmsuCniyDgpq7gpqjgp4cg4Kaw4Ka+4KaW4KeB4KaoLCDgpqTgpr7gprDgpqrgprAg4Kaq4Kaw4KeH4KawIOCmquCmvuCmoOCnhyDgpq/gpr7gpqjgpaQnLAogICAgaXRlbXM6IFsKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9inJywgbGFiZWw6ICfgpobgprLgpr/gpqsnLCBoaW50OiAn4Kau4KeB4KaWIOCmluCngeCmsuCnhyAi4KaGIiDgpqzgprLgp4HgpqgnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9ioJywgbGFiZWw6ICfgpqzgpr4nLCBoaW50OiAn4Kag4KeL4KaB4KafIOCmrOCmqOCnjeCmpyDgppXgprDgp4cgIuCmrCInKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9iqJywgbGFiZWw6ICfgpqTgpr4nLCBoaW50OiAn4Kac4Ka/4Kat4KeH4KawIOCmhuCml+CmviDgpongpqrgprDgp4fgprAg4Kam4Ka+4KaB4Kak4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqycsIGxhYmVsOiAn4Kab4Ka+JywgaGludDogJ+CmnOCmv+CmreCnh+CmsCDgpobgppfgpr4g4Kam4KeB4KaHIOCmpuCmvuCmgeCmpOCnh+CmsCDgpq7gpr7gpp3gp4cnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9isJywgbGFiZWw6ICfgppzgp4Dgpq4nLCBoaW50OiAn4Kac4Ka/4Kat4KeH4KawIOCmruCmvuCmneCmluCmvuCmqCDgpongpqrgprDgp4cg4Kak4KeB4Kay4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYrScsIGxhYmVsOiAn4Ka54Ka+JywgaGludDogJ+Cml+CmsuCmvuCmsCDgpq7gpr7gpp3gppbgpr7gpqgg4Kal4KeH4KaV4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYricsIGxhYmVsOiAn4KaW4Ka+JywgaGludDogJ+Cml+CmsuCmvuCmsCDgpongpqrgprAg4Kal4KeH4KaV4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYrycsIGxhYmVsOiAn4Kam4Ka+4KayJywgaGludDogJ+CmnOCmv+CmreCnh+CmsCDgpobgppfgpr4g4KaJ4Kaq4Kaw4KeH4KawIOCmpuCmvuCmgeCmpOCnhycpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2LAnLCBsYWJlbDogJ+Cmr+CmvuCmsicsIGhpbnQ6ICfgppzgpr/gpq3gp4fgprAg4KaG4KaX4Ka+IOCmpuCngeCmhyDgpqbgpr7gpoHgpqTgp4fgprAg4Kau4Ka+4Kad4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYsScsIGxhYmVsOiAn4Kaw4Ka+JywgaGludDogJ+CmnOCmv+CmreCnh+CmsCDgpobgppfgpr4g4Kak4Ka+4Kay4KeB4Kak4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYsicsIGxhYmVsOiAn4Kav4Ka+JywgaGludDogJ+CmnOCmv+CmreCnh+CmsCDgpobgppfgpr4g4Kao4Ka/4Kaa4KeH4KawIOCmpuCmvuCmgeCmpOCnhycpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2LMnLCBsYWJlbDogJ+CmuOCngOCmqCcsIGhpbnQ6ICfgppzgpr/gpq3gp4fgprAg4KaG4KaX4Ka+IOCmqOCmv+CmmuCnh+CmsCDgpqbgpr7gpoHgpqTgp4cnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9i0JywgbGFiZWw6ICfgprbgp4DgpqgnLCBoaW50OiAn4Kac4Ka/4Kat4KeH4KawIOCmruCmvuCmneCmluCmvuCmqCDgpongpqrgprDgp4cg4Kak4KeB4Kay4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYtScsIGxhYmVsOiAn4Ka44KeL4Kav4Ka84Ka+4KamJywgaGludDogJ+CmruCni+Cmn+CmviDgppXgprDgp4cgIuCmuCInKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9i2JywgbGFiZWw6ICfgpqbgp43gpqzgp4vgpq/gprzgpr7gpqYnLCBoaW50OiAn4Kac4Ka/4Kat4KeH4KawIOCmquCmvuCmtiDgpqbgpr7gpoHgpqTgp4cg4Kay4Ka+4KaX4Ka/4Kav4Ka84KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYtycsIGxhYmVsOiAn4Kak4KeL4Kav4Ka84Ka+JywgaGludDogJ+CmruCni+Cmn+CmviDgppXgprDgp4cgIuCmpCInKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9i4JywgbGFiZWw6ICfgpq/gp4vgpq/gprzgpr4nLCBoaW50OiAn4Kau4KeL4Kaf4Ka+IOCmleCmsOCnhyAi4KavIicpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2LknLCBsYWJlbDogJ+CmhuCmh+CmqCcsIGhpbnQ6ICfgppfgprLgpr7gprAg4Kau4Ka+4Kad4KaW4Ka+4KaoIOCmpeCnh+CmleCnhycpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2LonLCBsYWJlbDogJ+Cml+Cmh+CmqCcsIGhpbnQ6ICfgppfgprLgpr7gprAg4KaJ4Kaq4KawIOCmpeCnh+CmleCnhycpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2YEnLCBsYWJlbDogJ+Cmq+CmvicsIGhpbnQ6ICfgpongpqrgprDgp4fgprAg4Kam4Ka+4KaB4KakIOCmqOCmv+CmmuCnh+CmsCDgpqDgp4vgpoHgpp/gp4cnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mCJywgbGFiZWw6ICfgppXgp43gpqzgpqsnLCBoaW50OiAn4Kac4Ka/4Kat4KeH4KawIOCml+Cni+CmoeCmvOCmviDgpqTgpr7gprLgp4HgpqTgp4cnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mDJywgbGFiZWw6ICfgppXgpr7gpqsnLCBoaW50OiAn4Kac4Ka/4Kat4KeH4KawIOCml+Cni+CmoeCmvOCmviDgpqTgpr7gprLgp4HgprAg4KaV4Ka+4Kab4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfZhCcsIGxhYmVsOiAn4Kay4Ka+4KauJywgaGludDogJ+CmnOCmv+CmreCnh+CmsCDgpobgppfgpr4g4Kak4Ka+4Kay4KeB4Kak4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfZhScsIGxhYmVsOiAn4Kau4KeA4KauJywgaGludDogJ+CmpuCngeCmhyDgpqDgp4vgpoHgpp8g4Kas4Kao4KeN4KanIOCmleCmsOCnhycpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2YYnLCBsYWJlbDogJ+CmqOCnguCmqCcsIGhpbnQ6ICfgppzgpr/gpq3gp4fgprAg4KaG4KaX4Ka+IOCmpOCmvuCmsuCngeCmpOCnhycpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2YcnLCBsYWJlbDogJ+CmueCmvicsIGhpbnQ6ICfgppfgprLgpr7gprAg4Kao4Ka/4KaaIOCmpeCnh+CmleCnhyDgprngpr7gprLgppXgpr4g4KaV4Kaw4KeHJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYoScsIGxhYmVsOiAn4Ka54Ka+4Kau4Kav4Ka+JywgaGludDogJ+Cml+CmsuCmvuCmsCDgpqjgpr/gppog4Kal4KeH4KaV4KeHIOCmtuCmleCnjeCmpCDgppXgprDgp4cgIuCmhiInKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mIJywgbGFiZWw6ICfgppPgpq/gprzgpr7gppMnLCBoaW50OiAn4Kag4KeL4KaB4KafIOCml+Cni+CmsiDgppXgprDgp4cgIuCmkyInKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mKJywgbGFiZWw6ICfgpofgpq/gprzgpr4nLCBoaW50OiAn4Kac4Ka/4Kat4KeH4KawIOCmruCmvuCmneCmluCmvuCmqCDgpongpqrgprDgp4cg4Kak4KeB4Kay4KeHJyksCiAgICBdLAogICAgdGlwOiAn4Kau4Kao4KeHIOCmsOCmvuCmluCmrOCnh+CmqDog2K0g4KaG4KawINmHIOCmpuCngeCmn+Cni+CmhyAi4Ka54Ka+Iiwg4KaV4Ka/4Kao4KeN4Kak4KeBINitIOCml+CmsuCmvuCmsCDgpq7gpr7gpp3gppbgpr7gpqgg4Kal4KeH4KaV4KeHIOCmhuCmsCDZhyDgppfgprLgpr7gprAg4Kao4Ka/4KaaIOCmpeCnh+CmleCnh+ClpCcsCiAgKSwKICBRYWlkYUxlc3NvbigKICAgIG51bWJlcjogMiwKICAgIHRpdGxlOiAn4Ka54Kaw4KaV4KakJywKICAgIHN1YnRpdGxlOiAn4Kav4Kas4KawLCDgpqrgp4fgprYsIOCmr+Cnh+CmsCcsCiAgICBpbnRybzoKICAgICAgICAn4Ka54Kaw4Kar4KeH4KawIOCmieCmquCmsOCnhy3gpqjgpr/gpprgp4cg4Kab4KeL4KafIOCmmuCmv+CmueCnjeCmqOCmleCnhyDgprngprDgppXgpqQg4Kas4Kay4KeH4KWkIOCmueCmsOCmleCmpCDgpqXgpr7gppXgprLgp4cg4Ka54Kaw4Kar4KeH4KawICcKICAgICAgICAn4KaG4KaT4Kav4Ka84Ka+4KacIOCmrOCmpuCmsuCnhyDgpq/gpr7gpq/gprzgpaQg4Kak4Ka/4Kao4Kaf4Ka+IOCmueCmsOCmleCmpDog4Kav4Kas4KawLCDgpqrgp4fgprYsIOCmr+Cnh+CmsOClpCcsCiAgICBpdGVtczogWwogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KjZjicsIGxhYmVsOiAn4Kas4Ka+IOKAlCDgpq/gpqzgprAnLCBoaW50OiAn4KaJ4Kaq4Kaw4KeHIOCmpuCmvuCmlzogIuCmhiIg4KaG4KaT4Kav4Ka84Ka+4KacLCDgpq/gp4fgpq7gpqgg4Kas4Ka+JyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqtmOJywgbGFiZWw6ICfgpqTgpr4g4oCUIOCmr+CmrOCmsCcsIGhpbnQ6ICfgpongpqrgprDgp4cg4Kam4Ka+4KaXOiAi4KaGIiDgpobgppPgpq/gprzgpr7gppwsIOCmr+Cnh+CmruCmqCDgpqTgpr4nKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mD2Y4nLCBsYWJlbDogJ+CmleCmviDigJQg4Kav4Kas4KawJywgaGludDogJ+CmieCmquCmsOCnhyDgpqbgpr7gppc6ICLgpoYiIOCmhuCmk+Cmr+CmvOCmvuCmnCwg4Kav4KeH4Kau4KaoIOCmleCmvicpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KjZjycsIGxhYmVsOiAn4Kas4KeBIOKAlCDgpqrgp4fgprYnLCBoaW50OiAn4KaJ4Kaq4Kaw4KeHIOCmquCnh+CmtjogIuCmiSIg4KaG4KaT4Kav4Ka84Ka+4KacLCDgpq/gp4fgpq7gpqgg4Kas4KeBJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqtmPJywgbGFiZWw6ICfgpqTgp4Eg4oCUIOCmquCnh+CmticsIGhpbnQ6ICfgpongpqrgprDgp4cg4Kaq4KeH4Ka2OiAi4KaJIiDgpobgppPgpq/gprzgpr7gppwsIOCmr+Cnh+CmruCmqCDgpqTgp4EnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mD2Y8nLCBsYWJlbDogJ+CmleCngSDigJQg4Kaq4KeH4Ka2JywgaGludDogJ+CmieCmquCmsOCnhyDgpqrgp4fgprY6ICLgpokiIOCmhuCmk+Cmr+CmvOCmvuCmnCwg4Kav4KeH4Kau4KaoIOCmleCngScpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KjZkCcsIGxhYmVsOiAn4Kas4Ka/IOKAlCDgpq/gp4fgprAnLCBoaW50OiAn4Kao4Ka/4Kaa4KeHIOCmpuCmvuCmlzogIuCmhyIg4KaG4KaT4Kav4Ka84Ka+4KacLCDgpq/gp4fgpq7gpqgg4Kas4Ka/JyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqtmQJywgbGFiZWw6ICfgpqTgpr8g4oCUIOCmr+Cnh+CmsCcsIGhpbnQ6ICfgpqjgpr/gpprgp4cg4Kam4Ka+4KaXOiAi4KaHIiDgpobgppPgpq/gprzgpr7gppwsIOCmr+Cnh+CmruCmqCDgpqTgpr8nKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mD2ZAnLCBsYWJlbDogJ+CmleCmvyDigJQg4Kav4KeH4KawJywgaGludDogJ+CmqOCmv+CmmuCnhyDgpqbgpr7gppc6ICLgpociIOCmhuCmk+Cmr+CmvOCmvuCmnCwg4Kav4KeH4Kau4KaoIOCmleCmvycpLAogICAgXSwKICAgIHRpcDogJ+CmruCmqOCnhyDgprDgpr7gppbgpqzgp4fgpqg6IOCmr+CmrOCmsCA9IOCmhiwg4Kaq4KeH4Ka2ID0g4KaJLCDgpq/gp4fgprAgPSDgpofgpaQnLAogICksCiAgUWFpZGFMZXNzb24oCiAgICBudW1iZXI6IDMsCiAgICB0aXRsZTogJ+CmpOCmvuCmqOCmrOCmv+CmqCcsCiAgICBzdWJ0aXRsZTogJ+CmpuCngeCmhyDgpq/gpqzgprAsIOCmpuCngeCmhyDgpqrgp4fgprYsIOCmpuCngeCmhyDgpq/gp4fgprAnLAogICAgaW50cm86CiAgICAgICAgJ+Cmj+CmleCmn+CmviDgprngprDgpqvgp4cg4Kam4KeB4KaH4Kaf4Ka+IOCmueCmsOCmleCmpCDgpqXgpr7gppXgprLgp4cg4Kak4Ka+4KaV4KeHIOCmpOCmvuCmqOCmrOCmv+CmqCDgpqzgprLgp4fgpaQg4Kak4Ka+4Kao4Kas4Ka/4KaoIOCmpeCmvuCmleCmsuCnhyAnCiAgICAgICAgJ+CmtuCnh+Cmt+CnhyAi4KaoIiDgpobgppPgpq/gprzgpr7gppwg4KaG4Ka44KeH4KWkJywKICAgIGl0ZW1zOiBbCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqNmLJywgbGFiZWw6ICfgpqzgpr7gpqgg4oCUIOCmpuCngeCmhyDgpq/gpqzgprAnLCBoaW50OiAn4Ka24KeH4Ka34KeHICLgpqgiOiDgpqzgpr7gpqgnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9iq2YsnLCBsYWJlbDogJ+CmpOCmvuCmqCDigJQg4Kam4KeB4KaHIOCmr+CmrOCmsCcsIGhpbnQ6ICfgprbgp4fgprfgp4cgIuCmqCI6IOCmpOCmvuCmqCcpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2YPZiycsIGxhYmVsOiAn4KaV4Ka+4KaoIOKAlCDgpqbgp4Hgpocg4Kav4Kas4KawJywgaGludDogJ+CmtuCnh+Cmt+CnhyAi4KaoIjog4KaV4Ka+4KaoJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqNmMJywgbGFiZWw6ICfgpqzgp4Hgpqgg4oCUIOCmpuCngeCmhyDgpqrgp4fgprYnLCBoaW50OiAn4Ka24KeH4Ka34KeHICLgpqgiOiDgpqzgp4HgpqgnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9iq2YwnLCBsYWJlbDogJ+CmpOCngeCmqCDigJQg4Kam4KeB4KaHIOCmquCnh+CmticsIGhpbnQ6ICfgprbgp4fgprfgp4cgIuCmqCI6IOCmpOCngeCmqCcpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2YPZjCcsIGxhYmVsOiAn4KaV4KeB4KaoIOKAlCDgpqbgp4Hgpocg4Kaq4KeH4Ka2JywgaGludDogJ+CmtuCnh+Cmt+CnhyAi4KaoIjog4KaV4KeB4KaoJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqNmNJywgbGFiZWw6ICfgpqzgpr/gpqgg4oCUIOCmpuCngeCmhyDgpq/gp4fgprAnLCBoaW50OiAn4Ka24KeH4Ka34KeHICLgpqgiOiDgpqzgpr/gpqgnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9iq2Y0nLCBsYWJlbDogJ+CmpOCmv+CmqCDigJQg4Kam4KeB4KaHIOCmr+Cnh+CmsCcsIGhpbnQ6ICfgprbgp4fgprfgp4cgIuCmqCI6IOCmpOCmv+CmqCcpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2YPZjScsIGxhYmVsOiAn4KaV4Ka/4KaoIOKAlCDgpqbgp4Hgpocg4Kav4KeH4KawJywgaGludDogJ+CmtuCnh+Cmt+CnhyAi4KaoIjog4KaV4Ka/4KaoJyksCiAgICBdLAogICAgdGlwOiAn4Kau4Kao4KeHIOCmsOCmvuCmluCmrOCnh+CmqDog4Kak4Ka+4Kao4Kas4Ka/4KaoIOCmruCmvuCmqOCnh+CmhyDgprbgp4fgprfgp4cgIuCmqCIg4KaG4KaT4Kav4Ka84Ka+4KacIOKAlCDgpqzgpr7gpqgsIOCmrOCngeCmqCwg4Kas4Ka/4Kao4KWkJywKICApLAogIFFhaWRhTGVzc29uKAogICAgbnVtYmVyOiA0LAogICAgdGl0bGU6ICfgprjgp4HgppXgp4HgpqggKOCmnOCmr+CmriknLAogICAgc3VidGl0bGU6ICfgpqXgp4fgpq7gp4cg4Kaq4Kah4Ka84Ka+JywKICAgIGludHJvOgogICAgICAgICfgprngprDgpqvgp4fgprAg4KaJ4Kaq4Kaw4KeHIOCmm+Cni+CmnyDgppfgp4vgprIg4Kaa4Ka/4Ka54KeN4Kao4KaV4KeHIOCmuOCngeCmleCngeCmqCDgpqzgpr4g4Kac4Kav4KauIOCmrOCmsuCnh+ClpCDgppzgpq/gpq4g4Kal4Ka+4KaV4Kay4KeHICcKICAgICAgICAn4Ka54Kaw4Kar4Kaf4Ka+IOCmpeCnh+CmruCnhyDgpq/gpr7gpq/gprwg4oCUIOCmhuCml+Cnh+CmsCDgprngprDgpqvgp4fgprAg4Ka44Ka+4Kal4KeHIOCmruCmv+CmsuCmv+Cmr+CmvOCnhyDgpo/gppXgpqzgpr7gprDgp4cg4Kaq4Kah4Ka84Kak4KeHIOCmueCmr+CmvOClpCcsCiAgICBpdGVtczogWwogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KPZjtio2ZInLCBsYWJlbDogJ+CmhuCmrOCnjScsIGhpbnQ6ICfgpqzgpr4g4Kal4KeH4Kau4KeHIOCml+Cnh+Cmsjog4KaG4Kas4KeNJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYo9mO2KrZkicsIGxhYmVsOiAn4KaG4Kak4KeNJywgaGludDogJ+CmpOCmviDgpqXgp4fgpq7gp4cg4KaX4KeH4KayOiDgpobgpqTgp40nKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9ij2Y7ZhtmSJywgbGFiZWw6ICfgpobgpqjgp40nLCBoaW50OiAn4Kao4KeC4KaoIOCmpeCnh+CmruCnhyDgppfgp4fgprI6IOCmhuCmqOCnjScpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KPZjtmF2ZInLCBsYWJlbDogJ+CmhuCmruCnjScsIGhpbnQ6ICfgpq7gp4Dgpq4g4Kal4KeH4Kau4KeHIOCml+Cnh+Cmsjog4KaG4Kau4KeNJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYo9mO2YPZkicsIGxhYmVsOiAn4KaG4KaV4KeNJywgaGludDogJ+CmleCmvuCmqyDgpqXgp4fgpq7gp4cg4KaX4KeH4KayOiDgpobgppXgp40nKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9ij2Y7Ys9mSJywgbGFiZWw6ICfgpobgprjgp40nLCBoaW50OiAn4Ka44KeA4KaoIOCmpeCnh+CmruCnhyDgppfgp4fgprI6IOCmhuCmuOCnjScpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2YXZkNmG2ZInLCBsYWJlbDogJ+CmruCmv+CmqCcsIGhpbnQ6ICfgpq7gpr/gpqgg4oCUICLgpqXgp4fgppXgp4ciJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYudmO2YbZkicsIGxhYmVsOiAn4KaG4KaoJywgaGludDogJ+CmhuCmqCDigJQgIuCmueCmpOCnhywg4Kal4KeH4KaV4KeHIicpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2YTZjtmF2ZInLCBsYWJlbDogJ+CmsuCmvuCmricsIGhpbnQ6ICfgprLgpr7gpq4g4oCUICLgpqjgpr4iICjgpoXgpqTgp4DgpqTgp4cpJyksCiAgICBdLAogICAgdGlwOiAn4Kau4Kao4KeHIOCmsOCmvuCmluCmrOCnh+CmqDog4Kac4Kav4KauIOCmruCmvuCmqOCnhyDgpqXgpr7gpq7gpr4g4oCUIOCmueCmsOCmq+Cmn+CmvuCmleCnhyDgpobgppfgp4fgprAg4Ka54Kaw4Kar4KeH4KawIOCmuOCmvuCmpeCnhyDgppzgpqHgprzgpr/gpq/gprzgp4cg4Kaq4Kah4Ka84KeB4Kao4KWkJywKICApLAogIFFhaWRhTGVzc29uKAogICAgbnVtYmVyOiA1LAogICAgdGl0bGU6ICfgprbgpr7gpqbgp43gpqbgpr7gprkgKOCmpOCmvuCmtuCmpuCmv+CmpiknLAogICAgc3VidGl0bGU6ICfgpqbgp4Hgpofgpqzgpr7gprAg4Kaq4Kah4Ka84Ka+JywKICAgIGludHJvOgogICAgICAgICfgprngprDgpqvgp4fgprAg4KaJ4Kaq4Kaw4KeHICJ3IiDgpobgppXgp4PgpqTgpr/gprAg4Kaa4Ka/4Ka54KeN4Kao4KaV4KeHIOCmtuCmvuCmpuCnjeCmpuCmvuCmuSDgpqzgpr4g4Kak4Ka+4Ka24Kam4Ka/4KamIOCmrOCmsuCnh+ClpCAnCiAgICAgICAgJ+CmpOCmvuCmtuCmpuCmv+CmpiDgpqXgpr7gppXgprLgp4cg4Ka54Kaw4Kar4Kaf4Ka+IOCmpuCngeCmh+CmrOCmvuCmsCDgpqrgpqHgprzgpqTgp4cg4Ka54Kav4Ka8IOKAlCDgpo/gppXgpqzgpr7gprAg4Ka44KeB4KaV4KeB4KaoIOCmpuCmv+Cmr+CmvOCnhywgJwogICAgICAgICfgpo/gppXgpqzgpr7gprAg4Ka54Kaw4KaV4KakIOCmpuCmv+Cmr+CmvOCnh+ClpCcsCiAgICBpdGVtczogWwogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KjZjtmRJywgbGFiZWw6ICfgpqzgp43gpqzgpr4nLCBoaW50OiAn4Kas4Ka+IOCmpuCngeCmh+CmrOCmvuCmsDog4Kas4KeNICsg4Kas4Ka+JyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqtmO2ZEnLCBsYWJlbDogJ+CmpOCnjeCmpOCmvicsIGhpbnQ6ICfgpqTgpr4g4Kam4KeB4KaH4Kas4Ka+4KawOiDgpqTgp40gKyDgpqTgpr4nKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mF2Y7ZkScsIGxhYmVsOiAn4Kau4KeN4Kau4Ka+JywgaGludDogJ+CmruCngOCmriDgpqbgp4Hgpofgpqzgpr7gprA6IOCmruCnjSArIOCmruCmvicpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2LHZjtio2ZEnLCBsYWJlbDogJ+CmsOCmrOCnjeCmrCcsIGhpbnQ6ICfgpqzgpr4g4Kam4KeB4KaH4Kas4Ka+4KawOiDgprDgpqzgp43gpqwnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9ij2Y7YqNmRJywgbGFiZWw6ICfgpobgpqzgp43gpqwnLCBoaW50OiAn4Kas4Ka+IOCmpuCngeCmh+CmrOCmvuCmsDog4KaG4Kas4KeN4KasJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfZhdmP2K3ZjtmF2Y7ZkdivJywgbGFiZWw6ICfgpq7gp4Hgprngpr7gpq7gp43gpq7gpr7gpqYnLCBoaW50OiAn4Kau4KeA4KauIOCmpuCngeCmh+CmrOCmvuCmsDog4Kau4KeB4Ka54Ka+4Kau4KeN4Kau4Ka+4KamJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYs9mP2YPZjtmR2LEnLCBsYWJlbDogJ+CmuOCngeCmleCnjeCmleCmvuCmsCcsIGhpbnQ6ICfgppXgpr7gpqsg4Kam4KeB4KaH4Kas4Ka+4KawOiDgprjgp4HgppXgp43gppXgpr7gprAgKOCmmuCmv+CmqOCmvyknKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9i52Y7ZhNmO2ZHZhdmOJywgbGFiZWw6ICfgpobgprLgp43gprLgpr7gpq7gpr4nLCBoaW50OiAn4Kay4Ka+4KauIOCmpuCngeCmh+CmrOCmvuCmsDog4KaG4Kay4KeN4Kay4Ka+4Kau4Ka+ICjgprbgp4fgppbgpr7gprLgp4fgpqgpJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYpdmQ2YbZjtmRJywgbGFiZWw6ICfgpofgpqjgp43gpqjgpr4nLCBoaW50OiAn4Kao4KeC4KaoIOCmpuCngeCmh+CmrOCmvuCmsDog4KaH4Kao4KeN4Kao4Ka+ICjgpqjgpr/gprbgp43gpprgpq/gprzgpocpJyksCiAgICBdLAogICAgdGlwOiAn4Kau4Kao4KeHIOCmsOCmvuCmluCmrOCnh+CmqDog4Kak4Ka+4Ka24Kam4Ka/4KamIOCmruCmvuCmqOCnhyDgprngprDgpqvgpp/gpr4g4Kac4KeL4KawIOCmpuCmv+Cmr+CmvOCnhyDgpqbgp4Hgpofgpqzgpr7gprAg4oCUIOCmquCnjeCmsOCmpeCmruCmn+CmviDgpqXgp4fgpq7gp4csIOCmquCmsOCnh+CmsOCmn+CmviDgpobgppPgpq/gprzgpr7gppzgp4fgpaQnLAogICksCiAgUWFpZGFMZXNzb24oCiAgICBudW1iZXI6IDYsCiAgICB0aXRsZTogJ+CmruCmvuCmpuCnjeCmpicsCiAgICBzdWJ0aXRsZTogJ+CmsuCmruCnjeCmrOCmviDgppXgprDgp4cg4Kaf4Ka+4Kao4Ka+JywKICAgIGludHJvOgogICAgICAgICfgpq7gpr7gpqbgp43gpqYg4Kau4Ka+4Kao4KeHIOCmn+Cnh+CmqOCnhyDgpqrgpqHgprzgpr7gpaQg4Kav4Kas4Kaw4KeH4KawIOCmquCmsOCnhyDgpobgprLgpr/gpqssIOCmquCnh+CmtuCnh+CmsCDgpqrgprDgp4cg4KaT4Kav4Ka84Ka+4KaTLCAnCiAgICAgICAgJ+CmhuCmsCDgpq/gp4fgprDgp4fgprAg4Kaq4Kaw4KeHIOCmh+Cmr+CmvOCmviDgpqXgpr7gppXgprLgp4cg4KaP4KaVIOCmhuCmsuCmv+CmqyDgpqrgprDgpr/gpq7gpr7gpqMgKOCmpuCngeCmhyDgprngpr7gprDgppXgpr7gpqQpIOCmn+Cnh+CmqOCnhyDgpqrgpqHgprzgpqTgp4cg4Ka54Kav4Ka84KWkJywKICAgIGl0ZW1zOiBbCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqNmO2KcnLCBsYWJlbDogJ+CmrOCmvuKAlCAo4KaG4Kay4Ka/4KarIOCmruCmvuCmpuCnjeCmpiknLCBoaW50OiAn4Kav4Kas4KawICsg4KaG4Kay4Ka/4KarOiDgprLgpq7gp43gpqzgpr4g4KaV4Kaw4KeHIOCmrOCmvicpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KrZjtinJywgbGFiZWw6ICfgpqTgpr7igJQgKOCmhuCmsuCmv+CmqyDgpq7gpr7gpqbgp43gpqYpJywgaGludDogJ+Cmr+CmrOCmsCArIOCmhuCmsuCmv+Cmqzog4Kay4Kau4KeN4Kas4Ka+IOCmleCmsOCnhyDgpqTgpr4nKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mD2Y7YpycsIGxhYmVsOiAn4KaV4Ka+4oCUICjgpobgprLgpr/gpqsg4Kau4Ka+4Kam4KeN4KamKScsIGhpbnQ6ICfgpq/gpqzgprAgKyDgpobgprLgpr/gpqs6IOCmsuCmruCnjeCmrOCmviDgppXgprDgp4cg4KaV4Ka+JyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqNmP2YgnLCBsYWJlbDogJ+CmrOCnguKAlCAo4KaT4Kav4Ka84Ka+4KaTIOCmruCmvuCmpuCnjeCmpiknLCBoaW50OiAn4Kaq4KeH4Ka2ICsg4KaT4Kav4Ka84Ka+4KaTOiDgprLgpq7gp43gpqzgpr4g4KaV4Kaw4KeHIOCmrOCngicpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KrZj9mIJywgbGFiZWw6ICfgpqTgp4LigJQgKOCmk+Cmr+CmvOCmvuCmkyDgpq7gpr7gpqbgp43gpqYpJywgaGludDogJ+CmquCnh+CmtiArIOCmk+Cmr+CmvOCmvuCmkzog4Kay4Kau4KeN4Kas4Ka+IOCmleCmsOCnhyDgpqTgp4InKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mD2Y/ZiCcsIGxhYmVsOiAn4KaV4KeC4oCUICjgppPgpq/gprzgpr7gppMg4Kau4Ka+4Kam4KeN4KamKScsIGhpbnQ6ICfgpqrgp4fgprYgKyDgppPgpq/gprzgpr7gppM6IOCmsuCmruCnjeCmrOCmviDgppXgprDgp4cg4KaV4KeCJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYqNmQ2YonLCBsYWJlbDogJ+CmrOCngOKAlCAo4KaH4Kav4Ka84Ka+IOCmruCmvuCmpuCnjeCmpiknLCBoaW50OiAn4Kav4KeH4KawICsg4KaH4Kav4Ka84Ka+OiDgprLgpq7gp43gpqzgpr4g4KaV4Kaw4KeHIOCmrOCngCcpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KrZkNmKJywgbGFiZWw6ICfgpqTgp4DigJQgKOCmh+Cmr+CmvOCmviDgpq7gpr7gpqbgp43gpqYpJywgaGludDogJ+Cmr+Cnh+CmsCArIOCmh+Cmr+CmvOCmvjog4Kay4Kau4KeN4Kas4Ka+IOCmleCmsOCnhyDgpqTgp4AnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mD2ZDZiicsIGxhYmVsOiAn4KaV4KeA4oCUICjgpofgpq/gprzgpr4g4Kau4Ka+4Kam4KeN4KamKScsIGhpbnQ6ICfgpq/gp4fgprAgKyDgpofgpq/gprzgpr46IOCmsuCmruCnjeCmrOCmviDgppXgprDgp4cg4KaV4KeAJyksCiAgICBdLAogICAgdGlwOiAn4Kau4Kao4KeHIOCmsOCmvuCmluCmrOCnh+CmqDog4Kas4Ka+LeCmrOCngi3gpqzgp4Ag4oCUIOCmruCmvuCmpuCnjeCmpiDgppvgpr7gpqHgprzgpr4g4Kab4KeL4KafLCDgpq7gpr7gpqbgp43gpqYg4Kal4Ka+4KaV4Kay4KeHIOCmsuCmruCnjeCmrOCmviDgppXgprDgp4cg4Kaf4Ka+4Kao4KeB4Kao4KWkJywKICApLAogIFFhaWRhTGVzc29uKAogICAgbnVtYmVyOiA3LAogICAgdGl0bGU6ICfgprngprDgpqsg4Kac4KeL4Kah4Ka84Ka+IOCmpuCnh+Cmk+Cmr+CmvOCmvicsCiAgICBzdWJ0aXRsZTogJ+Cmm+Cni+CmnyDgppvgp4vgpp8g4Ka24Kas4KeN4KamIOCmquCmoeCmvOCmvicsCiAgICBpbnRybzoKICAgICAgICAn4KaP4Kas4Ka+4KawIOCmueCmsOCmq+Cml+CngeCmsuCniyDgppzgp4vgpqHgprzgpr4g4Kam4Ka/4Kav4Ka84KeHIOCmtuCmrOCnjeCmpiDgpqzgpr7gpqjgpr/gpq/gprzgp4cg4Kaq4Kah4Ka84KeB4Kao4KWkIOCmoeCmvuCmqCDgpqbgpr/gppUg4Kal4KeH4KaV4KeHICcKICAgICAgICAn4Kas4Ka+4KauIOCmpuCmv+CmleCnhyDgpqrgpqHgprzgpqTgp4cg4Ka54Kav4Ka84KWkIOCmp+CngOCmsOCnhyDgpqfgp4DgprDgp4cg4Kaq4KeN4Kaw4Kak4Ka/4Kaf4Ka+IOCmtuCmrOCnjeCmpiDgpqrgpqHgprzgp4HgpqjgpaQnLAogICAgaXRlbXM6IFsKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mD2Y7YqtmO2KjZjicsIGxhYmVsOiAn4KaV4Ka+4Kak4Ka+4Kas4Ka+JywgaGludDogJ+CmheCmsOCnjeCmpTog4Ka44KeHIOCmsuCmv+CmluCmsicpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2YLZjtmE2Y7ZhScsIGxhYmVsOiAn4KaV4Kay4KauJywgaGludDogJ+CmheCmsOCnjeCmpTog4KaV4Kay4KauJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfZg9mQ2KrZjtin2KgnLCBsYWJlbDogJ+CmleCmv+CmpOCmvuCmrCcsIGhpbnQ6ICfgpoXgprDgp43gpqU6IOCmrOCmhycpLAogICAgICBRYWlkYUl0ZW0oYXJhYmljOiAn2KjZjtmK2ZLYqicsIGxhYmVsOiAn4Kas4Ka+4KaH4KakJywgaGludDogJ+CmheCmsOCnjeCmpTog4Kas4Ka+4Kah4Ka84Ka/LCDgppjgprAnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9mF2Y7Ys9mS2KzZkNivJywgbGFiZWw6ICfgpq7gpr7gprjgppzgpr/gpqYnLCBoaW50OiAn4KaF4Kaw4KeN4KalOiDgpq7gprjgppzgpr/gpqYnKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9iz2Y7ZhNmO2KfZhScsIGxhYmVsOiAn4Ka44Ka+4Kay4Ka+4KauJywgaGludDogJ+CmheCmsOCnjeCmpTog4Ka24Ka+4Kao4KeN4Kak4Ka/JyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfZhtmP2YjYsScsIGxhYmVsOiAn4Kao4KeC4KawJywgaGludDogJ+CmheCmsOCnjeCmpTog4KaG4Kay4KeLJyksCiAgICAgIFFhaWRhSXRlbShhcmFiaWM6ICfYrdmO2YXZktivJywgbGFiZWw6ICfgprngpr7gpq7gpqYnLCBoaW50OiAn4KaF4Kaw4KeN4KalOiDgpqrgp43gprDgprbgpoLgprjgpr4nKSwKICAgICAgUWFpZGFJdGVtKGFyYWJpYzogJ9ix2Y7YrdmS2YXZjtipJywgbGFiZWw6ICfgprDgprngpq7gpqQnLCBoaW50OiAn4KaF4Kaw4KeN4KalOiDgpqbgpq/gprzgpr4nKSwKICAgIF0sCiAgICB0aXA6ICfgpq7gpqjgp4cg4Kaw4Ka+4KaW4Kas4KeH4KaoOiDgpobgprDgpqzgpr8g4Kah4Ka+4KaoIOCmpuCmv+CmlSDgpqXgp4fgppXgp4cg4Kaq4Kah4Ka84Kak4KeHIOCmueCmr+CmvCDigJQg4Kaq4KeN4Kaw4Kal4KauIOCmueCmsOCmqyDgpqHgpr7gpqjgpqbgpr/gppXgp4fgpaQnLAogICksCiAgUWFpZGFMZXNzb24oCiAgICBudW1iZXI6IDgsCiAgICB0aXRsZTogJ+CmquCnjeCmsOCmpeCmriDgpqTgpr/gprLgpr7gppPgpq/gprzgpr7gpqQnLAogICAgc3VidGl0bGU6ICfgprjgp4LgprDgpr4g4Kaq4Kah4Ka84Ka+IOCmtuCngeCmsOCngScsCiAgICBpbnRybzoKICAgICAgICAn4Kau4Ka+4Ka24Ka+4KaG4Kay4KeN4Kay4Ka+4Ka5ISDgpo/gpqzgpr7gprAg4KaG4Kaq4Kao4Ka/IOCmhuCmuOCmsiDgprjgp4LgprDgpr4g4Kaq4Kah4Ka84Kak4KeHIOCmquCmvuCmsOCmrOCnh+CmqOClpCDgpqjgpr/gpprgp4fgprAg4Ka44KeC4Kaw4Ka+4KaX4KeB4Kay4KeLICcKICAgICAgICAn4Kaf4KeN4Kav4Ka+4KaqIOCmleCmsOCmsuCnhyDgpqrgpqHgprzgpr7gprAg4Kaq4Ka+4Kak4Ka+IOCmluCngeCmsuCmrOCnhyDigJQg4KaG4Kaw4Kas4Ka/IOCmhuCmr+CmvOCmvuCmpCwg4Kas4Ka+4KaC4Kay4Ka+IOCmheCmsOCnjeCmpSDgpobgprAg4KaG4Ka44KayICcKICAgICAgICAn4KaV4Ka+4Kaw4Ka/4KawIOCmpOCmv+CmsuCmvuCmk+Cmr+CmvOCmvuCmpCDgprbgp4HgpqjgpqTgp4cg4Kaq4Ka+4Kaw4Kas4KeH4Kao4KWkIOCmm+Cni+CmnyDgprjgp4LgprDgpr4g4Kam4Ka/4Kav4Ka84KeHIOCmtuCngeCmsOCngSDgppXgprDgp4HgpqjgpaQnLAogICAgaXRlbXM6IFsKICAgICAgUWFpZGFJdGVtKAogICAgICAgIGFyYWJpYzogJ9io2ZDYs9mS2YXZkCDYp9mE2YTZjtmR2YfZkCDYp9mE2LHZjtmR2K3ZktmF2Y7ZsNmG2ZAg2KfZhNix2Y7Zkdit2ZDZitmF2ZAnLAogICAgICAgIGxhYmVsOiAn4Kas4Ka/4Ka44Kau4Ka/4Kay4KeN4Kay4Ka+4Ka5JywKICAgICAgICBoaW50OiAn4Kaq4KeN4Kaw4Kak4Ka/4Kaf4Ka+IOCmleCmvuCmnCDgprbgp4HgprDgp4HgpqTgp4cg4Kaq4Kah4Ka84KeB4KaoJywKICAgICAgKSwKICAgIF0sCiAgICB0aXA6ICfgpqrgp43gprDgpqTgpr/gpqbgpr/gpqgg4KaP4KaV4Kaf4KeBIOCmj+CmleCmn+CngSDgppXgprDgp4cg4Kaq4Kah4Ka84KeB4KaoIOKAlCDgpobgppwg4KaP4KaV4Kaf4Ka+IOCmuOCnguCmsOCmviwg4KaV4Ka+4KayIOCmhuCmsOCnh+CmleCmn+CmvuClpCAnCiAgICAgICAgJ+CmpOCmv+CmsuCmvuCmk+Cmr+CmvOCmvuCmpCDgprbgp4Hgpqjgp4cg4Ka24KeB4Kao4KeHIOCmqOCmv+CmnOCnhyDgpqrgpqHgprzgpr7gprAg4Kaa4KeH4Ka34KeN4Kaf4Ka+IOCmleCmsOCngeCmqOClpCcsCiAgICBwcmFjdGljZVN1cmFoczogWwogICAgICBRYWlkYVByYWN0aWNlU3VyYWgobnVtYmVyOiAxLCBiYW5nbGFOYW1lOiAn4KaG4KayLeCmq+CmvuCmpOCmv+CmueCmvicpLAogICAgICBRYWlkYVByYWN0aWNlU3VyYWgobnVtYmVyOiAxMTIsIGJhbmdsYU5hbWU6ICfgpobgprIt4KaH4KaW4Kay4Ka+4Ka4JyksCiAgICAgIFFhaWRhUHJhY3RpY2VTdXJhaChudW1iZXI6IDExMywgYmFuZ2xhTmFtZTogJ+CmhuCmsi3gpqvgpr7gprLgpr7gppUnKSwKICAgICAgUWFpZGFQcmFjdGljZVN1cmFoKG51bWJlcjogMTE0LCBiYW5nbGFOYW1lOiAn4KaG4KaoLeCmqOCmvuCmuCcpLAogICAgICBRYWlkYVByYWN0aWNlU3VyYWgobnVtYmVyOiAxMDgsIGJhbmdsYU5hbWU6ICfgpobgprIt4KaV4Ka+4KaJ4Ka44Ka+4KawJyksCiAgICAgIFFhaWRhUHJhY3RpY2VTdXJhaChudW1iZXI6IDEwOSwgYmFuZ2xhTmFtZTogJ+CmhuCmsi3gppXgpr7gpqvgpr/gprDgp4HgpqgnKSwKICAgICAgUWFpZGFQcmFjdGljZVN1cmFoKG51bWJlcjogMTEwLCBiYW5nbGFOYW1lOiAn4KaG4KaoLeCmqOCmvuCmuOCmsCcpLAogICAgICBRYWlkYVByYWN0aWNlU3VyYWgobnVtYmVyOiAxMTEsIGJhbmdsYU5hbWU6ICfgpobgprIt4Kay4Ka+4Ka54Ka+4KasJyksCiAgICBdLAogICksCl07Cg==
+// নূরানী কায়দার পাঠ — আলিফ-বা থেকে পুরো কুরআন পর্যন্ত ধাপে ধাপে।
+// সব আরবি হরফ ও উদাহরণ মানসম্মত নূরানী কায়দার ক্রম অনুযায়ী।
+// হরফের ক্রম: ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن هـ و ي
+
+// কায়দার একটা আইটেম: একটা আরবি হরফ/শব্দ, তার বাংলা নাম ও সহজ ব্যাখ্যা।
+class QaidaItem {
+  final String arabic;
+  final String label;
+  final String hint;
+
+  const QaidaItem({
+    required this.arabic,
+    required this.label,
+    this.hint = '',
+  });
+}
+
+// কায়দার একটা পাঠ।
+class QaidaLesson {
+  final int number;
+  final String title;
+  final String subtitle;
+  final String intro;
+  final List<QaidaItem> items;
+  final String tip;
+
+  /// শুধু ৮ নম্বর পাঠে থাকে: অনুশীলনের সূরাগুলো (নম্বর ও বাংলা নাম)।
+  final List<QaidaPracticeSurah> practiceSurahs;
+
+  const QaidaLesson({
+    required this.number,
+    required this.title,
+    required this.subtitle,
+    required this.intro,
+    required this.items,
+    this.tip = '',
+    this.practiceSurahs = const [],
+  });
+}
+
+// অনুশীলনের সূরা — পড়ার পাতায় (ReaderScreen) খুলে পড়া যায়।
+class QaidaPracticeSurah {
+  final int number;
+  final String banglaName;
+
+  const QaidaPracticeSurah({required this.number, required this.banglaName});
+}
+
+const List<QaidaLesson> kQaidaLessons = [
+  QaidaLesson(
+    number: 1,
+    title: 'হরফ শেখা',
+    subtitle: 'আরবির ২৯টি হরফ',
+    intro:
+        'আরবি হরফ মোট ২৯টি। প্রতিটা হরফে ট্যাপ করলে নামটা শুনতে পারবেন। '
+        'নামগুলো মনে রাখুন, তারপর পরের পাঠে যান।',
+    items: [
+      QaidaItem(arabic: 'ا', label: 'আলিফ', hint: 'মুখ খুলে "আ" বলুন'),
+      QaidaItem(arabic: 'ب', label: 'বা', hint: 'ঠোঁট বন্ধ করে "ব"'),
+      QaidaItem(arabic: 'ت', label: 'তা', hint: 'জিভের আগা উপরের দাঁতে'),
+      QaidaItem(arabic: 'ث', label: 'ছা', hint: 'জিভের আগা দুই দাঁতের মাঝে'),
+      QaidaItem(arabic: 'ج', label: 'জীম', hint: 'জিভের মাঝখান উপরে তুলে'),
+      QaidaItem(arabic: 'ح', label: 'হা', hint: 'গলার মাঝখান থেকে'),
+      QaidaItem(arabic: 'خ', label: 'খা', hint: 'গলার উপর থেকে'),
+      QaidaItem(arabic: 'د', label: 'দাল', hint: 'জিভের আগা উপরের দাঁতে'),
+      QaidaItem(arabic: 'ذ', label: 'যাল', hint: 'জিভের আগা দুই দাঁতের মাঝে'),
+      QaidaItem(arabic: 'ر', label: 'রা', hint: 'জিভের আগা তালুতে'),
+      QaidaItem(arabic: 'ز', label: 'যা', hint: 'জিভের আগা নিচের দাঁতে'),
+      QaidaItem(arabic: 'س', label: 'সীন', hint: 'জিভের আগা নিচের দাঁতে'),
+      QaidaItem(arabic: 'ش', label: 'শীন', hint: 'জিভের মাঝখান উপরে তুলে'),
+      QaidaItem(arabic: 'ص', label: 'সোয়াদ', hint: 'মোটা করে "স"'),
+      QaidaItem(arabic: 'ض', label: 'দ্বোয়াদ', hint: 'জিভের পাশ দাঁতে লাগিয়ে'),
+      QaidaItem(arabic: 'ط', label: 'তোয়া', hint: 'মোটা করে "ত"'),
+      QaidaItem(arabic: 'ظ', label: 'যোয়া', hint: 'মোটা করে "য"'),
+      QaidaItem(arabic: 'ع', label: 'আইন', hint: 'গলার মাঝখান থেকে'),
+      QaidaItem(arabic: 'غ', label: 'গইন', hint: 'গলার উপর থেকে'),
+      QaidaItem(arabic: 'ف', label: 'ফা', hint: 'উপরের দাঁত নিচের ঠোঁটে'),
+      QaidaItem(arabic: 'ق', label: 'ক্বফ', hint: 'জিভের গোড়া তালুতে'),
+      QaidaItem(arabic: 'ك', label: 'কাফ', hint: 'জিভের গোড়া তালুর কাছে'),
+      QaidaItem(arabic: 'ل', label: 'লাম', hint: 'জিভের আগা তালুতে'),
+      QaidaItem(arabic: 'م', label: 'মীম', hint: 'দুই ঠোঁট বন্ধ করে'),
+      QaidaItem(arabic: 'ن', label: 'নূন', hint: 'জিভের আগা তালুতে'),
+      QaidaItem(arabic: 'ه', label: 'হা', hint: 'গলার নিচ থেকে হালকা করে'),
+      QaidaItem(arabic: 'ء', label: 'হামযা', hint: 'গলার নিচ থেকে শক্ত করে "আ"'),
+      QaidaItem(arabic: 'و', label: 'ওয়াও', hint: 'ঠোঁট গোল করে "ও"'),
+      QaidaItem(arabic: 'ي', label: 'ইয়া', hint: 'জিভের মাঝখান উপরে তুলে'),
+    ],
+    tip: 'মনে রাখবেন: ح আর ه দুটোই "হা", কিন্তু ح গলার মাঝখান থেকে আর ه গলার নিচ থেকে।',
+  ),
+  QaidaLesson(
+    number: 2,
+    title: 'হরকত',
+    subtitle: 'যবর, পেশ, যের',
+    intro:
+        'হরফের উপরে-নিচে ছোট চিহ্নকে হরকত বলে। হরকত থাকলে হরফের '
+        'আওয়াজ বদলে যায়। তিনটা হরকত: যবর, পেশ, যের।',
+    items: [
+      QaidaItem(arabic: 'بَ', label: 'বা — যবর', hint: 'উপরে দাগ: "আ" আওয়াজ, যেমন বা'),
+      QaidaItem(arabic: 'تَ', label: 'তা — যবর', hint: 'উপরে দাগ: "আ" আওয়াজ, যেমন তা'),
+      QaidaItem(arabic: 'كَ', label: 'কা — যবর', hint: 'উপরে দাগ: "আ" আওয়াজ, যেমন কা'),
+      QaidaItem(arabic: 'بُ', label: 'বু — পেশ', hint: 'উপরে পেশ: "উ" আওয়াজ, যেমন বু'),
+      QaidaItem(arabic: 'تُ', label: 'তু — পেশ', hint: 'উপরে পেশ: "উ" আওয়াজ, যেমন তু'),
+      QaidaItem(arabic: 'كُ', label: 'কু — পেশ', hint: 'উপরে পেশ: "উ" আওয়াজ, যেমন কু'),
+      QaidaItem(arabic: 'بِ', label: 'বি — যের', hint: 'নিচে দাগ: "ই" আওয়াজ, যেমন বি'),
+      QaidaItem(arabic: 'تِ', label: 'তি — যের', hint: 'নিচে দাগ: "ই" আওয়াজ, যেমন তি'),
+      QaidaItem(arabic: 'كِ', label: 'কি — যের', hint: 'নিচে দাগ: "ই" আওয়াজ, যেমন কি'),
+    ],
+    tip: 'মনে রাখবেন: যবর = আ, পেশ = উ, যের = ই।',
+  ),
+  QaidaLesson(
+    number: 3,
+    title: 'তানবিন',
+    subtitle: 'দুই যবর, দুই পেশ, দুই যের',
+    intro:
+        'একটা হরফে দুইটা হরকত থাকলে তাকে তানবিন বলে। তানবিন থাকলে '
+        'শেষে "ন" আওয়াজ আসে।',
+    items: [
+      QaidaItem(arabic: 'بً', label: 'বান — দুই যবর', hint: 'শেষে "ন": বান'),
+      QaidaItem(arabic: 'تً', label: 'তান — দুই যবর', hint: 'শেষে "ন": তান'),
+      QaidaItem(arabic: 'كً', label: 'কান — দুই যবর', hint: 'শেষে "ন": কান'),
+      QaidaItem(arabic: 'بٌ', label: 'বুন — দুই পেশ', hint: 'শেষে "ন": বুন'),
+      QaidaItem(arabic: 'تٌ', label: 'তুন — দুই পেশ', hint: 'শেষে "ন": তুন'),
+      QaidaItem(arabic: 'كٌ', label: 'কুন — দুই পেশ', hint: 'শেষে "ন": কুন'),
+      QaidaItem(arabic: 'بٍ', label: 'বিন — দুই যের', hint: 'শেষে "ন": বিন'),
+      QaidaItem(arabic: 'تٍ', label: 'তিন — দুই যের', hint: 'শেষে "ন": তিন'),
+      QaidaItem(arabic: 'كٍ', label: 'কিন — দুই যের', hint: 'শেষে "ন": কিন'),
+    ],
+    tip: 'মনে রাখবেন: তানবিন মানেই শেষে "ন" আওয়াজ — বান, বুন, বিন।',
+  ),
+  QaidaLesson(
+    number: 4,
+    title: 'সুকুন (জযম)',
+    subtitle: 'থেমে পড়া',
+    intro:
+        'হরফের উপরে ছোট গোল চিহ্নকে সুকুন বা জযম বলে। জযম থাকলে '
+        'হরফটা থেমে যায় — আগের হরফের সাথে মিলিয়ে একবারে পড়তে হয়।',
+    items: [
+      QaidaItem(arabic: 'أَبْ', label: 'আব্', hint: 'বা থেমে গেল: আব্'),
+      QaidaItem(arabic: 'أَتْ', label: 'আত্', hint: 'তা থেমে গেল: আত্'),
+      QaidaItem(arabic: 'أَنْ', label: 'আন্', hint: 'নূন থেমে গেল: আন্'),
+      QaidaItem(arabic: 'أَمْ', label: 'আম্', hint: 'মীম থেমে গেল: আম্'),
+      QaidaItem(arabic: 'أَكْ', label: 'আক্', hint: 'কাফ থেমে গেল: আক্'),
+      QaidaItem(arabic: 'أَسْ', label: 'আস্', hint: 'সীন থেমে গেল: আস্'),
+      QaidaItem(arabic: 'مِنْ', label: 'মিন', hint: 'মিন — "থেকে"'),
+      QaidaItem(arabic: 'عَنْ', label: 'আন', hint: 'আন — "হতে, থেকে"'),
+      QaidaItem(arabic: 'لَمْ', label: 'লাম', hint: 'লাম — "না" (অতীতে)'),
+    ],
+    tip: 'মনে রাখবেন: জযম মানে থামা — হরফটাকে আগের হরফের সাথে জড়িয়ে পড়ুন।',
+  ),
+  QaidaLesson(
+    number: 5,
+    title: 'শাদ্দাহ (তাশদিদ)',
+    subtitle: 'দুইবার পড়া',
+    intro:
+        'হরফের উপরে "w" আকৃতির চিহ্নকে শাদ্দাহ বা তাশদিদ বলে। '
+        'তাশদিদ থাকলে হরফটা দুইবার পড়তে হয় — একবার সুকুন দিয়ে, '
+        'একবার হরকত দিয়ে।',
+    items: [
+      QaidaItem(arabic: 'بَّ', label: 'ব্বা', hint: 'বা দুইবার: ব্ + বা'),
+      QaidaItem(arabic: 'تَّ', label: 'ত্তা', hint: 'তা দুইবার: ত্ + তা'),
+      QaidaItem(arabic: 'مَّ', label: 'ম্মা', hint: 'মীম দুইবার: ম্ + মা'),
+      QaidaItem(arabic: 'رَبّ', label: 'রব্ব', hint: 'বা দুইবার: রব্ব'),
+      QaidaItem(arabic: 'أَبّ', label: 'আব্ব', hint: 'বা দুইবার: আব্ব'),
+      QaidaItem(arabic: 'مُحَمَّد', label: 'মুহাম্মাদ', hint: 'মীম দুইবার: মুহাম্মাদ'),
+      QaidaItem(arabic: 'سُكَّر', label: 'সুক্কার', hint: 'কাফ দুইবার: সুক্কার (চিনি)'),
+      QaidaItem(arabic: 'عَلَّمَ', label: 'আল্লামা', hint: 'লাম দুইবার: আল্লামা (শেখালেন)'),
+      QaidaItem(arabic: 'إِنَّ', label: 'ইন্না', hint: 'নূন দুইবার: ইন্না (নিশ্চয়ই)'),
+    ],
+    tip: 'মনে রাখবেন: তাশদিদ মানে হরফটা জোর দিয়ে দুইবার — প্রথমটা থেমে, পরেরটা আওয়াজে।',
+  ),
+  QaidaLesson(
+    number: 6,
+    title: 'মাদ্দ',
+    subtitle: 'লম্বা করে টানা',
+    intro:
+        'মাদ্দ মানে টেনে পড়া। যবরের পরে আলিফ, পেশের পরে ওয়াও, '
+        'আর যেরের পরে ইয়া থাকলে এক আলিফ পরিমাণ (দুই হারকাত) টেনে পড়তে হয়।',
+    items: [
+      QaidaItem(arabic: 'بَا', label: 'বা— (আলিফ মাদ্দ)', hint: 'যবর + আলিফ: লম্বা করে বা'),
+      QaidaItem(arabic: 'تَا', label: 'তা— (আলিফ মাদ্দ)', hint: 'যবর + আলিফ: লম্বা করে তা'),
+      QaidaItem(arabic: 'كَا', label: 'কা— (আলিফ মাদ্দ)', hint: 'যবর + আলিফ: লম্বা করে কা'),
+      QaidaItem(arabic: 'بُو', label: 'বূ— (ওয়াও মাদ্দ)', hint: 'পেশ + ওয়াও: লম্বা করে বূ'),
+      QaidaItem(arabic: 'تُو', label: 'তূ— (ওয়াও মাদ্দ)', hint: 'পেশ + ওয়াও: লম্বা করে তূ'),
+      QaidaItem(arabic: 'كُو', label: 'কূ— (ওয়াও মাদ্দ)', hint: 'পেশ + ওয়াও: লম্বা করে কূ'),
+      QaidaItem(arabic: 'بِي', label: 'বী— (ইয়া মাদ্দ)', hint: 'যের + ইয়া: লম্বা করে বী'),
+      QaidaItem(arabic: 'تِي', label: 'তী— (ইয়া মাদ্দ)', hint: 'যের + ইয়া: লম্বা করে তী'),
+      QaidaItem(arabic: 'كِي', label: 'কী— (ইয়া মাদ্দ)', hint: 'যের + ইয়া: লম্বা করে কী'),
+    ],
+    tip: 'মনে রাখবেন: বা-বূ-বী — মাদ্দ ছাড়া ছোট, মাদ্দ থাকলে লম্বা করে টানুন।',
+  ),
+  QaidaLesson(
+    number: 7,
+    title: 'হরফ জোড়া দেওয়া',
+    subtitle: 'ছোট ছোট শব্দ পড়া',
+    intro:
+        'এবার হরফগুলো জোড়া দিয়ে শব্দ বানিয়ে পড়ুন। ডান দিক থেকে '
+        'বাম দিকে পড়তে হয়। ধীরে ধীরে প্রতিটা শব্দ পড়ুন।',
+    items: [
+      QaidaItem(arabic: 'كَتَبَ', label: 'কাতাবা', hint: 'অর্থ: সে লিখল'),
+      QaidaItem(arabic: 'قَلَم', label: 'কলম', hint: 'অর্থ: কলম'),
+      QaidaItem(arabic: 'كِتَاب', label: 'কিতাব', hint: 'অর্থ: বই'),
+      QaidaItem(arabic: 'بَيْت', label: 'বাইত', hint: 'অর্থ: বাড়ি, ঘর'),
+      QaidaItem(arabic: 'مَسْجِد', label: 'মাসজিদ', hint: 'অর্থ: মসজিদ'),
+      QaidaItem(arabic: 'سَلَام', label: 'সালাম', hint: 'অর্থ: শান্তি'),
+      QaidaItem(arabic: 'نُور', label: 'নূর', hint: 'অর্থ: আলো'),
+      QaidaItem(arabic: 'حَمْد', label: 'হামদ', hint: 'অর্থ: প্রশংসা'),
+      QaidaItem(arabic: 'رَحْمَة', label: 'রহমত', hint: 'অর্থ: দয়া'),
+    ],
+    tip: 'মনে রাখবেন: আরবি ডান দিক থেকে পড়তে হয় — প্রথম হরফ ডানদিকে।',
+  ),
+  QaidaLesson(
+    number: 8,
+    title: 'প্রথম তিলাওয়াত',
+    subtitle: 'সূরা পড়া শুরু',
+    intro:
+        'মাশাআল্লাহ! এবার আপনি আসল সূরা পড়তে পারবেন। নিচের সূরাগুলো '
+        'ট্যাপ করলে পড়ার পাতা খুলবে — আরবি আয়াত, বাংলা অর্থ আর আসল '
+        'কারির তিলাওয়াত শুনতে পারবেন। ছোট সূরা দিয়ে শুরু করুন।',
+    items: [
+      QaidaItem(
+        arabic: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
+        label: 'বিসমিল্লাহ',
+        hint: 'প্রতিটা কাজ শুরুতে পড়ুন',
+      ),
+    ],
+    tip: 'প্রতিদিন একটু একটু করে পড়ুন — আজ একটা সূরা, কাল আরেকটা। '
+        'তিলাওয়াত শুনে শুনে নিজে পড়ার চেষ্টা করুন।',
+    practiceSurahs: [
+      QaidaPracticeSurah(number: 1, banglaName: 'আল-ফাতিহা'),
+      QaidaPracticeSurah(number: 112, banglaName: 'আল-ইখলাস'),
+      QaidaPracticeSurah(number: 113, banglaName: 'আল-ফালাক'),
+      QaidaPracticeSurah(number: 114, banglaName: 'আন-নাস'),
+      QaidaPracticeSurah(number: 108, banglaName: 'আল-কাউসার'),
+      QaidaPracticeSurah(number: 109, banglaName: 'আল-কাফিরুন'),
+      QaidaPracticeSurah(number: 110, banglaName: 'আন-নাসর'),
+      QaidaPracticeSurah(number: 111, banglaName: 'আল-লাহাব'),
+    ],
+  ),
+];
