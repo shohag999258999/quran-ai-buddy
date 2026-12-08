@@ -1,1 +1,233 @@
-aW1wb3J0ICdkYXJ0OmFzeW5jJzsKaW1wb3J0ICdkYXJ0Om1hdGgnOwoKaW1wb3J0ICdwYWNrYWdlOm1hdGVyaWFsX3VpL21hdGVyaWFsX3VpLmRhcnQnOwoKaW1wb3J0ICcuLi9tb2RlbHMvc3VyYWguZGFydCc7CmltcG9ydCAnLi4vc2VydmljZXMvcXVyYW5fYXBpLmRhcnQnOwppbXBvcnQgJy4uL3NlcnZpY2VzL3NhYmFxX3NlcnZpY2UuZGFydCc7CmltcG9ydCAnLi4vc2VydmljZXMvc3RvcmFnZV9zZXJ2aWNlLmRhcnQnOwppbXBvcnQgJy4uL3RoZW1lLmRhcnQnOwoKLy8vIFF1aXo6ICLgpqrgprDgp4fgprAg4KaG4Kav4Ka84Ka+4KakIOCmleCngCIg4oCUIHNob3cgb25lIGF5YWgsIGFzayB3aGljaCBheWFoIGNvbWVzIG5leHQuCi8vLyBBbGwgYXlhaCB0ZXh0cyBjb21lIGZyb20gQWxRdXJhbiBDbG91ZDsgbm90aGluZyBpcyBpbnZlbnRlZC4KY2xhc3MgUXVpelNjcmVlbiBleHRlbmRzIFN0YXRlZnVsV2lkZ2V0IHsKICBjb25zdCBRdWl6U2NyZWVuKHtzdXBlci5rZXl9KTsKCiAgQG92ZXJyaWRlCiAgU3RhdGU8UXVpelNjcmVlbj4gY3JlYXRlU3RhdGUoKSA9PiBfUXVpelNjcmVlblN0YXRlKCk7Cn0KCmNsYXNzIF9RdWl6U2NyZWVuU3RhdGUgZXh0ZW5kcyBTdGF0ZTxRdWl6U2NyZWVuPiB7CiAgLy8vIFNob3J0IHN1cmFocyB0aGF0IHdvcmsgd2VsbCBmb3IgdGhlIHF1aXouCiAgc3RhdGljIGNvbnN0IExpc3Q8aW50PiBfcXVpelN1cmFocyA9IFsKICAgIDEsIDM2LCA1NSwgNjcsCiAgICAuLi5bNzgsIDc5LCA4MCwgODEsIDgyLCA4MywgODQsIDg1LCA4NiwgODcsIDg4LCA4OSwgOTAsIDkxLCA5MiwgOTMsIDk0LAogICAgICA5NSwgOTYsIDk3LCA5OCwgOTksIDEwMCwgMTAxLCAxMDIsIDEwMywgMTA0LCAxMDUsIDEwNiwgMTA3LCAxMDgsIDEwOSwKICAgICAgMTEwLCAxMTEsIDExMiwgMTEzLCAxMTRdLAogIF07CgogIFN1cmFoRGV0YWlsPyBfZGV0YWlsOwogIGludCBfYXlhaEluZGV4ID0gMDsKICBMaXN0PFN0cmluZz4gX29wdGlvbnMgPSBbXTsKICBTdHJpbmcgX2NvcnJlY3RBcmFiaWMgPSAnJzsKICBpbnQ/IF9zZWxlY3RlZEluZGV4OwogIGludCBfc2NvcmUgPSAwOwogIGludCBfdG90YWwgPSAwOwogIGludCBfYmVzdCA9IDA7CiAgYm9vbCBfbG9hZGluZyA9IHRydWU7CiAgU3RyaW5nPyBfZXJyb3I7CgogIEBvdmVycmlkZQogIHZvaWQgaW5pdFN0YXRlKCkgewogICAgc3VwZXIuaW5pdFN0YXRlKCk7CiAgICBfYmVzdCA9IFN0b3JhZ2VTZXJ2aWNlLmJlc3RRdWl6U2NvcmUoKTsKICAgIHVuYXdhaXRlZChfbG9hZFF1ZXN0aW9uKCkpOwogIH0KCiAgRnV0dXJlPHZvaWQ+IF9sb2FkUXVlc3Rpb24oKSBhc3luYyB7CiAgICBzZXRTdGF0ZSgoKSB7CiAgICAgIF9sb2FkaW5nID0gdHJ1ZTsKICAgICAgX2Vycm9yID0gbnVsbDsKICAgICAgX3NlbGVjdGVkSW5kZXggPSBudWxsOwogICAgfSk7CiAgICB0cnkgewogICAgICBmaW5hbCBybmQgPSBSYW5kb20oKTsKICAgICAgZmluYWwgc3VyYWhObyA9IF9xdWl6U3VyYWhzW3JuZC5uZXh0SW50KF9xdWl6U3VyYWhzLmxlbmd0aCldOwogICAgICBmaW5hbCBkZXRhaWwgPSBhd2FpdCBRdXJhbkFwaS5mZXRjaFN1cmFoKHN1cmFoTm8pOwogICAgICBmaW5hbCBpZHggPSBybmQubmV4dEludChkZXRhaWwuYXlhaHMubGVuZ3RoIC0gMSk7CiAgICAgIGZpbmFsIGN1cnJlbnQgPSBkZXRhaWwuYXlhaHNbaWR4XTsKICAgICAgZmluYWwgY29ycmVjdCA9IGRldGFpbC5heWFoc1tpZHggKyAxXTsKCiAgICAgIGZpbmFsIHBvb2wgPSBkZXRhaWwuYXlhaHMKICAgICAgICAgIC53aGVyZSgKICAgICAgICAgICAgKGEpID0+CiAgICAgICAgICAgICAgICBhLm51bWJlckluU3VyYWggIT0gY29ycmVjdC5udW1iZXJJblN1cmFoICYmCiAgICAgICAgICAgICAgICBhLm51bWJlckluU3VyYWggIT0gY3VycmVudC5udW1iZXJJblN1cmFoLAogICAgICAgICAgKQogICAgICAgICAgLm1hcCgoYSkgPT4gYS5hcmFiaWNUZXh0KQogICAgICAgICAgLnRvTGlzdCgpOwogICAgICAvLyBTaG9ydCBzdXJhaHMgKGUuZy4gMyBheWFocykgbWF5IG5vdCBoYXZlIDMgZGlzdHJhY3RvcnM7CiAgICAgIC8vIHRvcCB0aGUgcG9vbCB1cCBmcm9tIGFub3RoZXIgcmFuZG9tIHN1cmFoLgogICAgICB3aGlsZSAocG9vbC5sZW5ndGggPCAzKSB7CiAgICAgICAgZmluYWwgZXh0cmFObyA9IF9xdWl6U3VyYWhzW3JuZC5uZXh0SW50KF9xdWl6U3VyYWhzLmxlbmd0aCldOwogICAgICAgIGlmIChleHRyYU5vID09IHN1cmFoTm8pIGNvbnRpbnVlOwogICAgICAgIGZpbmFsIGV4dHJhID0gYXdhaXQgUXVyYW5BcGkuZmV0Y2hTdXJhaChleHRyYU5vKTsKICAgICAgICBmb3IgKGZpbmFsIGEgaW4gZXh0cmEuYXlhaHMpIHsKICAgICAgICAgIGlmICghcG9vbC5jb250YWlucyhhLmFyYWJpY1RleHQpKSBwb29sLmFkZChhLmFyYWJpY1RleHQpOwogICAgICAgICAgaWYgKHBvb2wubGVuZ3RoID49IDMpIGJyZWFrOwogICAgICAgIH0KICAgICAgfQogICAgICBwb29sLnNodWZmbGUocm5kKTsKICAgICAgZmluYWwgb3B0aW9ucyA9IFsuLi5wb29sLnRha2UoMyksIGNvcnJlY3QuYXJhYmljVGV4dF0uLnNodWZmbGUocm5kKTsKICAgICAgaWYgKCFtb3VudGVkKSByZXR1cm47CiAgICAgIHNldFN0YXRlKCgpIHsKICAgICAgICBfZGV0YWlsID0gZGV0YWlsOwogICAgICAgIF9heWFoSW5kZXggPSBpZHg7CiAgICAgICAgX29wdGlvbnMgPSBvcHRpb25zOwogICAgICAgIF9jb3JyZWN0QXJhYmljID0gY29ycmVjdC5hcmFiaWNUZXh0OwogICAgICAgIF9sb2FkaW5nID0gZmFsc2U7CiAgICAgIH0pOwogICAgfSBvbiBRdXJhbkFwaUV4Y2VwdGlvbiBjYXRjaCAoZSkgewogICAgICBpZiAoIW1vdW50ZWQpIHJldHVybjsKICAgICAgc2V0U3RhdGUoKCkgewogICAgICAgIF9lcnJvciA9IGUubWVzc2FnZTsKICAgICAgICBfbG9hZGluZyA9IGZhbHNlOwogICAgICB9KTsKICAgIH0KICB9CgogIHZvaWQgX2Fuc3dlcihpbnQgaW5kZXgpIHsKICAgIGlmIChfc2VsZWN0ZWRJbmRleCAhPSBudWxsKSByZXR1cm47CiAgICBmaW5hbCBpc0NvcnJlY3QgPSBfb3B0aW9uc1tpbmRleF0gPT0gX2NvcnJlY3RBcmFiaWM7CiAgICBzZXRTdGF0ZSgoKSB7CiAgICAgIF9zZWxlY3RlZEluZGV4ID0gaW5kZXg7CiAgICAgIF90b3RhbCsrOwogICAgICBpZiAoaXNDb3JyZWN0KSBfc2NvcmUrKzsKICAgICAgaWYgKF9zY29yZSA+IF9iZXN0KSB7CiAgICAgICAgX2Jlc3QgPSBfc2NvcmU7CiAgICAgICAgdW5hd2FpdGVkKFN0b3JhZ2VTZXJ2aWNlLnNldEJlc3RRdWl6U2NvcmUoX2Jlc3QpKTsKICAgICAgfQogICAgfSk7CiAgfQoKICBAb3ZlcnJpZGUKICBXaWRnZXQgYnVpbGQoQnVpbGRDb250ZXh0IGNvbnRleHQpIHsKICAgIHJldHVybiBTY2FmZm9sZCgKICAgICAgYXBwQmFyOiBBcHBCYXIodGl0bGU6IGNvbnN0IFRleHQoJ+CmleCngeCmh+CmnCDigJQg4Kaq4Kaw4KeH4KawIOCmhuCmr+CmvOCmvuCmpCDgppXgp4AnKSksCiAgICAgIGJvZHk6IF9sb2FkaW5nCiAgICAgICAgICA/IGNvbnN0IExvYWRpbmdWaWV3KG1lc3NhZ2U6ICfgpqrgp43gprDgprbgp43gpqgg4Kak4KeI4Kaw4Ka/IOCmueCmmuCnjeCmm+Cnh+KApicpCiAgICAgICAgICA6IF9lcnJvciAhPSBudWxsCiAgICAgICAgICAgICAgPyBFcnJvclZpZXcobWVzc2FnZTogX2Vycm9yISwgb25SZXRyeTogX2xvYWRRdWVzdGlvbikKICAgICAgICAgICAgICA6IF9idWlsZFF1aXooKSwKICAgICk7CiAgfQoKICBXaWRnZXQgX2J1aWxkUXVpeigpIHsKICAgIGZpbmFsIGRldGFpbCA9IF9kZXRhaWwhOwogICAgZmluYWwgY3VycmVudCA9IGRldGFpbC5heWFoc1tfYXlhaEluZGV4XTsKICAgIHJldHVybiBTaW5nbGVDaGlsZFNjcm9sbFZpZXcoCiAgICAgIHBhZGRpbmc6IGNvbnN0IEVkZ2VJbnNldHMuYWxsKDE2KSwKICAgICAgY2hpbGQ6IENvbHVtbigKICAgICAgICBjcm9zc0F4aXNBbGlnbm1lbnQ6IENyb3NzQXhpc0FsaWdubWVudC5zdHJldGNoLAogICAgICAgIGNoaWxkcmVuOiBbCiAgICAgICAgICBSb3coCiAgICAgICAgICAgIG1haW5BeGlzQWxpZ25tZW50OiBNYWluQXhpc0FsaWdubWVudC5zcGFjZUJldHdlZW4sCiAgICAgICAgICAgIGNoaWxkcmVuOiBbCiAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICfgprjgp43gppXgp4vgprA6ICR7U2FiYXFTZXJ2aWNlLnRvQm5EaWdpdHMoX3Njb3JlKX0vJHtTYWJhcVNlcnZpY2UudG9CbkRpZ2l0cyhfdG90YWwpfScsCiAgICAgICAgICAgICAgICBzdHlsZTogVGhlbWUub2YoY29udGV4dCkudGV4dFRoZW1lLnRpdGxlTWVkaXVtLAogICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICfgprjgp4fgprDgpr46ICR7U2FiYXFTZXJ2aWNlLnRvQm5EaWdpdHMoX2Jlc3QpfScsCiAgICAgICAgICAgICAgICBzdHlsZTogVGhlbWUub2YoY29udGV4dCkudGV4dFRoZW1lLnRpdGxlTWVkaXVtLAogICAgICAgICAgICAgICksCiAgICAgICAgICAgIF0sCiAgICAgICAgICApLAogICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiAxNiksCiAgICAgICAgICBDYXJkKAogICAgICAgICAgICBjaGlsZDogUGFkZGluZygKICAgICAgICAgICAgICBwYWRkaW5nOiBjb25zdCBFZGdlSW5zZXRzLmFsbCgxNiksCiAgICAgICAgICAgICAgY2hpbGQ6IENvbHVtbigKICAgICAgICAgICAgICAgIGNyb3NzQXhpc0FsaWdubWVudDogQ3Jvc3NBeGlzQWxpZ25tZW50LnN0cmV0Y2gsCiAgICAgICAgICAgICAgICBjaGlsZHJlbjogWwogICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICfgprjgp4LgprDgpr4gJHtkZXRhaWwuaW5mby5iYW5nbGFOYW1lfSDigJQg4KaG4Kav4Ka84Ka+4KakICR7U2FiYXFTZXJ2aWNlLnRvQm5EaWdpdHMoY3VycmVudC5udW1iZXJJblN1cmFoKX0nLAogICAgICAgICAgICAgICAgICAgIHN0eWxlOiBUaGVtZS5vZihjb250ZXh0KS50ZXh0VGhlbWUudGl0bGVNZWRpdW0sCiAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogMTApLAogICAgICAgICAgICAgICAgICBEaXJlY3Rpb25hbGl0eSgKICAgICAgICAgICAgICAgICAgICB0ZXh0RGlyZWN0aW9uOiBUZXh0RGlyZWN0aW9uLnJ0bCwKICAgICAgICAgICAgICAgICAgICBjaGlsZDogVGV4dCgKICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnQuYXJhYmljVGV4dCwKICAgICAgICAgICAgICAgICAgICAgIHRleHRBbGlnbjogVGV4dEFsaWduLnJpZ2h0LAogICAgICAgICAgICAgICAgICAgICAgc3R5bGU6IGNvbnN0IFRleHRTdHlsZShmb250U2l6ZTogMjYsIGhlaWdodDogMS45KSwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICBjb25zdCBTaXplZEJveChoZWlnaHQ6IDEwKSwKICAgICAgICAgICAgICAgICAgVGV4dChjdXJyZW50LmJhbmdsYVRleHQsIHN0eWxlOiBjb25zdCBUZXh0U3R5bGUoZm9udFNpemU6IDE4KSksCiAgICAgICAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogMTQpLAogICAgICAgICAgICAgICAgICBjb25zdCBUZXh0KAogICAgICAgICAgICAgICAgICAgICfgpo/gpocg4KaG4Kav4Ka84Ka+4Kak4KeH4KawIOCmquCmsOCnh+CmsCDgpobgpq/gprzgpr7gpqQg4KaV4KeL4Kao4Kaf4Ka/PycsCiAgICAgICAgICAgICAgICAgICAgc3R5bGU6IFRleHRTdHlsZShmb250U2l6ZTogMjAsIGZvbnRXZWlnaHQ6IEZvbnRXZWlnaHQuYm9sZCksCiAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBdLAogICAgICAgICAgICAgICksCiAgICAgICAgICAgICksCiAgICAgICAgICApLAogICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiAxMiksCiAgICAgICAgICAuLi5fb3B0aW9ucy5hc01hcCgpLmVudHJpZXMubWFwKChlbnRyeSkgewogICAgICAgICAgICBmaW5hbCBpbmRleCA9IGVudHJ5LmtleTsKICAgICAgICAgICAgZmluYWwgb3B0aW9uID0gZW50cnkudmFsdWU7CiAgICAgICAgICAgIENvbG9yPyBiZzsKICAgICAgICAgICAgaWYgKF9zZWxlY3RlZEluZGV4ICE9IG51bGwpIHsKICAgICAgICAgICAgICBpZiAob3B0aW9uID09IF9jb3JyZWN0QXJhYmljKSB7CiAgICAgICAgICAgICAgICBiZyA9IEFwcENvbG9ycy5ncmVlbjsKICAgICAgICAgICAgICB9IGVsc2UgaWYgKGluZGV4ID09IF9zZWxlY3RlZEluZGV4KSB7CiAgICAgICAgICAgICAgICBiZyA9IEFwcENvbG9ycy5kYW5nZXI7CiAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBQYWRkaW5nKAogICAgICAgICAgICAgIHBhZGRpbmc6IGNvbnN0IEVkZ2VJbnNldHMub25seShib3R0b206IDEwKSwKICAgICAgICAgICAgICBjaGlsZDogU2l6ZWRCb3goCiAgICAgICAgICAgICAgICB3aWR0aDogZG91YmxlLmluZmluaXR5LAogICAgICAgICAgICAgICAgY2hpbGQ6IEVsZXZhdGVkQnV0dG9uKAogICAgICAgICAgICAgICAgICBzdHlsZTogYmcgPT0gbnVsbAogICAgICAgICAgICAgICAgICAgICAgPyBudWxsCiAgICAgICAgICAgICAgICAgICAgICA6IEVsZXZhdGVkQnV0dG9uLnN0eWxlRnJvbShiYWNrZ3JvdW5kQ29sb3I6IGJnKSwKICAgICAgICAgICAgICAgICAgb25QcmVzc2VkOiAoKSA9PiBfYW5zd2VyKGluZGV4KSwKICAgICAgICAgICAgICAgICAgY2hpbGQ6IFBhZGRpbmcoCiAgICAgICAgICAgICAgICAgICAgcGFkZGluZzogY29uc3QgRWRnZUluc2V0cy5zeW1tZXRyaWModmVydGljYWw6IDgpLAogICAgICAgICAgICAgICAgICAgIGNoaWxkOiBEaXJlY3Rpb25hbGl0eSgKICAgICAgICAgICAgICAgICAgICAgIHRleHREaXJlY3Rpb246IFRleHREaXJlY3Rpb24ucnRsLAogICAgICAgICAgICAgICAgICAgICAgY2hpbGQ6IFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgIG9wdGlvbiwKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dEFsaWduOiBUZXh0QWxpZ24ucmlnaHQsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiBjb25zdCBUZXh0U3R5bGUoZm9udFNpemU6IDIxLCBoZWlnaHQ6IDEuOCksCiAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICksCiAgICAgICAgICAgICk7CiAgICAgICAgICB9KSwKICAgICAgICAgIGlmIChfc2VsZWN0ZWRJbmRleCAhPSBudWxsKSAuLi5bCiAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogOCksCiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgX29wdGlvbnNbX3NlbGVjdGVkSW5kZXghXSA9PSBfY29ycmVjdEFyYWJpYwogICAgICAgICAgICAgICAgICA/ICfgpq7gpr7gprbgpr7gpobgprLgp43gprLgpr7gprkhIOCmuOCmoOCmv+CmlSDgpongpqTgp43gpqTgprDgpaQnCiAgICAgICAgICAgICAgICAgIDogJ+CmuOCmoOCmv+CmlSDgpongpqTgp43gpqTgprDgpp/gpr8g4Ka44Kas4KeB4KacIOCmsOCmmeCnhyDgpqbgp4fgppbgpr7gpqjgp4sg4Ka54Kav4Ka84KeH4Kab4KeH4KWkIOCmhuCmrOCmvuCmsCDgpprgp4fgprfgp43gpp/gpr4g4KaV4Kaw4KeB4Kao4KWkJywKICAgICAgICAgICAgICB0ZXh0QWxpZ246IFRleHRBbGlnbi5jZW50ZXIsCiAgICAgICAgICAgICAgc3R5bGU6IGNvbnN0IFRleHRTdHlsZShmb250U2l6ZTogMTksIGZvbnRXZWlnaHQ6IEZvbnRXZWlnaHQuYm9sZCksCiAgICAgICAgICAgICksCiAgICAgICAgICAgIGNvbnN0IFNpemVkQm94KGhlaWdodDogMTYpLAogICAgICAgICAgICBFbGV2YXRlZEJ1dHRvbigKICAgICAgICAgICAgICBvblByZXNzZWQ6IF9sb2FkUXVlc3Rpb24sCiAgICAgICAgICAgICAgY2hpbGQ6IGNvbnN0IFRleHQoJ+CmquCmsOCnh+CmsCDgpqrgp43gprDgprbgp43gpqgnKSwKICAgICAgICAgICAgKSwKICAgICAgICAgIF0sCiAgICAgICAgXSwKICAgICAgKSwKICAgICk7CiAgfQp9Cg==
+import 'dart:async';
+import 'dart:math';
+
+import 'package:material_ui/material_ui.dart';
+
+import '../models/surah.dart';
+import '../services/quran_api.dart';
+import '../services/sabaq_service.dart';
+import '../services/storage_service.dart';
+import '../theme.dart';
+
+/// Quiz: "পরের আয়াত কী" — show one ayah, ask which ayah comes next.
+/// All ayah texts come from AlQuran Cloud; nothing is invented.
+class QuizScreen extends StatefulWidget {
+  const QuizScreen({super.key});
+
+  @override
+  State<QuizScreen> createState() => _QuizScreenState();
+}
+
+class _QuizScreenState extends State<QuizScreen> {
+  /// Short surahs that work well for the quiz.
+  static const List<int> _quizSurahs = [
+    1, 36, 55, 67,
+    ...[78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94,
+      95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109,
+      110, 111, 112, 113, 114],
+  ];
+
+  SurahDetail? _detail;
+  int _ayahIndex = 0;
+  List<String> _options = [];
+  String _correctArabic = '';
+  int? _selectedIndex;
+  int _score = 0;
+  int _total = 0;
+  int _best = 0;
+  bool _loading = true;
+  String? _error;
+
+  @override
+  void initState() {
+    super.initState();
+    _best = StorageService.bestQuizScore();
+    unawaited(_loadQuestion());
+  }
+
+  Future<void> _loadQuestion() async {
+    setState(() {
+      _loading = true;
+      _error = null;
+      _selectedIndex = null;
+    });
+    try {
+      final rnd = Random();
+      final surahNo = _quizSurahs[rnd.nextInt(_quizSurahs.length)];
+      final detail = await QuranApi.fetchSurah(surahNo);
+      final idx = rnd.nextInt(detail.ayahs.length - 1);
+      final current = detail.ayahs[idx];
+      final correct = detail.ayahs[idx + 1];
+
+      final pool = detail.ayahs
+          .where(
+            (a) =>
+                a.numberInSurah != correct.numberInSurah &&
+                a.numberInSurah != current.numberInSurah,
+          )
+          .map((a) => a.arabicText)
+          .toList();
+      // Short surahs (e.g. 3 ayahs) may not have 3 distractors;
+      // top the pool up from another random surah.
+      while (pool.length < 3) {
+        final extraNo = _quizSurahs[rnd.nextInt(_quizSurahs.length)];
+        if (extraNo == surahNo) continue;
+        final extra = await QuranApi.fetchSurah(extraNo);
+        for (final a in extra.ayahs) {
+          if (!pool.contains(a.arabicText)) pool.add(a.arabicText);
+          if (pool.length >= 3) break;
+        }
+      }
+      pool.shuffle(rnd);
+      final options = [...pool.take(3), correct.arabicText]..shuffle(rnd);
+      if (!mounted) return;
+      setState(() {
+        _detail = detail;
+        _ayahIndex = idx;
+        _options = options;
+        _correctArabic = correct.arabicText;
+        _loading = false;
+      });
+    } on QuranApiException catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _error = e.message;
+        _loading = false;
+      });
+    }
+  }
+
+  void _answer(int index) {
+    if (_selectedIndex != null) return;
+    final isCorrect = _options[index] == _correctArabic;
+    setState(() {
+      _selectedIndex = index;
+      _total++;
+      if (isCorrect) _score++;
+      if (_score > _best) {
+        _best = _score;
+        unawaited(StorageService.setBestQuizScore(_best));
+      }
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('কুইজ — পরের আয়াত কী')),
+      body: _loading
+          ? const LoadingView(message: 'প্রশ্ন তৈরি হচ্ছে…')
+          : _error != null
+              ? ErrorView(message: _error!, onRetry: _loadQuestion)
+              : _buildQuiz(),
+    );
+  }
+
+  Widget _buildQuiz() {
+    final detail = _detail!;
+    final current = detail.ayahs[_ayahIndex];
+    return SingleChildScrollView(
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Text(
+                'স্কোর: ${SabaqService.toBnDigits(_score)}/${SabaqService.toBnDigits(_total)}',
+                style: Theme.of(context).textTheme.titleMedium,
+              ),
+              Text(
+                'সেরা: ${SabaqService.toBnDigits(_best)}',
+                style: Theme.of(context).textTheme.titleMedium,
+              ),
+            ],
+          ),
+          const SizedBox(height: 16),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(
+                    'সূরা ${detail.info.banglaName} — আয়াত ${SabaqService.toBnDigits(current.numberInSurah)}',
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
+                  const SizedBox(height: 10),
+                  Directionality(
+                    textDirection: TextDirection.rtl,
+                    child: Text(
+                      current.arabicText,
+                      textAlign: TextAlign.right,
+                      style: const TextStyle(fontSize: 26, height: 1.9),
+                    ),
+                  ),
+                  const SizedBox(height: 10),
+                  Text(current.banglaText, style: const TextStyle(fontSize: 18)),
+                  const SizedBox(height: 14),
+                  const Text(
+                    'এই আয়াতের পরের আয়াত কোনটি?',
+                    style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          ..._options.asMap().entries.map((entry) {
+            final index = entry.key;
+            final option = entry.value;
+            Color? bg;
+            if (_selectedIndex != null) {
+              if (option == _correctArabic) {
+                bg = AppColors.green;
+              } else if (index == _selectedIndex) {
+                bg = AppColors.danger;
+              }
+            }
+            return Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: SizedBox(
+                width: double.infinity,
+                child: ElevatedButton(
+                  style: bg == null
+                      ? null
+                      : ElevatedButton.styleFrom(backgroundColor: bg),
+                  onPressed: () => _answer(index),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(vertical: 8),
+                    child: Directionality(
+                      textDirection: TextDirection.rtl,
+                      child: Text(
+                        option,
+                        textAlign: TextAlign.right,
+                        style: const TextStyle(fontSize: 21, height: 1.8),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            );
+          }),
+          if (_selectedIndex != null) ...[
+            const SizedBox(height: 8),
+            Text(
+              _options[_selectedIndex!] == _correctArabic
+                  ? 'মাশাআল্লাহ! সঠিক উত্তর।'
+                  : 'সঠিক উত্তরটি সবুজ রঙে দেখানো হয়েছে। আবার চেষ্টা করুন।',
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
+            ),
+            const SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: _loadQuestion,
+              child: const Text('পরের প্রশ্ন'),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
