@@ -1,1 +1,51 @@
-cGx1Z2lucyB7CiAgICBpZCgiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iKQogICAgLy8gVGhlIEZsdXR0ZXIgR3JhZGxlIFBsdWdpbiBtdXN0IGJlIGFwcGxpZWQgYWZ0ZXIgdGhlIEFuZHJvaWQgYW5kIEtvdGxpbiBHcmFkbGUgcGx1Z2lucy4KICAgIGlkKCJkZXYuZmx1dHRlci5mbHV0dGVyLWdyYWRsZS1wbHVnaW4iKQp9CgphbmRyb2lkIHsKICAgIC8vIE5PVEU6IHRoaXMgcGFja2FnZSBuYW1lIGlzIFBST1BPU0VELCBub3QgcmVnaXN0ZXJlZCBhbnl3aGVyZS4KICAgIC8vIEl0IGJlY29tZXMgcGVybWFuZW50IHRoZSBmaXJzdCB0aW1lIHRoZSBhcHAgaXMgcHVibGlzaGVkLgogICAgbmFtZXNwYWNlID0gImNvbS5xdXJhbmJ1ZGR5LmFwcCIKICAgIC8vIGZsdXR0ZXJfbG9jYWxfbm90aWZpY2F0aW9ucyAyMy54IGFuZCBhbmRyb2lkeC5jb3JlIDEuMTkgcmVxdWlyZQogICAgLy8gY29tcGlsZVNkayAzNysgKEZsdXR0ZXIgMy41MCBkZWZhdWx0cyB0byAzNikuCiAgICBjb21waWxlU2RrID0gMzcKICAgIG5ka1ZlcnNpb24gPSBmbHV0dGVyLm5ka1ZlcnNpb24KCiAgICBjb21waWxlT3B0aW9ucyB7CiAgICAgICAgc291cmNlQ29tcGF0aWJpbGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTcKICAgICAgICB0YXJnZXRDb21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xNwogICAgICAgIC8vIFJlcXVpcmVkIGJ5IGZsdXR0ZXJfbG9jYWxfbm90aWZpY2F0aW9ucyAoSmF2YSA4KyBBUElzIG9uIG9sZCBkZXZpY2VzKS4KICAgICAgICBpc0NvcmVMaWJyYXJ5RGVzdWdhcmluZ0VuYWJsZWQgPSB0cnVlCiAgICB9CgogICAgZGVmYXVsdENvbmZpZyB7CiAgICAgICAgYXBwbGljYXRpb25JZCA9ICJjb20ucXVyYW5idWRkeS5hcHAiCiAgICAgICAgbWluU2RrID0gZmx1dHRlci5taW5TZGtWZXJzaW9uCiAgICAgICAgdGFyZ2V0U2RrID0gZmx1dHRlci50YXJnZXRTZGtWZXJzaW9uCiAgICAgICAgdmVyc2lvbkNvZGUgPSBmbHV0dGVyLnZlcnNpb25Db2RlCiAgICAgICAgdmVyc2lvbk5hbWUgPSBmbHV0dGVyLnZlcnNpb25OYW1lCiAgICB9CgogICAgYnVpbGRUeXBlcyB7CiAgICAgICAgcmVsZWFzZSB7CiAgICAgICAgICAgIC8vIFNpZ25pbmcgd2l0aCB0aGUgZGVidWcga2V5cyBmb3Igbm93LCBzbyBgZmx1dHRlciBydW4gLS1yZWxlYXNlYCB3b3Jrcy4KICAgICAgICAgICAgc2lnbmluZ0NvbmZpZyA9IHNpZ25pbmdDb25maWdzLmdldEJ5TmFtZSgiZGVidWciKQogICAgICAgIH0KICAgIH0KfQoKa290bGluIHsKICAgIGNvbXBpbGVyT3B0aW9ucyB7CiAgICAgICAganZtVGFyZ2V0ID0gb3JnLmpldGJyYWlucy5rb3RsaW4uZ3JhZGxlLmRzbC5Kdm1UYXJnZXQuSlZNXzE3CiAgICB9Cn0KCmZsdXR0ZXIgewogICAgc291cmNlID0gIi4uLy4uIgp9CgpkZXBlbmRlbmNpZXMgewogICAgY29yZUxpYnJhcnlEZXN1Z2FyaW5nKCJjb20uYW5kcm9pZC50b29sczpkZXN1Z2FyX2pka19saWJzOjIuMS41IikKfQo=
+plugins {
+    id("com.android.application")
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id("dev.flutter.flutter-gradle-plugin")
+}
+
+android {
+    // NOTE: this package name is PROPOSED, not registered anywhere.
+    // It becomes permanent the first time the app is published.
+    namespace = "com.quranbuddy.app"
+    // flutter_local_notifications 23.x and androidx.core 1.19 require
+    // compileSdk 37+ (Flutter 3.50 defaults to 36).
+    compileSdk = 37
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+        // Required by flutter_local_notifications (Java 8+ APIs on old devices).
+        isCoreLibraryDesugaringEnabled = true
+    }
+
+    defaultConfig {
+        applicationId = "com.quranbuddy.app"
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    buildTypes {
+        release {
+            // Signing with the debug keys for now, so `flutter run --release` works.
+            signingConfig = signingConfigs.getByName("debug")
+        }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
+}
