@@ -1,1 +1,44 @@
-Ly8vIERhdGEgbW9kZWxzIGZvciBRdXJhbiBjb250ZW50LiBUaGUgYXBwIG5ldmVyIGludmVudHMgUXVyYW4gdGV4dDoKLy8vIEFyYWJpYywgQmFuZ2xhIHRyYW5zbGF0aW9uIGFuZCBhdWRpbyBVUkxzIGFsbCBjb21lIGZyb20gQWxRdXJhbiBDbG91ZAovLy8gKGh0dHBzOi8vYXBpLmFscXVyYW4uY2xvdWQvdjEpIGF0IHJ1biB0aW1lLgpsaWJyYXJ5OwoKY2xhc3MgU3VyYWhJbmZvIHsKICBmaW5hbCBpbnQgbnVtYmVyOwogIGZpbmFsIFN0cmluZyBiYW5nbGFOYW1lOwogIGZpbmFsIFN0cmluZyBlbmdsaXNoTmFtZTsKICBmaW5hbCBpbnQgYXlhaENvdW50OwoKICBjb25zdCBTdXJhaEluZm8oewogICAgcmVxdWlyZWQgdGhpcy5udW1iZXIsCiAgICByZXF1aXJlZCB0aGlzLmJhbmdsYU5hbWUsCiAgICByZXF1aXJlZCB0aGlzLmVuZ2xpc2hOYW1lLAogICAgcmVxdWlyZWQgdGhpcy5heWFoQ291bnQsCiAgfSk7Cn0KCmNsYXNzIEF5YWggewogIC8vLyBHbG9iYWwgYXlhaCBudW1iZXIgaW4gdGhlIHdob2xlIFF1cmFuICgxLi42MjM2KS4KICBmaW5hbCBpbnQgbnVtYmVyOwogIGZpbmFsIGludCBudW1iZXJJblN1cmFoOwogIGZpbmFsIFN0cmluZyBhcmFiaWNUZXh0OwogIGZpbmFsIFN0cmluZyBiYW5nbGFUZXh0OwoKICAvLy8gRGlyZWN0IE1QMyBVUkwgb2YgdGhpcyBheWFoIHJlY2l0ZWQgYnkgdGhlIGNob3NlbiByZWFsIHFhcmkuCiAgZmluYWwgU3RyaW5nIGF1ZGlvVXJsOwoKICBjb25zdCBBeWFoKHsKICAgIHJlcXVpcmVkIHRoaXMubnVtYmVyLAogICAgcmVxdWlyZWQgdGhpcy5udW1iZXJJblN1cmFoLAogICAgcmVxdWlyZWQgdGhpcy5hcmFiaWNUZXh0LAogICAgcmVxdWlyZWQgdGhpcy5iYW5nbGFUZXh0LAogICAgcmVxdWlyZWQgdGhpcy5hdWRpb1VybCwKICB9KTsKfQoKY2xhc3MgU3VyYWhEZXRhaWwgewogIGZpbmFsIFN1cmFoSW5mbyBpbmZvOwogIGZpbmFsIExpc3Q8QXlhaD4gYXlhaHM7CgogIGNvbnN0IFN1cmFoRGV0YWlsKHtyZXF1aXJlZCB0aGlzLmluZm8sIHJlcXVpcmVkIHRoaXMuYXlhaHN9KTsKfQo=
+/// Data models for Quran content. The app never invents Quran text:
+/// Arabic, Bangla translation and audio URLs all come from AlQuran Cloud
+/// (https://api.alquran.cloud/v1) at run time.
+library;
+
+class SurahInfo {
+  final int number;
+  final String banglaName;
+  final String englishName;
+  final int ayahCount;
+
+  const SurahInfo({
+    required this.number,
+    required this.banglaName,
+    required this.englishName,
+    required this.ayahCount,
+  });
+}
+
+class Ayah {
+  /// Global ayah number in the whole Quran (1..6236).
+  final int number;
+  final int numberInSurah;
+  final String arabicText;
+  final String banglaText;
+
+  /// Direct MP3 URL of this ayah recited by the chosen real qari.
+  final String audioUrl;
+
+  const Ayah({
+    required this.number,
+    required this.numberInSurah,
+    required this.arabicText,
+    required this.banglaText,
+    required this.audioUrl,
+  });
+}
+
+class SurahDetail {
+  final SurahInfo info;
+  final List<Ayah> ayahs;
+
+  const SurahDetail({required this.info, required this.ayahs});
+}
