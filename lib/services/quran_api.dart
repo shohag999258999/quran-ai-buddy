@@ -1,1 +1,96 @@
-aW1wb3J0ICdkYXJ0OmNvbnZlcnQnOwoKaW1wb3J0ICdwYWNrYWdlOmh0dHAvaHR0cC5kYXJ0JyBhcyBodHRwOwoKaW1wb3J0ICcuLi9kYXRhL3N1cmFoX2xpc3QuZGFydCc7CmltcG9ydCAnLi4vbW9kZWxzL3N1cmFoLmRhcnQnOwoKLy8vIEFsUXVyYW4gQ2xvdWQgY2xpZW50IChodHRwczovL2FwaS5hbHF1cmFuLmNsb3VkL3YxIOKAlCBmcmVlLCBubyBBUEkga2V5KS4KLy8vCi8vLyBWZXJpZmllZCBsaXZlIG9uIDIwMjYtMTItMDg6Ci8vLyAtIEdFVCAvdjEvc3VyYWgvMTEyIC0+IDIwMCAoQXJhYmljIHRleHQpCi8vLyAtIEdFVCAvdjEvc3VyYWgvMTEyL2JuLmJlbmdhbGkgLT4gMjAwIChCYW5nbGEgdHJhbnNsYXRpb24pCi8vLyAtIEdFVCAvdjEvc3VyYWgvMTEyL2FyLmFsYWZhc3kgLT4gMjAwIChhdWRpbyBVUkxzKQovLy8gTk9URTogdGhlIGVkaXRpb24gZ29lcyBkaXJlY3RseSBpbiB0aGUgcGF0aCAoL3N1cmFoLzExMi9ibi5iZW5nYWxpKSwKLy8vIE5PVCBhcyAvc3VyYWgvMTEyL2VkaXRpb24vYm4uYmVuZ2FsaSAodGhhdCByZXR1cm5zIDQwNCkuCmNsYXNzIFF1cmFuQXBpRXhjZXB0aW9uIGltcGxlbWVudHMgRXhjZXB0aW9uIHsKICBmaW5hbCBTdHJpbmcgbWVzc2FnZTsKICBjb25zdCBRdXJhbkFwaUV4Y2VwdGlvbih0aGlzLm1lc3NhZ2UpOwoKICBAb3ZlcnJpZGUKICBTdHJpbmcgdG9TdHJpbmcoKSA9PiBtZXNzYWdlOwp9CgpjbGFzcyBRdXJhbkFwaSB7CiAgc3RhdGljIGNvbnN0IFN0cmluZyBfYmFzZSA9ICdodHRwczovL2FwaS5hbHF1cmFuLmNsb3VkL3YxJzsKICBzdGF0aWMgY29uc3QgRHVyYXRpb24gX3RpbWVvdXQgPSBEdXJhdGlvbihzZWNvbmRzOiAyMCk7CgogIC8vLyBGZXRjaCBvbmUgc3VyYWg6IEFyYWJpYyB0ZXh0ICsgQmFuZ2xhIHRyYW5zbGF0aW9uICsgcGVyLWF5YWggYXVkaW8KICAvLy8gVVJMcyBmb3IgW3FhcmlJZF0uIFRocm93cyBbUXVyYW5BcGlFeGNlcHRpb25dIHdpdGggYSBCYW5nbGEgbWVzc2FnZQogIC8vLyBvbiBhbnkgZmFpbHVyZSAobm8gbmV0d29yaywgc2VydmVyIGVycm9yLCBtaXNtYXRjaGVkIGRhdGEpLgogIHN0YXRpYyBGdXR1cmU8U3VyYWhEZXRhaWw+IGZldGNoU3VyYWgoCiAgICBpbnQgbnVtYmVyLCB7CiAgICBTdHJpbmcgcWFyaUlkID0gJ2FyLmFsYWZhc3knLAogIH0pIGFzeW5jIHsKICAgIGZpbmFsIFN1cmFoSW5mbyBpbmZvID0ga1N1cmFocy5maXJzdFdoZXJlKChzKSA9PiBzLm51bWJlciA9PSBudW1iZXIpOwogICAgdHJ5IHsKICAgICAgZmluYWwgcmVzcG9uc2VzID0gYXdhaXQgRnV0dXJlLndhaXQoWwogICAgICAgIGh0dHAuZ2V0KFVyaS5wYXJzZSgnJF9iYXNlL3N1cmFoLyRudW1iZXInKSkudGltZW91dChfdGltZW91dCksCiAgICAgICAgaHR0cAogICAgICAgICAgICAuZ2V0KFVyaS5wYXJzZSgnJF9iYXNlL3N1cmFoLyRudW1iZXIvYm4uYmVuZ2FsaScpKQogICAgICAgICAgICAudGltZW91dChfdGltZW91dCksCiAgICAgICAgaHR0cC5nZXQoVXJpLnBhcnNlKCckX2Jhc2Uvc3VyYWgvJG51bWJlci8kcWFyaUlkJykpLnRpbWVvdXQoX3RpbWVvdXQpLAogICAgICBdKTsKICAgICAgZm9yIChmaW5hbCByIGluIHJlc3BvbnNlcykgewogICAgICAgIGlmIChyLnN0YXR1c0NvZGUgIT0gMjAwKSB7CiAgICAgICAgICB0aHJvdyBRdXJhbkFwaUV4Y2VwdGlvbigKICAgICAgICAgICAgJ+CmuOCnguCmsOCmvuCmsCDgpqTgpqXgp43gpq8g4KaG4Kao4Ka+IOCmr+CmvuCmr+CmvOCmqOCmvyAo4Ka44Ka+4Kaw4KeN4Kat4Ka+4KawICR7ci5zdGF0dXNDb2RlfSngpaQg4KaH4Kao4KeN4Kaf4Ka+4Kaw4Kao4KeH4KafIOCmpuCnh+CmluCnhyDgpobgpqzgpr7gprAg4Kaa4KeH4Ka34KeN4Kaf4Ka+IOCmleCmsOCngeCmqOClpCcsCiAgICAgICAgICApOwogICAgICAgIH0KICAgICAgfQogICAgICBmaW5hbCBhcmFiaWMgPQogICAgICAgICAgKGpzb25EZWNvZGUocmVzcG9uc2VzWzBdLmJvZHkpIGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+KVsnZGF0YSddCiAgICAgICAgICAgICAgYXMgTWFwPFN0cmluZywgZHluYW1pYz47CiAgICAgIGZpbmFsIGJhbmdsYSA9CiAgICAgICAgICAoanNvbkRlY29kZShyZXNwb25zZXNbMV0uYm9keSkgYXMgTWFwPFN0cmluZywgZHluYW1pYz4pWydkYXRhJ10KICAgICAgICAgICAgICBhcyBNYXA8U3RyaW5nLCBkeW5hbWljPjsKICAgICAgZmluYWwgYXVkaW8gPQogICAgICAgICAgKGpzb25EZWNvZGUocmVzcG9uc2VzWzJdLmJvZHkpIGFzIE1hcDxTdHJpbmcsIGR5bmFtaWM+KVsnZGF0YSddCiAgICAgICAgICAgICAgYXMgTWFwPFN0cmluZywgZHluYW1pYz47CgogICAgICBmaW5hbCBhcmFiaWNBeWFocyA9CiAgICAgICAgICAoYXJhYmljWydheWFocyddIGFzIExpc3QpLmNhc3Q8TWFwPFN0cmluZywgZHluYW1pYz4+KCk7CiAgICAgIGZpbmFsIGJhbmdsYUF5YWhzID0KICAgICAgICAgIChiYW5nbGFbJ2F5YWhzJ10gYXMgTGlzdCkuY2FzdDxNYXA8U3RyaW5nLCBkeW5hbWljPj4oKTsKICAgICAgZmluYWwgYXVkaW9BeWFocyA9CiAgICAgICAgICAoYXVkaW9bJ2F5YWhzJ10gYXMgTGlzdCkuY2FzdDxNYXA8U3RyaW5nLCBkeW5hbWljPj4oKTsKCiAgICAgIGlmIChhcmFiaWNBeWFocy5sZW5ndGggIT0gYmFuZ2xhQXlhaHMubGVuZ3RoIHx8CiAgICAgICAgICBhcmFiaWNBeWFocy5sZW5ndGggIT0gYXVkaW9BeWFocy5sZW5ndGgpIHsKICAgICAgICB0aHJvdyBjb25zdCBRdXJhbkFwaUV4Y2VwdGlvbigKICAgICAgICAgICfgprjgp4LgprDgpr7gprAg4Kak4Kal4KeN4KavIOCmruCnh+CmsuCnh+CmqOCmv+ClpCDgpobgpqzgpr7gprAg4Kaa4KeH4Ka34KeN4Kaf4Ka+IOCmleCmsOCngeCmqOClpCcsCiAgICAgICAgKTsKICAgICAgfQoKICAgICAgZmluYWwgYXlhaHMgPSA8QXlhaD5bXTsKICAgICAgZm9yICh2YXIgaSA9IDA7IGkgPCBhcmFiaWNBeWFocy5sZW5ndGg7IGkrKykgewogICAgICAgIGF5YWhzLmFkZCgKICAgICAgICAgIEF5YWgoCiAgICAgICAgICAgIG51bWJlcjogYXJhYmljQXlhaHNbaV1bJ251bWJlciddIGFzIGludCwKICAgICAgICAgICAgbnVtYmVySW5TdXJhaDogYXJhYmljQXlhaHNbaV1bJ251bWJlckluU3VyYWgnXSBhcyBpbnQsCiAgICAgICAgICAgIGFyYWJpY1RleHQ6IGFyYWJpY0F5YWhzW2ldWyd0ZXh0J10gYXMgU3RyaW5nLAogICAgICAgICAgICBiYW5nbGFUZXh0OiBiYW5nbGFBeWFoc1tpXVsndGV4dCddIGFzIFN0cmluZywKICAgICAgICAgICAgYXVkaW9Vcmw6IGF1ZGlvQXlhaHNbaV1bJ2F1ZGlvJ10gYXMgU3RyaW5nLAogICAgICAgICAgKSwKICAgICAgICApOwogICAgICB9CiAgICAgIHJldHVybiBTdXJhaERldGFpbChpbmZvOiBpbmZvLCBheWFoczogYXlhaHMpOwogICAgfSBvbiBRdXJhbkFwaUV4Y2VwdGlvbiB7CiAgICAgIHJldGhyb3c7CiAgICB9IGNhdGNoIChfKSB7CiAgICAgIHRocm93IGNvbnN0IFF1cmFuQXBpRXhjZXB0aW9uKAogICAgICAgICfgpofgpqjgp43gpp/gpr7gprDgpqjgp4fgpp8g4Ka44KaC4Kav4KeL4KaXIOCmquCmvuCmk+Cmr+CmvOCmviDgpq/gpr7gpprgp43gppvgp4cg4Kao4Ka+4KWkIOCmuOCmguCmr+Cni+CmlyDgpqbgp4fgppbgp4cg4KaG4Kas4Ka+4KawIOCmmuCnh+Cmt+CnjeCmn+CmviDgppXgprDgp4HgpqjgpaQnLAogICAgICApOwogICAgfQogIH0KfQo=
+import 'dart:convert';
+
+import 'package:http/http.dart' as http;
+
+import '../data/surah_list.dart';
+import '../models/surah.dart';
+
+/// AlQuran Cloud client (https://api.alquran.cloud/v1 — free, no API key).
+///
+/// Verified live on 2026-12-08:
+/// - GET /v1/surah/112 -> 200 (Arabic text)
+/// - GET /v1/surah/112/bn.bengali -> 200 (Bangla translation)
+/// - GET /v1/surah/112/ar.alafasy -> 200 (audio URLs)
+/// NOTE: the edition goes directly in the path (/surah/112/bn.bengali),
+/// NOT as /surah/112/edition/bn.bengali (that returns 404).
+class QuranApiException implements Exception {
+  final String message;
+  const QuranApiException(this.message);
+
+  @override
+  String toString() => message;
+}
+
+class QuranApi {
+  static const String _base = 'https://api.alquran.cloud/v1';
+  static const Duration _timeout = Duration(seconds: 20);
+
+  /// Fetch one surah: Arabic text + Bangla translation + per-ayah audio
+  /// URLs for [qariId]. Throws [QuranApiException] with a Bangla message
+  /// on any failure (no network, server error, mismatched data).
+  static Future<SurahDetail> fetchSurah(
+    int number, {
+    String qariId = 'ar.alafasy',
+  }) async {
+    final SurahInfo info = kSurahs.firstWhere((s) => s.number == number);
+    try {
+      final responses = await Future.wait([
+        http.get(Uri.parse('$_base/surah/$number')).timeout(_timeout),
+        http
+            .get(Uri.parse('$_base/surah/$number/bn.bengali'))
+            .timeout(_timeout),
+        http.get(Uri.parse('$_base/surah/$number/$qariId')).timeout(_timeout),
+      ]);
+      for (final r in responses) {
+        if (r.statusCode != 200) {
+          throw QuranApiException(
+            'সূরার তথ্য আনা যায়নি (সার্ভার ${r.statusCode})। ইন্টারনেট দেখে আবার চেষ্টা করুন।',
+          );
+        }
+      }
+      final arabic =
+          (jsonDecode(responses[0].body) as Map<String, dynamic>)['data']
+              as Map<String, dynamic>;
+      final bangla =
+          (jsonDecode(responses[1].body) as Map<String, dynamic>)['data']
+              as Map<String, dynamic>;
+      final audio =
+          (jsonDecode(responses[2].body) as Map<String, dynamic>)['data']
+              as Map<String, dynamic>;
+
+      final arabicAyahs =
+          (arabic['ayahs'] as List).cast<Map<String, dynamic>>();
+      final banglaAyahs =
+          (bangla['ayahs'] as List).cast<Map<String, dynamic>>();
+      final audioAyahs =
+          (audio['ayahs'] as List).cast<Map<String, dynamic>>();
+
+      if (arabicAyahs.length != banglaAyahs.length ||
+          arabicAyahs.length != audioAyahs.length) {
+        throw const QuranApiException(
+          'সূরার তথ্য মেলেনি। আবার চেষ্টা করুন।',
+        );
+      }
+
+      final ayahs = <Ayah>[];
+      for (var i = 0; i < arabicAyahs.length; i++) {
+        ayahs.add(
+          Ayah(
+            number: arabicAyahs[i]['number'] as int,
+            numberInSurah: arabicAyahs[i]['numberInSurah'] as int,
+            arabicText: arabicAyahs[i]['text'] as String,
+            banglaText: banglaAyahs[i]['text'] as String,
+            audioUrl: audioAyahs[i]['audio'] as String,
+          ),
+        );
+      }
+      return SurahDetail(info: info, ayahs: ayahs);
+    } on QuranApiException {
+      rethrow;
+    } catch (_) {
+      throw const QuranApiException(
+        'ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না। সংযোগ দেখে আবার চেষ্টা করুন।',
+      );
+    }
+  }
+}
