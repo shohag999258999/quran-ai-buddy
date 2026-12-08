@@ -1,1 +1,26 @@
-Ly8vIFRoZSA4IHJlY2l0ZXJzIG9mZmVyZWQgaW4gdGhlIHFhcmkgcGlja2VyLgovLy8gYGlkYCBpcyB0aGUgZXhhY3QgQWxRdXJhbiBDbG91ZCBhdWRpbyBlZGl0aW9uIGlkZW50aWZpZXIuCi8vLyBWZXJpZmllZCBsaXZlIG9uIDIwMjYtMTItMDggYWdhaW5zdAovLy8gaHR0cHM6Ly9hcGkuYWxxdXJhbi5jbG91ZC92MS9lZGl0aW9uL2Zvcm1hdC9hdWRpbyAoMTkwIGF1ZGlvIGVkaXRpb25zKToKLy8vIGFsbCA4IGlkZW50aWZpZXJzIGJlbG93IGV4aXN0IGluIHRoYXQgbGlzdC4KY2xhc3MgUWFyaSB7CiAgZmluYWwgU3RyaW5nIGlkOwogIGZpbmFsIFN0cmluZyBuYW1lQm47CiAgZmluYWwgU3RyaW5nIG5hbWVFbjsKCiAgY29uc3QgUWFyaSh7cmVxdWlyZWQgdGhpcy5pZCwgcmVxdWlyZWQgdGhpcy5uYW1lQm4sIHJlcXVpcmVkIHRoaXMubmFtZUVufSk7Cn0KCmNvbnN0IExpc3Q8UWFyaT4ga1FhcmlzID0gWwogIFFhcmkoaWQ6ICdhci5hbGFmYXN5JywgbmFtZUJuOiAn4Kau4Ka/4Ka24Ka+4Kaw4Ka/IOCmsOCmtuCmv+CmpiDgpobgprIt4KaG4Kar4Ka+4Ka44Ka/JywgbmFtZUVuOiAnTWlzaGFyeSBSYXNoaWQgQWxhZmFzeScpLAogIFFhcmkoaWQ6ICdhci5hYmR1bGJhc2l0bXVyYXR0YWwnLCBuYW1lQm46ICfgpobgpqzgp43gpqbgp4HgprIg4Kas4Ka+4Ka44Ka/4KakICjgpq7gp4HgprDgpr7gpqTgp43gpqTgpr7gprIpJywgbmFtZUVuOiAnQWJkdWwgQmFzaXQnKSwKICBRYXJpKGlkOiAnYXIuaHVzYXJ5JywgbmFtZUJuOiAn4Kau4Ka+4Ka54Kau4KeB4KamIOCmluCmsuCmv+CmsiDgpobgprIt4Ka54KeB4Ka44Ka+4Kaw4Ka/JywgbmFtZUVuOiAnTWFobW91ZCBLaGFsaWwgQWwtSHVzYXJ5JyksCiAgUWFyaShpZDogJ2FyLm1pbnNoYXdpJywgbmFtZUJuOiAn4Kau4KeB4Ka54Ka+4Kau4KeN4Kau4KamIOCmuOCmv+CmpuCnjeCmpuCmv+CmlSDgpobgprIt4Kau4Ka/4Kao4Ka24Ka+4KaT4Kav4Ka84Ka/JywgbmFtZUVuOiAnTW9oYW1lZCBTaWRkaXEgRWwtTWluc2hhd2knKSwKICBRYXJpKGlkOiAnYXIubWFoZXJtdWFpcWx5JywgbmFtZUJuOiAn4Kau4Ka+4Ka54KeH4KawIOCmhuCmsi3gpq7gp4HgpobgpofgppXgprLgpr8nLCBuYW1lRW46ICdNYWhlciBBbCBNdWFpcWx5JyksCiAgUWFyaShpZDogJ2FyLmh1ZGhhaWZ5JywgbmFtZUJuOiAn4KaG4Kay4Ka/IOCmhuCmsi3gprngp4Hgpq/gpr7gpofgpqvgpr8nLCBuYW1lRW46ICdBbGkgQWwtSHVkaGFpZnknKSwKICBRYXJpKGlkOiAnYXIuc2Fvb2RzaHVyYXltJywgbmFtZUJuOiAn4Ka44Ka+4KaJ4KamIOCmhuCmti3gprbgp4HgprDgpr7gpofgpq4nLCBuYW1lRW46ICdTYW9vZCBhc2gtU2h1cmF5bScpLAogIFFhcmkoaWQ6ICdhci5hYmR1bGxhaGJhc2ZhcicsIG5hbWVCbjogJ+CmhuCmrOCnjeCmpuCngeCmsuCnjeCmsuCmvuCmuSDgpqzgpr7gprjgpqvgpr7gprAnLCBuYW1lRW46ICdBYmR1bGxhaCBCYXNmYXInKSwKXTsKClFhcmkgcWFyaUJ5SWQoU3RyaW5nIGlkKSA9PgogICAga1FhcmlzLmZpcnN0V2hlcmUoKHEpID0+IHEuaWQgPT0gaWQsIG9yRWxzZTogKCkgPT4ga1FhcmlzLmZpcnN0KTsK
+/// The 8 reciters offered in the qari picker.
+/// `id` is the exact AlQuran Cloud audio edition identifier.
+/// Verified live on 2026-12-08 against
+/// https://api.alquran.cloud/v1/edition/format/audio (190 audio editions):
+/// all 8 identifiers below exist in that list.
+class Qari {
+  final String id;
+  final String nameBn;
+  final String nameEn;
+
+  const Qari({required this.id, required this.nameBn, required this.nameEn});
+}
+
+const List<Qari> kQaris = [
+  Qari(id: 'ar.alafasy', nameBn: 'মিশারি রশিদ আল-আফাসি', nameEn: 'Mishary Rashid Alafasy'),
+  Qari(id: 'ar.abdulbasitmurattal', nameBn: 'আব্দুল বাসিত (মুরাত্তাল)', nameEn: 'Abdul Basit'),
+  Qari(id: 'ar.husary', nameBn: 'মাহমুদ খলিল আল-হুসারি', nameEn: 'Mahmoud Khalil Al-Husary'),
+  Qari(id: 'ar.minshawi', nameBn: 'মুহাম্মদ সিদ্দিক আল-মিনশাওয়ি', nameEn: 'Mohamed Siddiq El-Minshawi'),
+  Qari(id: 'ar.mahermuaiqly', nameBn: 'মাহের আল-মুআইকলি', nameEn: 'Maher Al Muaiqly'),
+  Qari(id: 'ar.hudhaify', nameBn: 'আলি আল-হুযাইফি', nameEn: 'Ali Al-Hudhaify'),
+  Qari(id: 'ar.saoodshuraym', nameBn: 'সাউদ আশ-শুরাইম', nameEn: 'Saood ash-Shuraym'),
+  Qari(id: 'ar.abdullahbasfar', nameBn: 'আব্দুল্লাহ বাসফার', nameEn: 'Abdullah Basfar'),
+];
+
+Qari qariById(String id) =>
+    kQaris.firstWhere((q) => q.id == id, orElse: () => kQaris.first);
