@@ -6,6 +6,15 @@
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <!-- Android 13+: show adhan/reminder notifications. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Voice chat: microphone + foreground service (background talk). -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Recitation in background: audioplayers holds a partial wake
+         lock while an ayah plays (stayAwake), so playback survives
+         the screen turning off. Normal permission, auto-granted. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
     <!-- Android 12+: deliver the adhan notification at the exact prayer time. -->
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
     <!-- Qibla direction from the device location (optional). -->
@@ -15,7 +24,13 @@
     <application
         android:label="কুরআন AI Buddy"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:allowBackup="false">
+        <!-- allowBackup=false: flutter_secure_storage-এর চাবি অন্য ফোনে
+             ব্যাকআপ থেকে ফিরিয়ে আনলে ভেঙে যায় (InvalidKeyException) —
+             তাই অটো-ব্যাকআপ বন্ধ। অগ্রগতি (বুকমার্ক, স্ট্রিক) এমনিতেই
+             শুধু এই ফোনে থাকে। -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -35,5 +50,35 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
+        <!-- Voice chat foreground service (flutter_foreground_task).
+             Do not rename: the plugin looks up this exact class.
+             microphone = keep listening in background,
+             mediaPlayback = keep speaking / playing qari audio. -->
+        <service
+            android:name="com.pravera.flutter_foreground_task.service.ForegroundService"
+            android:foregroundServiceType="microphone|mediaPlayback"
+            android:exported="false" />
+        <!-- Home-screen widget: next prayer time (home_widget plugin). -->
+        <receiver
+            android:name=".PrayerWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/prayer_widget_info" />
+        </receiver>
+        <!-- Widget countdown refresh (AlarmManager, 15 min) + re-schedule
+             after a phone restart. No new library needed (see
+             MainActivity.kt — WorkManager was not safe here). -->
+        <receiver
+            android:name=".WidgetRefreshReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="com.quranbuddy.app.WIDGET_REFRESH" />
+            </intent-filter>
+        </receiver>
     </application>
 </manifest>

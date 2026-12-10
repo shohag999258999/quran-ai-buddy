@@ -1,5 +1,5 @@
 /// Mutashabihat — well-known similar verses that hifz students often
-/// mix up (মুশাব্বাহ: একই রকম আয়াত).
+/// mix up (মুতাশাবিহাত: একই রকম আয়াত).
 ///
 /// STARTER LIST — teacher to review and expand.
 /// Every pair below was verified live against AlQuran Cloud
@@ -92,7 +92,7 @@ const List<MutashabihatPair> kMutashabihat = [
     ayahA: 62,
     surahB: 2,
     ayahB: 112,
-    sharedWords: 'ফালা খাওফুন আলাইহিম ওয়া লা হুম ইয়াহযানুন (দুই আয়াতের শেষ এক)',
+    sharedWords: 'ওয়ালা খাওফুন আলাইহিম ওয়া লা হুম ইয়াহযানুন (দুই আয়াতের শেষ এক)',
     warning: 'শেষ একই, কিন্তু শুরু আলাদা — শুরুটা মনে রাখলেই ভুল হবে না।',
   ),
   MutashabihatPair(
