@@ -2,8 +2,8 @@ import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:timezone/data/latest.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
-import '../data/cities.dart';
 import 'prayer_api.dart';
+import 'storage_service.dart';
 
 /// Local notifications for adhan + 10-minute prayer reminders.
 ///
@@ -59,19 +59,34 @@ class NotificationService {
   }
 
   /// Cancel everything and re-schedule for [day] using the current toggles.
+  ///
+  /// [day] is the raw API day: the user's manual time adjustments and
+  /// per-prayer alarm offsets (both from settings) are applied here,
+  /// so the adhan rings at the time the user actually set.
+  /// [place] replaces the old CityInfo parameter (city/district/GPS).
+  ///
+  /// শুধু নামাজের নোটিফিকেশন (ID 1..20) মোছা হয় — দৈনিক কুইজ/দোয়ার
+  /// নোটিফিকেশন (ID 9000+) মোছা হয় না (ধাপ ২ ব্যাচ ২)।
   Future<void> schedulePrayerDay(
     PrayerDay day,
-    CityInfo city,
+    PrayerPlace place,
     Map<String, bool> adhanOn,
-    Map<String, bool> reminderOn,
-  ) async {
+    Map<String, bool> reminderOn, {
+    Map<String, int>? alarmOffsets,
+  }) async {
     if (!_ready) return;
-    setLocalTimeZone(city.timeZone);
-    await _plugin.cancelAll();
+    setLocalTimeZone(place.timeZone);
+    for (var id = 1; id <= 20; id++) {
+      await _plugin.cancel(id: id);
+    }
+    final adjustments = StorageService.allTimeAdjustments();
+    final offsets = alarmOffsets ?? StorageService.allAlarmOffsets();
     var id = 0;
     for (final entry in day.times.entries) {
       final key = entry.key;
-      final time = entry.value;
+      final time = entry.value
+          .add(Duration(minutes: adjustments[key] ?? 0))
+          .add(Duration(minutes: offsets[key] ?? 0));
       final nameBn = prayerNamesBn[key] ?? key;
       if (adhanOn[key] == true) {
         id++;
@@ -137,4 +152,75 @@ class NotificationService {
   }
 
   Future<void> cancelAll() => _plugin.cancelAll();
+
+  // --- দৈনিক কুইজ ও দোয়ার নোটিফিকেশন (ধাপ ২ ব্যাচ ২) -------------------
+  // ID 9000 = কুইজ, 9001 = দোয়া। প্রতিদিন নির্ধারিত সময়ে বাজে
+  // (matchDateTimeComponents: time)। নামাজের নোটিফিকেশন থেকে আলাদা
+  // ID ব্যবহার করা হয়, যাতে একটা আরেকটাকে মুছে না ফেলে।
+  static const int _kQuizNotifId = 9000;
+  static const int _kDuaNotifId = 9001;
+
+  /// সেটিংস অনুযায়ী দৈনিক নোটিফিকেশন চালু/বন্ধ ও সময় ঠিক করা।
+  /// অ্যাপ চালুর সময় (main.dart) ও সেটিংস বদলালে ডাকা হয়।
+  Future<void> scheduleDailyNotifications() async {
+    if (!_ready) return;
+    setLocalTimeZone('Asia/Dhaka');
+    if (StorageService.quizNotifOn()) {
+      await _scheduleDaily(
+        _kQuizNotifId,
+        StorageService.quizNotifTime(),
+        'আজকের কুইজ — খেলবেন?',
+        'কুরআনের কুইজ খেলে নিজেকে যাচাই করুন — অ্যাপ খুলুন।',
+      );
+    } else {
+      await _plugin.cancel(id: _kQuizNotifId);
+    }
+    if (StorageService.duaNotifOn()) {
+      await _scheduleDaily(
+        _kDuaNotifId,
+        StorageService.duaNotifTime(),
+        'আজকের দোয়া',
+        'আজকের দোয়াটি পড়ুন — অ্যাপ খুলে দেখুন।',
+      );
+    } else {
+      await _plugin.cancel(id: _kDuaNotifId);
+    }
+  }
+
+  /// প্রতিদিন [hhmm] ("HH:MM") সময়ে বাজে — আজকের সময় পেরিয়ে গেলে
+  /// আগামীকাল থেকে শুরু হয়।
+  Future<void> _scheduleDaily(
+    int id,
+    String hhmm,
+    String title,
+    String body,
+  ) async {
+    final parts = hhmm.split(':');
+    final hour = int.tryParse(parts[0]) ?? 8;
+    final minute = parts.length > 1 ? int.tryParse(parts[1]) ?? 0 : 0;
+    final now = DateTime.now();
+    var when = DateTime(now.year, now.month, now.day, hour, minute);
+    if (when.isBefore(now)) {
+      when = when.add(const Duration(days: 1));
+    }
+    const details = NotificationDetails(
+      android: AndroidNotificationDetails(
+        'daily_reminders',
+        'দৈনিক রিমাইন্ডার',
+        channelDescription: 'দৈনিক কুইজ ও দোয়ার নোটিফিকেশন',
+        importance: Importance.high,
+        priority: Priority.high,
+      ),
+      iOS: DarwinNotificationDetails(presentSound: true),
+    );
+    await _plugin.zonedSchedule(
+      id: id,
+      title: title,
+      body: body,
+      scheduledDate: tz.TZDateTime.from(when, tz.local),
+      notificationDetails: details,
+      androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+      matchDateTimeComponents: DateTimeComponents.time,
+    );
+  }
 }

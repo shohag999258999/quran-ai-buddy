@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../data/surah_list.dart';
 import '../models/surah.dart';
 import '../services/sabaq_service.dart';
-import '../theme.dart';
+import '../widgets/reader_decoration.dart';
 import 'reader_screen.dart';
 
 class SurahListScreen extends StatefulWidget {
@@ -14,6 +14,7 @@ class SurahListScreen extends StatefulWidget {
 }
 
 class _SurahListScreenState extends State<SurahListScreen> {
+  ColorScheme get _cs => Theme.of(context).colorScheme;
   String _query = '';
 
   List<SurahInfo> get _filtered {
@@ -58,22 +59,23 @@ class _SurahListScreenState extends State<SurahListScreen> {
                     itemCount: list.length,
                     itemBuilder: (context, index) {
                       final surah = list[index];
+                      // সূরার তালিকার কার্ড — পুরো অ্যাপের একই ডিজাইন ভাষা:
+                      // সোনালি রিংয়ের সংখ্যা + সোনালি বর্ডারের কার্ড।
                       return Card(
                         margin: const EdgeInsets.symmetric(
                           horizontal: 16,
                           vertical: 4,
                         ),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(14),
+                          side: BorderSide(
+                            color: _cs.secondary,
+                            width: 1.5,
+                          ),
+                        ),
                         child: ListTile(
-                          leading: CircleAvatar(
-                            backgroundColor: AppColors.lightGreen,
-                            child: Text(
-                              SabaqService.toBnDigits(surah.number),
-                              style: const TextStyle(
-                                fontSize: 18,
-                                fontWeight: FontWeight.bold,
-                                color: AppColors.green,
-                              ),
-                            ),
+                          leading: GoldNumberBadge(
+                            text: SabaqService.toBnDigits(surah.number),
                           ),
                           title: Text(
                             surah.banglaName,

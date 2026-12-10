@@ -19,6 +19,7 @@ class QuizScreen extends StatefulWidget {
 }
 
 class _QuizScreenState extends State<QuizScreen> {
+  ColorScheme get _cs => Theme.of(context).colorScheme;
   /// Short surahs that work well for the quiz.
   static const List<int> _quizSurahs = [
     1, 36, 55, 67,
@@ -42,6 +43,7 @@ class _QuizScreenState extends State<QuizScreen> {
   void initState() {
     super.initState();
     _best = StorageService.bestQuizScore();
+    unawaited(StorageService.recordActiveDay());
     unawaited(_loadQuestion());
   }
 
@@ -182,9 +184,9 @@ class _QuizScreenState extends State<QuizScreen> {
             Color? bg;
             if (_selectedIndex != null) {
               if (option == _correctArabic) {
-                bg = AppColors.green;
+                bg = _cs.primary;
               } else if (index == _selectedIndex) {
-                bg = AppColors.danger;
+                bg = _cs.error;
               }
             }
             return Padding(
