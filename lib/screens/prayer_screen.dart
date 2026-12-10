@@ -2,14 +2,20 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
-import '../data/cities.dart';
+import '../data/adhan_voices.dart';
 import '../services/audio_service.dart';
+import '../services/home_widget_service.dart';
 import '../services/location_service.dart';
 import '../services/notification_service.dart';
 import '../services/prayer_api.dart';
+import '../services/praytimes.dart';
 import '../services/sabaq_service.dart';
 import '../services/storage_service.dart';
 import '../theme.dart';
+import 'adhan_schedule_screen.dart';
+import 'perpetual_calendar_screen.dart';
+import 'prayer_settings_screen.dart';
+import 'prayer_table_screen.dart';
 
 class PrayerScreen extends StatefulWidget {
   const PrayerScreen({super.key});
@@ -19,30 +25,25 @@ class PrayerScreen extends StatefulWidget {
 }
 
 class _PrayerScreenState extends State<PrayerScreen> {
-  static const List<String> _prayerKeys = [
-    'Fajr',
-    'Dhuhr',
-    'Asr',
-    'Maghrib',
-    'Isha',
-  ];
-  static const Map<String, String> _prayerNamesBn = {
-    'Fajr': 'ফজর',
-    'Dhuhr': 'যোহর',
-    'Asr': 'আসর',
-    'Maghrib': 'মাগরিব',
-    'Isha': 'এশা',
-  };
-
-  late CityInfo _city;
-  PrayerDay? _day;
+  ColorScheme get _cs => Theme.of(context).colorScheme;
+  AppThemeColors get _tc => context.themeColors;
+  late PrayerPlace _place;
+  PrayerDay? _day; // কাঁচা (API/অফলাইন) সময়
+  PrayerDay? _displayDay; // হাতে সমন্বয় প্রয়োগ করা সময়
   String? _error;
   bool _loading = true;
+  bool _offline = false;
+  bool _tomorrowApproximate = false;
   final Map<String, bool> _adhanOn = {};
   final Map<String, bool> _reminderOn = {};
   Timer? _timer;
   String _countdown = '';
   String _nextPrayer = '';
+  String _endCountdown = '';
+  String _endLabel = '';
+  String _jamaatCountdown = '';
+  DateTime? _tomorrowFajr;
+  String _hijriText = '';
   double? _qiblaDegrees;
   bool _qiblaIsLive = false;
   String? _qiblaError;
@@ -51,8 +52,8 @@ class _PrayerScreenState extends State<PrayerScreen> {
   @override
   void initState() {
     super.initState();
-    _city = cityByEnglishName(StorageService.cityEn());
-    for (final k in _prayerKeys) {
+    _place = PrayerPlace.current();
+    for (final k in kPrayerKeys) {
       _adhanOn[k] = StorageService.adhanOn(k);
       _reminderOn[k] = StorageService.reminderOn(k);
     }
@@ -69,62 +70,209 @@ class _PrayerScreenState extends State<PrayerScreen> {
     super.dispose();
   }
 
+  int get _method => StorageService.calcMethodId();
+  int get _school => StorageService.asrSchool();
+
   Future<void> _load() async {
     setState(() {
       _loading = true;
       _error = null;
+      _offline = false;
     });
+    _place = PrayerPlace.current();
+    PrayerDay? day;
     try {
-      final day = await PrayerApi.fetchTimings(
-        city: _city.nameEn,
-        country: _city.country,
+      day = await PrayerApi.fetchDayForPlace(
+        _place,
+        DateTime.now(),
+        method: _method,
+        school: _school,
+      );
+    } on PrayerApiException {
+      // ইন্টারনেট নেই — অফলাইন হিসাব (আনুমানিক)।
+      try {
+        final (lat, lon) = _place.coords;
+        final tz = DateTime.now().timeZoneOffset.inMinutes / 60;
+        final t = PrayTimes.compute(
+          date: DateTime.now(),
+          latitude: lat,
+          longitude: lon,
+          timeZone: tz,
+          method: _method,
+          asrFactor: _school == 1 ? 2 : 1,
+        );
+        day = PrayerDay.fromOffline(DateTime.now(), t);
+        _offline = true;
+      } on Exception catch (_) {
+        if (!mounted) return;
+        setState(() {
+          _error = 'নামাজের সময় আনা যায়নি। ইন্টারনেট দেখে আবার চেষ্টা করুন।';
+          _loading = false;
+        });
+        return;
+      }
+    }
+    if (!mounted) return;
+    final display = day.adjusted(StorageService.allTimeAdjustments());
+    String hijriText = day.hijriDate;
+    if (hijriText.isEmpty) {
+      try {
+        final h = await PrayerApi.fetchHijriDate(
+          DateTime.now(),
+          adjustment: StorageService.hijriAdjustment(),
+        );
+        hijriText = '${h.day}-${h.month}-${h.year}';
+      } catch (_) {
+        hijriText = '';
+      }
+    }
+    setState(() {
+      _day = day;
+      _displayDay = display;
+      _hijriText = hijriText;
+      _loading = false;
+    });
+    _updateCountdown();
+    await NotificationService.instance.schedulePrayerDay(
+      day,
+      _place,
+      _adhanOn,
+      _reminderOn,
+    );
+    unawaited(_loadTomorrowFajr());
+    unawaited(_updateHomeWidget());
+  }
+
+  /// আগামীকালের ফজরের সঠিক সময় API থেকে আনা (আনুমানিক +২৪ ঘণ্টা নয়)।
+  Future<void> _loadTomorrowFajr() async {
+    final today = _day;
+    if (today == null) return;
+    final tomorrow = DateTime.now().add(const Duration(days: 1));
+    try {
+      final day = await PrayerApi.fetchDayForPlace(
+        _place,
+        tomorrow,
+        method: _method,
+        school: _school,
       );
       if (!mounted) return;
       setState(() {
-        _day = day;
-        _loading = false;
+        _tomorrowFajr = day.times['Fajr']!.add(
+          Duration(minutes: StorageService.timeAdjustment('Fajr')),
+        );
+        _tomorrowApproximate = false;
       });
       _updateCountdown();
-      await NotificationService.instance
-          .schedulePrayerDay(day, _city, _adhanOn, _reminderOn);
-    } on PrayerApiException catch (e) {
+    } catch (_) {
+      // API না পেলে আগের আনুমানিক নিয়ম (+২৪ ঘণ্টা) — স্ক্রিনে জানানো হয়।
       if (!mounted) return;
       setState(() {
-        _error = e.message;
-        _loading = false;
+        _tomorrowFajr = today.times['Fajr']!.add(const Duration(days: 1));
+        _tomorrowApproximate = true;
       });
     }
   }
 
+  Future<void> _updateHomeWidget() async {
+    final display = _displayDay;
+    if (display == null) return;
+    final now = DateTime.now();
+    // আজকের সবক — উইজেটে পরের নামাজের সাথে দেখানো হয় (ধাপ ২ ব্যাচ ২)।
+    final sabaq = SabaqService.todaySabaq();
+    final sabaqBn =
+        'আজকের সবক: সূরা ${sabaq.banglaName}';
+    for (final key in kPrayerKeys) {
+      final t = display.times[key]!;
+      if (t.isAfter(now)) {
+        await HomeWidgetService.update(
+          nextPrayerBn: kPrayerNamesBn[key]!,
+          nextTimeBn: SabaqService.timeBn(t),
+          countdownBn: _countdown,
+          cityBn: _place.displayNameBn,
+          sabaqBn: sabaqBn,
+          nextPrayerEpochMillis: t.millisecondsSinceEpoch,
+        );
+        return;
+      }
+    }
+    if (_tomorrowFajr != null) {
+      await HomeWidgetService.update(
+        nextPrayerBn: 'ফজর (আগামীকাল)',
+        nextTimeBn: SabaqService.timeBn(_tomorrowFajr!),
+        countdownBn: _countdown,
+        cityBn: _place.displayNameBn,
+        sabaqBn: sabaqBn,
+        nextPrayerEpochMillis: _tomorrowFajr!.millisecondsSinceEpoch,
+      );
+    }
+  }
+
   void _updateCountdown() {
-    final day = _day;
+    final day = _displayDay;
     if (day == null || !mounted) return;
     final now = DateTime.now();
     DateTime? nextTime;
     String? nextKey;
-    for (final key in _prayerKeys) {
+    String? currentKey;
+    for (final key in kPrayerKeys) {
       final t = day.times[key]!;
       if (t.isAfter(now)) {
         nextTime = t;
         nextKey = key;
         break;
       }
+      currentKey = key;
     }
     String countdown;
     String nextName;
     if (nextTime != null) {
       countdown = _formatDuration(nextTime.difference(now));
-      nextName = _prayerNamesBn[nextKey]!;
+      nextName = kPrayerNamesBn[nextKey]!;
+    } else if (_tomorrowFajr != null) {
+      countdown = _formatDuration(_tomorrowFajr!.difference(now));
+      nextName = _tomorrowApproximate
+          ? 'ফজর (আগামীকাল, আনুমানিক)'
+          : 'ফজর (আগামীকাল)';
     } else {
-      // All of today's prayers have passed: next is tomorrow's Fajr,
-      // approximated as today's Fajr + 24 hours (times shift ~1 min/day).
-      final tomorrowFajr = day.times['Fajr']!.add(const Duration(days: 1));
-      countdown = _formatDuration(tomorrowFajr.difference(now));
-      nextName = 'ফজর (আগামীকাল, আনুমানিক)';
+      countdown = '';
+      nextName = '';
+    }
+    // এই ওয়াক্ত শেষ হতে বাকি।
+    String endCountdown = '';
+    String endLabel = '';
+    if (currentKey != null) {
+      final end = day.endOf(currentKey);
+      if (end.isAfter(now)) {
+        endCountdown = _formatDuration(end.difference(now));
+        endLabel = '${kPrayerNamesBn[currentKey]} শেষ হতে বাকি';
+      }
+    }
+    // জামাতের কাউন্টডাউন (বসানো থাকলে, আজকের জামাত এখনো বাকি থাকলে)।
+    String jamaatCountdown = '';
+    if (nextKey != null) {
+      final jamaat = StorageService.jamaatTime(nextKey);
+      if (jamaat.isNotEmpty) {
+        final parts = jamaat.split(':');
+        final jt = DateTime(
+          now.year,
+          now.month,
+          now.day,
+          int.parse(parts[0]),
+          int.parse(parts[1]),
+        );
+        if (jt.isAfter(now)) {
+          jamaatCountdown =
+              '${kPrayerNamesBn[nextKey]} জামাত পর্যন্ত বাকি: '
+              '${_formatDuration(jt.difference(now))}';
+        }
+      }
     }
     setState(() {
       _countdown = countdown;
       _nextPrayer = nextName;
+      _endCountdown = endCountdown;
+      _endLabel = endLabel;
+      _jamaatCountdown = jamaatCountdown;
     });
   }
 
@@ -137,18 +285,16 @@ class _PrayerScreenState extends State<PrayerScreen> {
         '${SabaqService.toBnDigitsStr(ss)}';
   }
 
-  Future<void> _changeCity(CityInfo city) async {
-    await StorageService.setCityEn(city.nameEn);
-    setState(() => _city = city);
-    await _load();
-  }
-
   Future<void> _toggleAdhan(String key, bool value) async {
     await StorageService.setAdhanOn(key, value);
     setState(() => _adhanOn[key] = value);
     if (_day != null) {
-      await NotificationService.instance
-          .schedulePrayerDay(_day!, _city, _adhanOn, _reminderOn);
+      await NotificationService.instance.schedulePrayerDay(
+        _day!,
+        _place,
+        _adhanOn,
+        _reminderOn,
+      );
     }
   }
 
@@ -156,8 +302,12 @@ class _PrayerScreenState extends State<PrayerScreen> {
     await StorageService.setReminderOn(key, value);
     setState(() => _reminderOn[key] = value);
     if (_day != null) {
-      await NotificationService.instance
-          .schedulePrayerDay(_day!, _city, _adhanOn, _reminderOn);
+      await NotificationService.instance.schedulePrayerDay(
+        _day!,
+        _place,
+        _adhanOn,
+        _reminderOn,
+      );
     }
   }
 
@@ -199,10 +349,25 @@ class _PrayerScreenState extends State<PrayerScreen> {
     }
   }
 
+  void _open(Widget screen) {
+    Navigator.of(context).push(
+      MaterialPageRoute(builder: (_) => screen),
+    ).then((_) => _load());
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('নামাজের সময় ও আযান')),
+      appBar: AppBar(
+        title: const Text('নামাজের সময় ও আযান'),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.settings),
+            tooltip: 'নামাজের সেটিংস',
+            onPressed: () => _open(const PrayerSettingsScreen()),
+          ),
+        ],
+      ),
       body: _loading
           ? const LoadingView(message: 'নামাজের সময় আনা হচ্ছে…')
           : _error != null
@@ -212,42 +377,82 @@ class _PrayerScreenState extends State<PrayerScreen> {
   }
 
   Widget _buildBody() {
-    final day = _day!;
+    final day = _displayDay!;
+    final raw = _day!;
     return SingleChildScrollView(
       padding: const EdgeInsets.all(16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // City picker
-          DropdownButtonFormField<CityInfo>(
-            initialValue: _city,
-            decoration: const InputDecoration(
-              labelText: 'শহর',
-              border: OutlineInputBorder(),
-            ),
-            items: kCities
-                .map(
-                  (c) => DropdownMenuItem<CityInfo>(
-                    value: c,
-                    child: Text(c.nameBn, style: const TextStyle(fontSize: 19)),
+          // স্থান + পদ্ধতি
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Row(
+                children: [
+                  const Icon(Icons.place, size: 28),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          _place.displayNameBn,
+                          style: const TextStyle(
+                            fontSize: 20,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                        Text(
+                          _place.mode == 'gps'
+                              ? 'GPS অবস্থান অনুযায়ী'
+                              : _place.mode == 'district'
+                                  ? 'জেলা অনুযায়ী'
+                                  : 'শহর অনুযায়ী',
+                          style: TextStyle(
+                            fontSize: 16,
+                            color: _tc.muted,
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
-                )
-                .toList(),
-            onChanged: (c) {
-              if (c != null) _changeCity(c);
-            },
+                  TextButton(
+                    onPressed: () => _open(const PrayerSettingsScreen()),
+                    child: const Text('বদলান', style: TextStyle(fontSize: 18)),
+                  ),
+                ],
+              ),
+            ),
           ),
           const SizedBox(height: 12),
-          Text(
-            'হিজরি: ${day.hijriDate}',
-            textAlign: TextAlign.center,
-            style: Theme.of(context).textTheme.titleMedium,
-          ),
+          if (_hijriText.isNotEmpty)
+            Text(
+              'হিজরি: $_hijriText (আনুমানিক)',
+              textAlign: TextAlign.center,
+              style: Theme.of(context).textTheme.titleMedium,
+            ),
+          if (_offline) ...[
+            const SizedBox(height: 8),
+            Card(
+              color: _tc.accentLight,
+              child: Padding(
+                padding: EdgeInsets.all(12),
+                child: Text(
+                  'অফলাইন হিসাব (আনুমানিক) — ইন্টারনেট নেই, তাই ফোনের '
+                  'ভেতরে হিসাব করা সময় দেখানো হচ্ছে। ইন্টারনেট ফিরলে '
+                  'সঠিক সময় দেখাবে।',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 16),
+                ),
+              ),
+            ),
+          ],
           const SizedBox(height: 12),
 
           // Countdown
           Card(
-            color: AppColors.green,
+            color: _cs.primary,
             child: Padding(
               padding: const EdgeInsets.all(20),
               child: Column(
@@ -265,13 +470,34 @@ class _PrayerScreenState extends State<PrayerScreen> {
                       color: Colors.white,
                     ),
                   ),
+                  if (_endCountdown.isNotEmpty) ...[
+                    const SizedBox(height: 8),
+                    Text(
+                      '$_endLabel: $_endCountdown',
+                      style: const TextStyle(
+                        fontSize: 18,
+                        color: Colors.white70,
+                      ),
+                    ),
+                  ],
+                  if (_jamaatCountdown.isNotEmpty) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      _jamaatCountdown,
+                      style: const TextStyle(
+                        fontSize: 18,
+                        color: Colors.white70,
+                      ),
+                    ),
+                  ],
                 ],
               ),
             ),
           ),
           const SectionTitle('আজকের নামাজের সময়'),
-          ..._prayerKeys.map((key) {
+          ...kPrayerKeys.map((key) {
             final time = day.times[key]!;
+            final end = day.endOf(key);
             return Card(
               margin: const EdgeInsets.only(bottom: 8),
               child: Padding(
@@ -285,7 +511,7 @@ class _PrayerScreenState extends State<PrayerScreen> {
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Text(
-                          _prayerNamesBn[key]!,
+                          kPrayerNamesBn[key]!,
                           style: const TextStyle(
                             fontSize: 21,
                             fontWeight: FontWeight.bold,
@@ -295,6 +521,26 @@ class _PrayerScreenState extends State<PrayerScreen> {
                           SabaqService.timeBnWithPeriod(time),
                           style: const TextStyle(fontSize: 20),
                         ),
+                      ],
+                    ),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Text(
+                          'শেষ: ${SabaqService.timeBnWithPeriod(end)}',
+                          style: TextStyle(
+                            fontSize: 16,
+                            color: _tc.muted,
+                          ),
+                        ),
+                        if (StorageService.jamaatTime(key).isNotEmpty)
+                          Text(
+                            'জামাত ${StorageService.jamaatTime(key)}',
+                            style: TextStyle(
+                              fontSize: 16,
+                              color: _tc.muted,
+                            ),
+                          ),
                       ],
                     ),
                     Row(
@@ -317,16 +563,96 @@ class _PrayerScreenState extends State<PrayerScreen> {
               ),
             );
           }),
+
+          // শুরু ও শেষ সময় (§২.৩)
+          const SectionTitle('শুরু ও শেষ সময়'),
+          _infoRow('সূর্যোদয়', raw.extra['Sunrise']),
+          _infoRow('সূর্যাস্ত', raw.extra['Sunset']),
+          _infoRow('ইমসাক (সেহরির শেষ)', raw.extra['Imsak']),
+          _infoRow('মধ্যরাত', raw.extra['Midnight']),
+          _infoRow('রাতের প্রথম তৃতীয়াংশ', raw.extra['Firstthird']),
+          _infoRow('রাতের শেষ তৃতীয়াংশ', raw.extra['Lastthird']),
+          _infoRow('ইশরাক', raw.ishraq,
+              note: 'সূর্যোদয়ের ১৫ মিনিট পর থেকে'),
+          _infoRow('তাহাজ্জুদ শেষ', raw.tahajjudEnd,
+              note: 'ফজর শুরু হলে তাহাজ্জুদের সময় শেষ'),
+          const Card(
+            child: Padding(
+              padding: EdgeInsets.all(16),
+              child: Text(
+                'চাশত: ইশরাকের পর থেকে দ্বিপ্রহরের ৫ মিনিট আগ পর্যন্ত।\n'
+                'আউয়াবীন: মাগরিবের পর থেকে এশা পর্যন্ত।\n'
+                'যাওয়াল (দ্বিপ্রহর): যোহরের প্রায় ৫ মিনিট আগে।',
+                style: TextStyle(fontSize: 17, height: 1.6),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          Card(
+            color: const Color(0xFFFDECEA),
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'নিষিদ্ধ তিন সময় — এই সময়ে নামাজ পড়া যায় না',
+                    style: TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight.bold,
+                      color: _cs.error,
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  _forbiddenRow('সূর্যোদয়ের সময়', raw.extra['Sunrise']),
+                  _forbiddenRow(
+                    'দ্বিপ্রহর (যাওয়াল)',
+                    day.times['Dhuhr']!
+                        .subtract(const Duration(minutes: 5)),
+                  ),
+                  _forbiddenRow('সূর্যাস্তের সময়', raw.extra['Sunset']),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+
+          // অন্য স্ক্রিনের বোতাম
+          Row(
+            children: [
+              Expanded(
+                child: ElevatedButton(
+                  onPressed: () => _open(const PrayerTableScreen()),
+                  child: const Text('সময়সূচি'),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: ElevatedButton(
+                  onPressed: () => _open(const AdhanScheduleScreen()),
+                  child: const Text('আজানের সময়সূচি'),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: ElevatedButton(
+                  onPressed: () => _open(const PerpetualCalendarScreen()),
+                  child: const Text('ক্যালেন্ডার'),
+                ),
+              ),
+            ],
+          ),
           const SizedBox(height: 8),
           ElevatedButton.icon(
             onPressed: () async {
-              try {
-                await AudioService.instance.playAdhan();
-              } catch (_) {
-                if (!mounted) return;
+              final ok = await AudioService.instance.playAdhan();
+              if (!ok && mounted) {
                 ScaffoldMessenger.of(context).showSnackBar(
                   const SnackBar(
-                    content: Text('আযান চালানো যায়নি। ইন্টারনেট দেখুন।'),
+                    content: Text(
+                      'এই আজানের অডিও এখনো যোগ করা হয়নি — সেটিংস '
+                      'থেকে অন্য কণ্ঠ বেছে নিন।',
+                    ),
                   ),
                 );
               }
@@ -334,12 +660,20 @@ class _PrayerScreenState extends State<PrayerScreen> {
             icon: const Icon(Icons.volume_up),
             label: const Text('আযান শুনুন'),
           ),
+          const SizedBox(height: 4),
+          Text(
+            'বর্তমান কণ্ঠ: '
+            '${AdhanVoices.byId(StorageService.adhanVoiceId())?.banglaName ?? 'বর্তমান আজান (ডিফল্ট)'}'
+            ' — সেটিংস থেকে বদলাতে পারেন।',
+            textAlign: TextAlign.center,
+            style: TextStyle(fontSize: 16, color: _tc.muted),
+          ),
           const SizedBox(height: 8),
-          const Text(
+          Text(
             'সময় আনুমানিক। জামাতের সময় আপনার মসজিদেরটা মানুন। '
             'আযান ও রিমাইন্ডার চালু করলে সময় হলে নোটিফিকেশন আসবে।',
             textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 16, color: AppColors.muted),
+            style: TextStyle(fontSize: 16, color: _tc.muted),
           ),
 
           // Qibla
@@ -370,10 +704,10 @@ class _PrayerScreenState extends State<PrayerScreen> {
                       ),
                     ),
                     if (!_qiblaIsLive)
-                      const Text(
+                      Text(
                         '(ঢাকার দিক — আপনার অবস্থান জানা যায়নি)',
                         textAlign: TextAlign.center,
-                        style: TextStyle(fontSize: 16, color: AppColors.muted),
+                        style: TextStyle(fontSize: 16, color: _tc.muted),
                       ),
                   ],
                   if (_qiblaError != null) ...[
@@ -381,7 +715,7 @@ class _PrayerScreenState extends State<PrayerScreen> {
                     Text(
                       _qiblaError!,
                       textAlign: TextAlign.center,
-                      style: const TextStyle(fontSize: 17),
+                      style: TextStyle(fontSize: 17),
                     ),
                   ],
                 ],
@@ -389,6 +723,66 @@ class _PrayerScreenState extends State<PrayerScreen> {
             ),
           ),
           const SizedBox(height: 16),
+        ],
+      ),
+    );
+  }
+
+  Widget _infoRow(String label, DateTime? time, {String? note}) {
+    return Card(
+      margin: const EdgeInsets.only(bottom: 6),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(label, style: const TextStyle(fontSize: 19)),
+                  if (note != null)
+                    Text(
+                      note,
+                      style: TextStyle(
+                        fontSize: 15,
+                        color: _tc.muted,
+                      ),
+                    ),
+                ],
+              ),
+            ),
+            Text(
+              time == null ? '—' : SabaqService.timeBnWithPeriod(time),
+              style: const TextStyle(fontSize: 19),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _forbiddenRow(String label, DateTime? time) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 6),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        children: [
+          Text(
+            label,
+            style: TextStyle(
+              fontSize: 18,
+              color: _cs.error,
+            ),
+          ),
+          Text(
+            time == null ? '—' : SabaqService.timeBnWithPeriod(time),
+            style: TextStyle(
+              fontSize: 18,
+              fontWeight: FontWeight.bold,
+              color: _cs.error,
+            ),
+          ),
         ],
       ),
     );

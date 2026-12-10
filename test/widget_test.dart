@@ -9,10 +9,14 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:quran_ai_buddy/main.dart';
+import 'package:quran_ai_buddy/services/storage_service.dart';
 
 void main() {
   testWidgets('অ্যাপ খুলে হোম স্ক্রিন দেখায়', (WidgetTester tester) async {
-    SharedPreferences.setMockInitialValues({});
+    SharedPreferences.setMockInitialValues({'onboarding_done': true});
+    // হোম স্ক্রিন initState-এ StorageService ব্যবহার করে — main()-এর
+    // init() ছাড়া টেস্টে সেটা আগে ডাকতে হয়।
+    await StorageService.init();
     await tester.pumpWidget(const QuranAiBuddyApp());
     await tester.pumpAndSettle();
     expect(find.text('কুরআন AI Buddy'), findsOneWidget);

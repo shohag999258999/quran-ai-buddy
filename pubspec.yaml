@@ -1,10 +1,10 @@
 name: quran_ai_buddy
 description: "কুরআন শেখার AI বন্ধু — Bangla-first Quran learning app: real qari audio, prayer times with adhan, tasbih, quiz and khatma plan."
 publish_to: "none"
-version: 1.0.0+1
+version: 1.0.20+21
 
 environment:
-  sdk: ^3.5.0
+  sdk: ^3.6.0
   flutter: ">=3.24.0"
 
 dependencies:
@@ -18,7 +18,45 @@ dependencies:
   timezone: ^0.11.2
   geolocator: ^14.2.0
   material_ui: ^1.13.0
-  flutter_tts: ^4.2.5
+  # আয়াত কপি/শেয়ার করার জন্য (share_plus 13.3.1, pub.dev-এ যাচাই 2026-12-08)।
+  share_plus: ^13.3.1
+  # ভয়েস চ্যাট: ডিজিটাল ভয়েস — মাইকে রেকর্ড (record) + ব্যাকগ্রাউন্ডে
+  # চালু রাখা (FGS)। ফোনের speech_to_text / flutter_tts আর ব্যবহার
+  # করা হয় না — Vivo-সহ অনেক ফোনে সেগুলো চুপচাপ ব্যর্থ হয়।
+  # শোনা: gemini-3.5-transcribe; বলা: Gemini TTS (ক্লাউড কণ্ঠ)।
+  record: ^7.2.0
+  flutter_foreground_task: ^11.0.3
+  # মাইকের অনুমতি স্পষ্টভাবে চাওয়া (Vivo-সহ সব ফোনে) — permission_handler 13.1.1, pub.dev-এ যাচাই 2026-12-08।
+  permission_handler: ^13.1.1
+  # Gemini চাবি ফোনের নিরাপদ স্টোরেজে (Android KeyStore) রাখা —
+  # flutter_secure_storage 11.2.0, pub.dev-এ যাচাই 2026-12-08
+  # (minSdk 24 দরকার — Flutter 3.50-এর ডিফল্ট minSdk 24)।
+  flutter_secure_storage: ^11.2.0
+  # Gemini Live (আসল রিয়েল-টাইম ভয়েস, v1.0.8): লাইভ অডিও বাজানো
+  # (just_audio 0.10.6 — StreamAudioSource-এ লাইভ PCM স্ট্রিম;
+  # pub.dev-এ যাচাই 2026-12-09; Dart SDK ^3.6.0 দরকার) + Live
+  # WebSocket (web_socket_channel 3.0.3 — x-goog-api-key হেডারসহ)।
+  just_audio: ^0.10.6
+  web_socket_channel: ^3.0.3
+  # চিরস্থায়ী ক্যালেন্ডারের মাসের গ্রিড — table_calendar 3.3.0
+  # (ডার্ট-মাত্র, অ্যান্ড্রয়েড আর্টিফ্যাক্ট লাগে না), pub.dev-এ
+  # যাচাই 2026-12-09।
+  table_calendar: ^3.3.0
+  # অফলাইন প্যাক — ডাউনলোড করা অডিও ফাইল রাখার জায়গা
+  # (getApplicationDocumentsDirectory)।
+  # path_provider 2.1.6, pub cache-এ আছে (2026-12-09 যাচাই)।
+  path_provider: ^2.1.6
+  # কিবলা কম্পাস — flutter_compass 0.8.1 (pub.dev-এ যাচাই 2026-12-09)।
+  # আসল প্যাকেজের android/build.gradle AGP 4.1.1-এর — এই প্রজেক্টের
+  # AGP 9.3.1-এ বিল্ড ভেঙে যায়, তাই plugins/flutter_compass/-এ
+  # লোকাল প্যাচ করা কপি ব্যবহার করা হচ্ছে (শুধু build.gradle
+  # আধুনিক করা; কোড ও MIT লাইসেন্স হুবহু আসল — PATCH-NOTE.md দেখুন)।
+  flutter_compass: ^0.8.1
+  avatar_lipsync: ^0.3.0
+
+dependency_overrides:
+  flutter_compass:
+    path: plugins/flutter_compass
 
 dev_dependencies:
   flutter_test:
@@ -27,3 +65,22 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  # কায়দার ২৯ হরফের অডিও — আসল মানুষের কণ্ঠ (Ruaa GHAREEB,
+  # উইকিমিডিয়া কমন্স, CC BY-SA 4.0); আল্লাহর নামের অডিও — Gemini TTS
+  # দিয়ে আগে থেকে বানানো (assets/audio/names), ফোনের TTS
+  # ছাড়াই বাজে।
+  assets:
+    - assets/audio/qaida/
+    - assets/audio/names/
+    - assets/images/call_avatar.png
+    # মাখরাজ ডিজাইন ছবি — ব্যবহারকারীর নিজের ডিজাইন (৭টি)।
+    - assets/images/makhraj/
+
+  # আরবি লেখার ফন্ট — Amiri Quran (Uthmani-স্টাইল, OFL লাইসেন্স)।
+  # ফাইল: assets/fonts/AmiriQuran-Regular.ttf (136,920 বাইট)।
+  # ইন্টারনেট ছাড়াও চলবে — অ্যাপে বান্ডল করা।
+  fonts:
+    - family: AmiriQuran
+      fonts:
+        - asset: assets/fonts/AmiriQuran-Regular.ttf

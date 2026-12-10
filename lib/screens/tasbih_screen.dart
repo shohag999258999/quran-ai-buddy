@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../services/sabaq_service.dart';
@@ -25,6 +27,8 @@ class TasbihScreen extends StatefulWidget {
 }
 
 class _TasbihScreenState extends State<TasbihScreen> {
+  ColorScheme get _cs => Theme.of(context).colorScheme;
+  AppThemeColors get _tc => context.themeColors;
   int _selected = 0;
   final List<int> _counts = [0, 0, 0, 0];
   int _target = 100;
@@ -41,6 +45,7 @@ class _TasbihScreenState extends State<TasbihScreen> {
   Future<void> _tap() async {
     final next = _counts[_selected] + 1;
     await StorageService.setTasbihCount(_selected, next);
+    unawaited(StorageService.recordActiveDay());
     setState(() => _counts[_selected] = next);
     if (next == _target && mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
@@ -107,7 +112,7 @@ class _TasbihScreenState extends State<TasbihScreen> {
                 style: ElevatedButton.styleFrom(
                   shape: const CircleBorder(),
                   fixedSize: const Size(220, 220),
-                  backgroundColor: AppColors.green,
+                  backgroundColor: _cs.primary,
                 ),
                 onPressed: _tap,
                 child: Column(
@@ -150,19 +155,19 @@ class _TasbihScreenState extends State<TasbihScreen> {
             LinearProgressIndicator(
               value: progress,
               minHeight: 12,
-              backgroundColor: AppColors.goldLight,
-              color: AppColors.gold,
+              backgroundColor: _tc.accentLight,
+              color: _cs.secondary,
               borderRadius: BorderRadius.circular(6),
             ),
             if (count >= _target) ...[
               const SizedBox(height: 12),
-              const Text(
+              Text(
                 'মাশাআল্লাহ! আজকের লক্ষ্য পূরণ হয়েছে।',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 20,
                   fontWeight: FontWeight.bold,
-                  color: AppColors.green,
+                  color: _cs.primary,
                 ),
               ),
             ],

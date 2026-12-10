@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- just_audio-র StreamAudioSource লোকাল HTTP প্রক্সি (127.0.0.1) ব্যবহার
+     করে — লাইভ ভয়েসের অডিও বাজাতে এই অনুমতি লাগে। শুধু লোকালহোস্টেই
+     cleartext অনুমতি — অন্য কোনো HTTP সাইটে নয়। -->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">127.0.0.1</domain>
+    </domain-config>
+</network-security-config>

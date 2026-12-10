@@ -40,5 +40,16 @@ class SurahDetail {
   final SurahInfo info;
   final List<Ayah> ayahs;
 
-  const SurahDetail({required this.info, required this.ayahs});
+  /// সূরার আরবি নাম (যেমন سُورَةُ الْفَاتِحَةِ) — AlQuran Cloud থেকে।
+  final String arabicName;
+
+  /// অবতীর্ণের স্থান: 'Meccan' বা 'Medinan' — AlQuran Cloud থেকে।
+  final String revelationType;
+
+  const SurahDetail({
+    required this.info,
+    required this.ayahs,
+    this.arabicName = '',
+    this.revelationType = '',
+  });
 }

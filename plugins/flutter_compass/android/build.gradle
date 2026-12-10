@@ -1,0 +1,51 @@
+// Local patch (2026-12-09): flutter_compass 0.8.1 ships an ancient
+// android/build.gradle (AGP 4.1.1, old DSL) which fails under this
+// project's AGP 9.3.1 with:
+//   "Could not determine the dependencies of task
+//    ':flutter_compass:compileReleaseJavaWithJavac'.
+//    > java.util.NoSuchElementException"
+// The Java plugin code (FlutterCompassPlugin.java, v2 embedding) and
+// the Dart code are unchanged — only this build file is modernised
+// (same pattern as geolocator_android's build.gradle). Original MIT
+// licence preserved in LICENSE. If flutter_compass publishes a newer
+// version with a fixed build.gradle, delete this folder and remove
+// the dependency_overrides entry in the app's pubspec.yaml.
+group 'com.hemanthraj.fluttercompass'
+version '1.0-SNAPSHOT'
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+
+    dependencies {
+        classpath 'com.android.tools.build:gradle:9.0.1'
+    }
+}
+
+rootProject.allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.hemanthraj.fluttercompass'
+    compileSdk flutter.compileSdkVersion
+
+    defaultConfig {
+        minSdk flutter.minSdkVersion
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    lint {
+        disable 'InvalidPackage'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
