@@ -4,8 +4,8 @@ import 'services/storage_service.dart';
 
 /// Single source of truth for the app's look.
 ///
-/// Design system: 3 colour palettes (emerald, teal, navy), each with a
-/// matching light + dark theme. Large text and large touch targets
+/// Design system: 7 colour palettes (emerald, teal, navy, royalPurple,
+/// rose, midnight, crimson), each with a matching light + dark theme. Large text and large touch targets
 /// (elderly-friendly). The user picks a palette on the home screen;
 /// the choice is saved and applied app-wide.
 ///
@@ -14,14 +14,21 @@ import 'services/storage_service.dart';
 /// (Theme.of(context).colorScheme) or [AppSpacing]/[AppRadius].
 class AppColors {
   // Primary greens — deep, rich emerald (not flat bright green).
-  static const Color green = Color(0xFF0B5D3B);
-  static const Color darkGreen = Color(0xFF062E1E);
-  static const Color emerald = Color(0xFF127A4C);
+  // কল স্ক্রিনের রেফারেন্স ছবির প্যালেট (২০২৬-১২-০৮): গাঢ় পান্না-সবুজ
+  // + সোনালি — পুরো অ্যাপে একই প্যালেট।
+  static const Color green = Color(0xFF0C6B43);
+  static const Color darkGreen = Color(0xFF04231A);
+  static const Color emerald = Color(0xFF128A52);
   static const Color lightGreen = Color(0xFFE7F3EC);
-  // Gold — soft champagne brass, premium rather than yellow.
-  static const Color gold = Color(0xFFC6A15B);
-  static const Color goldDeep = Color(0xFF9A7B2D);
+  // Gold — rich champagne gold (ছবির সোনালি), premium rather than yellow.
+  static const Color gold = Color(0xFFD4AF37);
+  static const Color goldDeep = Color(0xFF8C6D1F);
   static const Color goldLight = Color(0xFFF7ECD2);
+  // উজ্জ্বল সোনালি (শিরোনাম/অ্যাকসেন্ট) + ওয়েভফর্মের উজ্জ্বল সবুজ।
+  static const Color goldBright = Color(0xFFE8C766);
+  static const Color waveGreen = Color(0xFF2DF2A0);
+  // কল স্ক্রিনের কিনারার গাঢ়তম সবুজ।
+  static const Color deepEmerald = Color(0xFF032117);
   // Neutrals — warm ivory paper, never cold grey.
   static const Color cream = Color(0xFFFAF6EC);
   static const Color surfaceWarm = Color(0xFFF3EDDD);
@@ -31,18 +38,18 @@ class AppColors {
   static const Color danger = Color(0xFFB42318);
 
   // Dark theme colours.
-  static const Color darkBackground = Color(0xFF0B1F16);
-  static const Color darkSurface = Color(0xFF12291E);
-  static const Color darkCard = Color(0xFF162E23);
-  static const Color darkEmerald = Color(0xFF2FA36B);
-  static const Color darkGold = Color(0xFFD8B45C);
+  static const Color darkBackground = Color(0xFF04160E);
+  static const Color darkSurface = Color(0xFF0E2A1D);
+  static const Color darkCard = Color(0xFF123324);
+  static const Color darkEmerald = Color(0xFF35D99A);
+  static const Color darkGold = Color(0xFFE8C766);
   static const Color darkInk = Color(0xFFF2EFE6);
   static const Color darkMuted = Color(0xFFA8B5AC);
   static const Color darkOutline = Color(0xFF2E4A3A);
 }
 
-/// The three colour palettes the user can choose from.
-enum AppPaletteId { emerald, teal, navy }
+/// The seven colour palettes the user can choose from.
+enum AppPaletteId { emerald, teal, navy, royalPurple, rose, midnight, crimson }
 
 /// All colours of one palette, light + dark.
 class AppPalette {
@@ -54,6 +61,8 @@ class AppPalette {
   final Color accent;
   final Color accentDeep;
   final Color accentLight;
+  final Color goldBright;
+  final Color wave;
   final Color background;
   final Color surfaceWarm;
   final Color ink;
@@ -77,6 +86,8 @@ class AppPalette {
     required this.accent,
     required this.accentDeep,
     required this.accentLight,
+    required this.goldBright,
+    required this.wave,
     required this.background,
     required this.surfaceWarm,
     required this.ink,
@@ -96,23 +107,25 @@ class AppPalette {
 const Map<AppPaletteId, AppPalette> kAppPalettes = {
   AppPaletteId.emerald: AppPalette(
     banglaName: 'পান্না-সবুজ + সোনালি',
-    primary: Color(0xFF0B5D3B),
-    darkPrimary: Color(0xFF062E1E),
-    midPrimary: Color(0xFF127A4C),
+    primary: Color(0xFF0C6B43),
+    darkPrimary: Color(0xFF04231A),
+    midPrimary: Color(0xFF128A52),
     lightPrimary: Color(0xFFE7F3EC),
-    accent: Color(0xFFC6A15B),
-    accentDeep: Color(0xFF9A7B2D),
+    accent: Color(0xFFD4AF37),
+    accentDeep: Color(0xFF8C6D1F),
     accentLight: Color(0xFFF7ECD2),
+    goldBright: Color(0xFFE8C766),
+    wave: Color(0xFF2DF2A0),
     background: Color(0xFFFAF6EC),
     surfaceWarm: Color(0xFFF3EDDD),
     ink: Color(0xFF1B2420),
     muted: Color(0xFF5E6B63),
     outline: Color(0xFFDCD2B4),
-    darkBackground: Color(0xFF0B1F16),
-    darkSurface: Color(0xFF12291E),
-    darkCard: Color(0xFF162E23),
-    darkPrimaryBright: Color(0xFF2FA36B),
-    darkAccent: Color(0xFFD8B45C),
+    darkBackground: Color(0xFF04160E),
+    darkSurface: Color(0xFF0E2A1D),
+    darkCard: Color(0xFF123324),
+    darkPrimaryBright: Color(0xFF35D99A),
+    darkAccent: Color(0xFFE8C766),
     darkInk: Color(0xFFF2EFE6),
     darkMuted: Color(0xFFA8B5AC),
     darkOutline: Color(0xFF2E4A3A),
@@ -126,6 +139,8 @@ const Map<AppPaletteId, AppPalette> kAppPalettes = {
     accent: Color(0xFFD9B36A),
     accentDeep: Color(0xFF8C6D1F),
     accentLight: Color(0xFFF8EDD3),
+    goldBright: Color(0xFFE3C078),
+    wave: Color(0xFF2DD4BF),
     background: Color(0xFFF7F5EE),
     surfaceWarm: Color(0xFFEFEAD9),
     ink: Color(0xFF16211F),
@@ -146,9 +161,11 @@ const Map<AppPaletteId, AppPalette> kAppPalettes = {
     darkPrimary: Color(0xFF0E1E33),
     midPrimary: Color(0xFF2C5F8A),
     lightPrimary: Color(0xFFE8EEF5),
-    accent: Color(0xFFC6A15B),
-    accentDeep: Color(0xFF9A7B2D),
+    accent: Color(0xFFD4AF37),
+    accentDeep: Color(0xFF8C6D1F),
     accentLight: Color(0xFFF7ECD2),
+    goldBright: Color(0xFFE8C766),
+    wave: Color(0xFF6EA8D8),
     background: Color(0xFFF6F4EC),
     surfaceWarm: Color(0xFFECE7D8),
     ink: Color(0xFF1A2230),
@@ -158,10 +175,110 @@ const Map<AppPaletteId, AppPalette> kAppPalettes = {
     darkSurface: Color(0xFF111E33),
     darkCard: Color(0xFF16263F),
     darkPrimaryBright: Color(0xFF6EA8D8),
-    darkAccent: Color(0xFFD8B45C),
+    darkAccent: Color(0xFFE8C766),
     darkInk: Color(0xFFF0EFE8),
     darkMuted: Color(0xFFA8B2C0),
     darkOutline: Color(0xFF24344D),
+  ),
+  AppPaletteId.royalPurple: AppPalette(
+    banglaName: 'রাজকীয় বেগুনি + সোনালি',
+    primary: Color(0xFF6B21A8),
+    darkPrimary: Color(0xFF2E1065),
+    midPrimary: Color(0xFF8B5CF6),
+    lightPrimary: Color(0xFFF1E8FB),
+    accent: Color(0xFFD4AF37),
+    accentDeep: Color(0xFF8C6D1F),
+    accentLight: Color(0xFFF7ECD2),
+    goldBright: Color(0xFFE8C766),
+    wave: Color(0xFFC084FC),
+    background: Color(0xFFFAF7FD),
+    surfaceWarm: Color(0xFFF1E9F7),
+    ink: Color(0xFF241A2E),
+    muted: Color(0xFF6B5E75),
+    outline: Color(0xFFDCD2E4),
+    darkBackground: Color(0xFF150A24),
+    darkSurface: Color(0xFF1F1233),
+    darkCard: Color(0xFF2A1A42),
+    darkPrimaryBright: Color(0xFFC084FC),
+    darkAccent: Color(0xFFE8C766),
+    darkInk: Color(0xFFF2EFE6),
+    darkMuted: Color(0xFFB3A8C0),
+    darkOutline: Color(0xFF3D2C55),
+  ),
+  AppPaletteId.rose: AppPalette(
+    banglaName: 'গোলাপি + সোনালি',
+    primary: Color(0xFF9D174D),
+    darkPrimary: Color(0xFF4C0519),
+    midPrimary: Color(0xFFBE185D),
+    lightPrimary: Color(0xFFFCE7F0),
+    accent: Color(0xFFD4AF37),
+    accentDeep: Color(0xFF8C6D1F),
+    accentLight: Color(0xFFF7ECD2),
+    goldBright: Color(0xFFE8C766),
+    wave: Color(0xFFF472B6),
+    background: Color(0xFFFDFAF8),
+    surfaceWarm: Color(0xFFF7E8EC),
+    ink: Color(0xFF2A1A20),
+    muted: Color(0xFF6E5A60),
+    outline: Color(0xFFE4D2D8),
+    darkBackground: Color(0xFF1F0A12),
+    darkSurface: Color(0xFF2B101A),
+    darkCard: Color(0xFF381624),
+    darkPrimaryBright: Color(0xFFF472B6),
+    darkAccent: Color(0xFFE8C766),
+    darkInk: Color(0xFFF7EFEA),
+    darkMuted: Color(0xFFBFA8B0),
+    darkOutline: Color(0xFF4A2436),
+  ),
+  AppPaletteId.midnight: AppPalette(
+    banglaName: 'মধ্যরাতের নীল + রুপালি',
+    primary: Color(0xFF1E3A8A),
+    darkPrimary: Color(0xFF0B1233),
+    midPrimary: Color(0xFF3B5BDB),
+    lightPrimary: Color(0xFFE8EDFB),
+    accent: Color(0xFFC0C8D8),
+    accentDeep: Color(0xFF64748B),
+    accentLight: Color(0xFFE9EDF3),
+    goldBright: Color(0xFFE8ECF3),
+    wave: Color(0xFF93C5FD),
+    background: Color(0xFFF7F8FA),
+    surfaceWarm: Color(0xFFE9EDF2),
+    ink: Color(0xFF16202E),
+    muted: Color(0xFF5A6675),
+    outline: Color(0xFFD3D8DE),
+    darkBackground: Color(0xFF070D1F),
+    darkSurface: Color(0xFF0E1730),
+    darkCard: Color(0xFF16223F),
+    darkPrimaryBright: Color(0xFF93C5FD),
+    darkAccent: Color(0xFFE8ECF3),
+    darkInk: Color(0xFFF0F2F6),
+    darkMuted: Color(0xFFA8B2C0),
+    darkOutline: Color(0xFF24344D),
+  ),
+  AppPaletteId.crimson: AppPalette(
+    banglaName: 'গাঢ় লাল + সোনালি',
+    primary: Color(0xFF991B1B),
+    darkPrimary: Color(0xFF450A0A),
+    midPrimary: Color(0xFFB91C1C),
+    lightPrimary: Color(0xFFFDECEC),
+    accent: Color(0xFFD4AF37),
+    accentDeep: Color(0xFF8C6D1F),
+    accentLight: Color(0xFFF7ECD2),
+    goldBright: Color(0xFFE8C766),
+    wave: Color(0xFFF87171),
+    background: Color(0xFFFDFAF7),
+    surfaceWarm: Color(0xFFF7E9E4),
+    ink: Color(0xFF2A1A18),
+    muted: Color(0xFF6E5A55),
+    outline: Color(0xFFE4D2CC),
+    darkBackground: Color(0xFF1F0808),
+    darkSurface: Color(0xFF2B0E0E),
+    darkCard: Color(0xFF381414),
+    darkPrimaryBright: Color(0xFFF87171),
+    darkAccent: Color(0xFFE8C766),
+    darkInk: Color(0xFFF7EFEA),
+    darkMuted: Color(0xFFBFA8A4),
+    darkOutline: Color(0xFF4A2420),
   ),
 };
 
@@ -202,9 +319,106 @@ class AppRadius {
   static const double xl = 24;
 }
 
+/// প্যালেটের বাড়তি রং — ColorScheme-এ যেগুলোর নিজের স্লট নেই।
+/// AppColors-এর প্রতিটা রঙের প্যালেট-অনুযায়ী মান এখান থেকে আসে;
+/// থিম বদলালে এই ছয় রংও বদলায়, তাই কোনো স্ক্রিন আটকে থাকে না।
+/// ব্যবহার: `context.themeColors` (নিরাপদ — এক্সটেনশন না পেলে পান্না-সবুজ মান দেয়)।
+@immutable
+class AppThemeColors extends ThemeExtension<AppThemeColors> {
+  /// AppColors.emerald — মাঝারি সবুজ।
+  final Color midPrimary;
+
+  /// AppColors.deepEmerald — সবচেয়ে গাঢ় সবুজ (কল স্ক্রিনের পটভূমি)।
+  final Color deepPrimary;
+
+  /// AppColors.goldLight — হালকা সোনালি।
+  final Color accentLight;
+
+  /// AppColors.goldBright — উজ্জ্বল সোনালি।
+  final Color goldBright;
+
+  /// AppColors.waveGreen — ওয়েভফর্মের উজ্জ্বল সবুজ।
+  final Color wave;
+
+  /// AppColors.muted — ফিকে লেখা।
+  final Color muted;
+
+  const AppThemeColors({
+    required this.midPrimary,
+    required this.deepPrimary,
+    required this.accentLight,
+    required this.goldBright,
+    required this.wave,
+    required this.muted,
+  });
+
+  @override
+  AppThemeColors copyWith({
+    Color? midPrimary,
+    Color? deepPrimary,
+    Color? accentLight,
+    Color? goldBright,
+    Color? wave,
+    Color? muted,
+  }) {
+    return AppThemeColors(
+      midPrimary: midPrimary ?? this.midPrimary,
+      deepPrimary: deepPrimary ?? this.deepPrimary,
+      accentLight: accentLight ?? this.accentLight,
+      goldBright: goldBright ?? this.goldBright,
+      wave: wave ?? this.wave,
+      muted: muted ?? this.muted,
+    );
+  }
+
+  @override
+  AppThemeColors lerp(ThemeExtension<AppThemeColors>? other, double t) {
+    if (other is! AppThemeColors) return this;
+    return AppThemeColors(
+      midPrimary: Color.lerp(midPrimary, other.midPrimary, t)!,
+      deepPrimary: Color.lerp(deepPrimary, other.deepPrimary, t)!,
+      accentLight: Color.lerp(accentLight, other.accentLight, t)!,
+      goldBright: Color.lerp(goldBright, other.goldBright, t)!,
+      wave: Color.lerp(wave, other.wave, t)!,
+      muted: Color.lerp(muted, other.muted, t)!,
+    );
+  }
+}
+
+/// থিমের বাড়তি রং নেওয়ার নিরাপদ পথ — `context.themeColors`।
+/// ডায়ালগ/বটম শিটের মতো যেসব জায়গায় ThemeData-র এক্সটেনশন
+/// পৌঁছায় না, সেখানেও এটা ক্র্যাশ করে না; তখন পান্না-সবুজ
+/// (emerald) প্যালেটের মান ফেরত দেয়।
+extension ThemeColorsOf on BuildContext {
+  AppThemeColors get themeColors {
+    final ext = Theme.of(this).extension<AppThemeColors>();
+    if (ext != null) return ext;
+    final p = kAppPalettes[AppPaletteId.emerald]!;
+    final dark = Theme.of(this).brightness == Brightness.dark;
+    return AppThemeColors(
+      midPrimary: dark ? p.darkPrimaryBright : p.midPrimary,
+      deepPrimary: dark ? p.darkBackground : p.darkPrimary,
+      accentLight: dark ? p.darkAccent : p.accentLight,
+      goldBright: dark ? p.darkAccent : p.goldBright,
+      wave: dark ? p.darkPrimaryBright : p.wave,
+      muted: dark ? p.darkMuted : p.muted,
+    );
+  }
+}
+
 ThemeData _buildLightTheme(AppPalette p) {
   return ThemeData(
     useMaterial3: true,
+    extensions: [
+      AppThemeColors(
+        midPrimary: p.midPrimary,
+        deepPrimary: p.darkPrimary,
+        accentLight: p.accentLight,
+        goldBright: p.goldBright,
+        wave: p.wave,
+        muted: p.muted,
+      ),
+    ],
     colorScheme: ColorScheme.light(
       primary: p.primary,
       onPrimary: Colors.white,
@@ -281,7 +495,7 @@ ThemeData _buildLightTheme(AppPalette p) {
       ),
     ),
     cardTheme: CardThemeData(
-      color: Colors.white,
+      color: const Color(0xFFFFFBF2), // উষ্ণ আইভরি — ঠান্ডা সাদা নয়
       elevation: 1,
       shadowColor: p.darkPrimary.withValues(alpha: 0.12),
       shape: RoundedRectangleBorder(
@@ -308,7 +522,7 @@ ThemeData _buildLightTheme(AppPalette p) {
     ),
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
-      fillColor: Colors.white,
+      fillColor: const Color(0xFFFFFBF2), // উষ্ণ আইভরি
       contentPadding:
           const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
       border: OutlineInputBorder(
@@ -348,10 +562,57 @@ ThemeData _buildLightTheme(AppPalette p) {
   );
 }
 
+/// সোনালি জ্যামিতিক অলংকরণ-সহ বিভাজক — শিরোনামের নিচে ব্যবহারের জন্য
+/// (কল স্ক্রিনের রেফারেন্স ছবির মতো: সোনালি রেখা + মাঝখানে রম্বস)।
+class GoldDivider extends StatelessWidget {
+  final double width;
+  const GoldDivider({super.key, this.width = 180});
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      width: width,
+      child: Row(
+        children: [
+          const Expanded(
+            child: Divider(color: AppColors.gold, thickness: 1.5),
+          ),
+          const SizedBox(width: 8),
+          Transform.rotate(
+            angle: 0.785,
+            child: Container(
+              width: 10,
+              height: 10,
+              decoration: BoxDecoration(
+                color: AppColors.gold,
+                border: Border.all(color: AppColors.goldBright, width: 1),
+              ),
+            ),
+          ),
+          const SizedBox(width: 8),
+          const Expanded(
+            child: Divider(color: AppColors.gold, thickness: 1.5),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 ThemeData _buildDarkTheme(AppPalette p) {
   return ThemeData(
     useMaterial3: true,
     brightness: Brightness.dark,
+    extensions: [
+      AppThemeColors(
+        midPrimary: p.darkPrimaryBright,
+        deepPrimary: p.darkBackground,
+        accentLight: p.darkAccent,
+        goldBright: p.darkAccent,
+        wave: p.darkPrimaryBright,
+        muted: p.darkMuted,
+      ),
+    ],
     colorScheme: ColorScheme.dark(
       primary: p.darkPrimaryBright,
       onPrimary: p.darkPrimary,

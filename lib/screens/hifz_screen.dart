@@ -9,9 +9,11 @@ import '../data/waqf_guide.dart';
 import '../models/surah.dart';
 import '../services/audio_service.dart';
 import '../services/quran_api.dart';
+import '../services/revision_service.dart';
 import '../services/sabaq_service.dart';
 import '../services/storage_service.dart';
 import '../theme.dart';
+import 'error_diary_screen.dart';
 import 'reader_screen.dart';
 
 /// Hifz (memorisation) mode — better than the reference apps in one place:
@@ -79,6 +81,7 @@ class _HifzScreenState extends State<HifzScreen> {
     super.initState();
     _qariId = StorageService.qariId();
     _loadTracker();
+    unawaited(StorageService.recordActiveDay());
     _stateSub = AudioService.instance.stateStream.listen((state) {
       if (!mounted) return;
       if (state == PlayerState.completed && _playing) _onAyahCompleted();
@@ -231,15 +234,21 @@ class _HifzScreenState extends State<HifzScreen> {
 
   String _itemLabel(String key) {
     final parts = key.split(':');
-    final surah = int.parse(parts[0]);
-    final from = int.parse(parts[1]);
-    final to = int.parse(parts[2]);
+    final surah = parts.length == 3 ? int.tryParse(parts[0]) : null;
+    final from = parts.length == 3 ? int.tryParse(parts[1]) : null;
+    final to = parts.length == 3 ? int.tryParse(parts[2]) : null;
+    if (surah == null || from == null || to == null) return 'ভুল আইটেম';
     if (from == to) {
       return 'সূরা ${surahBanglaName(surah)} — আয়াত ${SabaqService.toBnDigits(from)}';
     }
     return 'সূরা ${surahBanglaName(surah)} — আয়াত '
         '${SabaqService.toBnDigits(from)}–${SabaqService.toBnDigits(to)}';
   }
+
+  /// থিমের রং — প্যালেট বদলালে এই গেটারগুলোর মান বদলায়।
+  ColorScheme get _cs => Theme.of(context).colorScheme;
+  AppThemeColors get _tc =>
+      context.themeColors;
 
   @override
   Widget build(BuildContext context) {
@@ -267,15 +276,46 @@ class _HifzScreenState extends State<HifzScreen> {
             const SectionTitle('সবক • সবকি • মঞ্জিল'),
             _buildTrackerAddCard(),
             ...['sabaq', 'sabqi', 'manzil'].map(_buildTrackerCard),
+            // স্পেসড রিভিশন (ধাপ ২ ব্যাচ ২) — আজ কী রিভিশন দরকার।
+            const SectionTitle('আজকের রিভিশন'),
+            _buildRevisionCard(),
+            const SectionTitle('আমার বারবার ভুল'),
+            Card(
+              child: ListTile(
+                leading: Icon(
+                  Icons.history_edu,
+                  size: 34,
+                  color: _cs.primary,
+                ),
+                title: const Text(
+                  'ভুলের ডায়েরি ও ড্রিল',
+                  style: TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
+                ),
+                subtitle: const Text(
+                  'তিলাওয়াত যাচাইয়ে যে শব্দগুলো ভুল হয়েছে, সেগুলোর '
+                  'তালিকা ও শুধু ওই শব্দের ড্রিল।',
+                  style: TextStyle(fontSize: 16),
+                ),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const ErrorDiaryScreen(),
+                    ),
+                  );
+                },
+              ),
+            ),
             const SectionTitle('থামার চিহ্ন (ওয়াকফ)'),
             _buildWaqfCard(),
-            const SectionTitle('মুশাব্বাহ — মিলিয়ে ফেলবেন না'),
+            const SectionTitle('মুতাশাবিহাত — মিলিয়ে ফেলবেন না'),
             ...kMutashabihat.map(_buildMutashabihatCard),
             const SizedBox(height: 8),
-            const Text(
-              'মুশাব্বাহের তালিকাটা শুরু মাত্র — শিক্ষক যাচাই করে আরও যোগ করবেন, ইনশাআল্লাহ।',
+            Text(
+              'মুতাশাবিহাতের তালিকাটা শুরু মাত্র — শিক্ষক যাচাই করে আরও যোগ করবেন, ইনশাআল্লাহ।',
               textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 16, color: AppColors.muted),
+              style: TextStyle(fontSize: 16, color: _tc.muted),
             ),
             const SizedBox(height: 16),
           ],
@@ -388,10 +428,10 @@ class _HifzScreenState extends State<HifzScreen> {
               ),
             ),
             const SizedBox(height: 6),
-            const Text(
+            Text(
               'আসল কারির তিলাওয়াত শুনুন — AI কখনো কুরআন পড়ে না।',
               textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 16, color: AppColors.muted),
+              style: TextStyle(fontSize: 16, color: _tc.muted),
             ),
           ],
         ),
@@ -408,8 +448,8 @@ class _HifzScreenState extends State<HifzScreen> {
             ListTile(
               leading: CircleAvatar(
                 backgroundColor: _playing && _playIndex == i
-                    ? AppColors.gold
-                    : AppColors.lightGreen,
+                    ? _cs.secondary
+                    : _cs.primaryContainer,
                 child: Text(
                   SabaqService.toBnDigits(range[i].numberInSurah),
                   style: TextStyle(
@@ -417,7 +457,7 @@ class _HifzScreenState extends State<HifzScreen> {
                     fontWeight: FontWeight.bold,
                     color: _playing && _playIndex == i
                         ? Colors.white
-                        : AppColors.green,
+                        : _cs.primary,
                   ),
                 ),
               ),
@@ -430,7 +470,7 @@ class _HifzScreenState extends State<HifzScreen> {
                 ),
               ),
               trailing: _playing && _playIndex == i
-                  ? const Icon(Icons.volume_up, color: AppColors.gold)
+                  ? Icon(Icons.volume_up, color: _cs.secondary)
                   : null,
               onTap: () {
                 setState(() {
@@ -459,18 +499,18 @@ class _HifzScreenState extends State<HifzScreen> {
               children: [
                 Text(
                   'মনে আছে: ${SabaqService.toBnDigits(_recallOk)}',
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.bold,
-                    color: AppColors.green,
+                    color: _cs.primary,
                   ),
                 ),
                 Text(
                   'মনে নেই: ${SabaqService.toBnDigits(_recallMiss)}',
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.bold,
-                    color: AppColors.danger,
+                    color: _cs.error,
                   ),
                 ),
                 TextButton(
@@ -484,9 +524,9 @@ class _HifzScreenState extends State<HifzScreen> {
               ],
             ),
             const SizedBox(height: 8),
-            const Text(
+            Text(
               'চোখের বোতামে আয়াত লুকান, মনে মনে পড়ুন, তারপর দেখে মিলিয়ে নিন।',
-              style: TextStyle(fontSize: 17, color: AppColors.muted),
+              style: TextStyle(fontSize: 17, color: _tc.muted),
             ),
             const SizedBox(height: 12),
             for (final ayah in range) ...[
@@ -494,7 +534,7 @@ class _HifzScreenState extends State<HifzScreen> {
                 padding: const EdgeInsets.all(12),
                 margin: const EdgeInsets.only(bottom: 10),
                 decoration: BoxDecoration(
-                  color: AppColors.lightGreen,
+                  color: _cs.primaryContainer,
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: Column(
@@ -529,10 +569,10 @@ class _HifzScreenState extends State<HifzScreen> {
                       ],
                     ),
                     if (_hidden.contains(ayah.numberInSurah))
-                      const Text(
+                      Text(
                         '؟؟؟ — মনে করে বলুন, তারপর চোখের বোতামে দেখুন',
                         textAlign: TextAlign.center,
-                        style: TextStyle(fontSize: 20, color: AppColors.muted),
+                        style: TextStyle(fontSize: 20, color: _tc.muted),
                       )
                     else
                       Directionality(
@@ -681,10 +721,10 @@ class _HifzScreenState extends State<HifzScreen> {
                 ),
                 Text(
                   '${SabaqService.toBnDigits(doneCount)} / ${SabaqService.toBnDigits(items.length)}',
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.bold,
-                    color: AppColors.green,
+                    color: _cs.primary,
                   ),
                 ),
               ],
@@ -693,15 +733,15 @@ class _HifzScreenState extends State<HifzScreen> {
             LinearProgressIndicator(
               value: items.isEmpty ? 0 : doneCount / items.length,
               minHeight: 10,
-              backgroundColor: AppColors.goldLight,
-              color: AppColors.gold,
+              backgroundColor: _tc.accentLight,
+              color: _cs.secondary,
               borderRadius: BorderRadius.circular(5),
             ),
             const SizedBox(height: 8),
             if (items.isEmpty)
-              const Text(
+              Text(
                 'এখনো কিছু যোগ করা হয়নি — উপরে থেকে যোগ করুন।',
-                style: TextStyle(fontSize: 17, color: AppColors.muted),
+                style: TextStyle(fontSize: 17, color: _tc.muted),
               )
             else
               for (final key in items)
@@ -726,6 +766,80 @@ class _HifzScreenState extends State<HifzScreen> {
     );
   }
 
+  // --- স্পেসড রিভিশন (ধাপ ২ ব্যাচ ২) ------------------------------------
+  Widget _buildRevisionCard() {
+    final due = RevisionService.dueToday();
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              'যোগ করার দিন, ১ দিন পর, ৩ দিন পর ও ৭ দিন পর — এই নিয়মে '
+              'পুরনো পড়া মনে করানো হয়। রিভিশন শেষ হলে টিক দিন।',
+              style: TextStyle(fontSize: 17, color: _tc.muted),
+            ),
+            const SizedBox(height: 10),
+            if (due.isEmpty)
+              const Text(
+                'আজ কোনো রিভিশন দরকার নেই, আলহামদুলিল্লাহ।',
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+              )
+            else
+              for (final item in due)
+                CheckboxListTile(
+                  value: false,
+                  title: Text(
+                    _itemLabel(item.key),
+                    style: const TextStyle(fontSize: 18),
+                  ),
+                  subtitle: Text(
+                    item.overdue
+                        ? 'দেরি হয়ে গেছে — ${SabaqService.toBnDigits(item.daysSinceAdded)} দিন আগে যোগ করা'
+                        : item.daysSinceAdded == 0
+                            ? 'আজই যোগ করা — আজই একবার মনে করুন'
+                            : '${SabaqService.toBnDigits(item.daysSinceAdded)} দিন আগে যোগ করা',
+                    style: const TextStyle(fontSize: 16),
+                  ),
+                  secondary: IconButton(
+                    icon: const Icon(Icons.menu_book),
+                    tooltip: 'পড়ে দেখুন',
+                    onPressed: () {
+                      final parts = item.key.split(':');
+                      final s = parts.length == 2
+                          ? int.tryParse(parts[0])
+                          : null;
+                      final a = parts.length == 2
+                          ? int.tryParse(parts[1])
+                          : null;
+                      if (s == null || a == null) return;
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => ReaderScreen(
+                            surahNumber: s,
+                            initialAyah: a,
+                          ),
+                        ),
+                      );
+                    },
+                  ),
+                  onChanged: (v) async {
+                    if (v == true) {
+                      await RevisionService.markRevised(item.key);
+                      if (mounted) setState(() {});
+                    }
+                  },
+                  controlAffinity: ListTileControlAffinity.leading,
+                  contentPadding: EdgeInsets.zero,
+                ),
+          ],
+        ),
+      ),
+    );
+  }
+
   Widget _buildWaqfCard() {
     return Card(
       child: ExpansionTile(
@@ -741,13 +855,13 @@ class _HifzScreenState extends State<HifzScreen> {
           for (final sign in kWaqfSigns)
             ListTile(
               leading: CircleAvatar(
-                backgroundColor: AppColors.lightGreen,
+                backgroundColor: _cs.primaryContainer,
                 child: Text(
                   sign.sign,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 20,
                     fontWeight: FontWeight.bold,
-                    color: AppColors.green,
+                    color: _cs.primary,
                   ),
                 ),
               ),
@@ -792,7 +906,7 @@ class _HifzScreenState extends State<HifzScreen> {
             const SizedBox(height: 4),
             Text(
               pair.warning,
-              style: const TextStyle(fontSize: 17, color: AppColors.goldDeep),
+              style: TextStyle(fontSize: 17, color: _cs.tertiary),
             ),
             const SizedBox(height: 10),
             OutlinedButton(
