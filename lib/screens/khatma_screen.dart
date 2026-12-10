@@ -16,6 +16,8 @@ class KhatmaScreen extends StatefulWidget {
 }
 
 class _KhatmaScreenState extends State<KhatmaScreen> {
+  ColorScheme get _cs => Theme.of(context).colorScheme;
+  AppThemeColors get _tc => context.themeColors;
   Set<int> _done = {};
 
   @override
@@ -61,19 +63,19 @@ class _KhatmaScreenState extends State<KhatmaScreen> {
                 LinearProgressIndicator(
                   value: doneCount / 30,
                   minHeight: 12,
-                  backgroundColor: AppColors.goldLight,
-                  color: AppColors.goldDeep,
+                  backgroundColor: _tc.accentLight,
+                  color: _cs.tertiary,
                   borderRadius: BorderRadius.circular(6),
                 ),
                 if (doneCount == 30) ...[
                   const SizedBox(height: 12),
-                  const Text(
+                  Text(
                     'মাশাআল্লাহ! পুরো কুরআন খতম সম্পূর্ণ হয়েছে।',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: 20,
                       fontWeight: FontWeight.bold,
-                      color: AppColors.green,
+                      color: _cs.primary,
                     ),
                   ),
                 ],
